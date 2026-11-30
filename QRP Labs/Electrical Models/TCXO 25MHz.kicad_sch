@@ -12,7 +12,7 @@
 		(comment 1 "Electrical model only; uncertainty and sources in README.md")
 	)
 	(lib_symbols
-		(symbol "qrp-labs-models:C"
+		(symbol "QRP_Labs:C"
 			(pin_numbers
 				(hide yes)
 			)
@@ -169,7 +169,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "qrp-labs-models:TCXO_Functional"
+		(symbol "QRP_Labs:TCXO_Functional"
 			(pin_names
 				(offset 0.5)
 			)
@@ -315,7 +315,7 @@
 		(uuid "2a4df1fb-29f6-4ce6-b01b-befecb49e2c4")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:TCXO_Functional")
+		(lib_id "QRP_Labs:TCXO_Functional")
 		(at 100.33 74.93 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -385,7 +385,7 @@
 		)
 	)
 	(symbol
-		(lib_id "qrp-labs-models:C")
+		(lib_id "QRP_Labs:C")
 		(at 60.96 95.25 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -454,7 +454,7 @@
 		)
 	)
 	(symbol
-		(lib_id "qrp-labs-models:C")
+		(lib_id "QRP_Labs:C")
 		(at 149.86 74.93 90)
 		(unit 1)
 		(exclude_from_sim yes)

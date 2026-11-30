@@ -12,7 +12,7 @@
 		(comment 1 "Electrical model only; uncertainty and sources in README.md")
 	)
 	(lib_symbols
-		(symbol "qrp-labs-models:External_Outputs"
+		(symbol "QRP_Labs:External_Outputs"
 			(pin_names
 				(offset 0.5)
 			)
@@ -136,7 +136,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "qrp-labs-models:Host_Boundary"
+		(symbol "QRP_Labs:Host_Boundary"
 			(pin_names
 				(offset 0.5)
 			)
@@ -318,7 +318,7 @@
 		(uuid "7c5109c5-6152-4acc-922c-926d5e316cb7")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:Host_Boundary")
+		(lib_id "QRP_Labs:Host_Boundary")
 		(at 40.64 93.98 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -758,7 +758,7 @@
 		(uuid "0ed3a179-0731-40e2-a1d0-cfa76ace43d9")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:External_Outputs")
+		(lib_id "QRP_Labs:External_Outputs")
 		(at 222.25 134.62 0)
 		(unit 1)
 		(exclude_from_sim yes)

@@ -6,9 +6,9 @@ This is a schematic-only documentation project. It has no PCB, footprint assignm
 
 ## Relation to the Pico synth shield
 
-The companion [WsprryPico Synth Shield with GPS](../WsprryPico%20Synth%20Shield%20with%20GPS/README.md) uses KDS/Daishinku DSB321SDN **1XTW25000MAA, 25 MHz, C253672**, and **Si5351A** in its implemented circuit. This project records the photographed Rev6 **MS5351M** hardware. Its functional TCXO symbol describes the photographed module without assigning an unverified factory package identity; the selected KDS part itself has documented pins 1/2 GND, 3 OUT and 4 VCC. Its specification is consistent with the observed marking.
+The companion [WsprryPico Synth Shield with GPS](../../WsprryPico%20Synth%20Shield%20with%20GPS/README.md) uses KDS/Daishinku DSB321SDN **1XTW25000MAA, 25 MHz, C253672**, and **Si5351A** in its implemented circuit. This project records the photographed Rev6 **MS5351M** hardware. Its functional TCXO symbol describes the photographed module without assigning an unverified factory package identity; the selected KDS part itself has documented pins 1/2 GND, 3 OUT and 4 VCC. Its specification is consistent with the observed marking.
 
-See the shield's [reference circuit details](../WsprryPico%20Synth%20Shield%20with%20GPS/TCXO-SI5351A-DESIGN.md#tcxo-and-reference-input). Its 10 nF supply bypass and 1 nF coupling values follow the KDS measurement circuit; they do not resolve this model's unknown C101/C102 values.
+See the shield's [reference circuit details](../../WsprryPico%20Synth%20Shield%20with%20GPS/TCXO-SI5351A-DESIGN.md#tcxo-and-reference-input). Its 10 nF supply bypass and 1 nF coupling values follow the KDS measurement circuit; they do not resolve this model's unknown C101/C102 values.
 
 ## Files
 
@@ -21,11 +21,13 @@ See the shield's [reference circuit details](../WsprryPico%20Synth%20Shield%20wi
 | [QRP Labs Modules.pdf](QRP%20Labs%20Modules.pdf) | Complete three-page reference export |
 | [Synth Rev6.pdf](Synth%20Rev6.pdf) | Individual synthesizer reference export |
 | [TCXO 25MHz.pdf](TCXO%2025MHz.pdf) | Individual TCXO reference export |
-| [qrp-labs-models.kicad_sym](qrp-labs-models.kicad_sym) | Independent project-local symbols |
+| [QRP_Labs.kicad_sym](../QRP_Labs.kicad_sym) | Shared library containing all 11 electrical reference symbols |
 | [sym-lib-table](sym-lib-table) | `${KIPRJMOD}` library registration |
-| [KiCad library terms](KICAD-LIBRARY-LICENSE.md) | Terms for copied and modified KiCad symbols |
+| [KiCad library terms](../KICAD-LIBRARY-LICENSE.md) | Terms for copied and modified KiCad symbols |
+| [QLG3 GPS Receiver Kit Dimensions.png](../references/QLG3%20GPS%20Receiver%20Kit%20Dimensions.png) | Mechanical drawing of the QLG3 receiver supplied by Hans, QRP Labs. No license is recorded for this drawing. |
+| [Si5351A synthesizer module dimensions](../references/Si5351A%20Synthesizer%20Module%20Dimensions.md) | Developer-supplied board outline, pin 1 offsets, header pitch, and row spacing |
 
-Keep this folder together. It has no symbol-library dependencies on other repository projects and no machine-specific library paths. Saved schematic format is KiCad 10.0; creation and validation used **KiCad 10.0.6**. Reports, the exported XML netlist, source hashes, and raster previews are disposable outputs in ignored `generated/`. The three PDFs above are intentional reference artifacts.
+Keep this project inside the [QRP Labs library directory](../README.md). Its symbol table resolves the shared symbols relative to the project, so it opens without configuring a global KiCad path. Saved schematic format is KiCad 10.0; creation and validation used **KiCad 10.0.6**. Reports, the exported XML netlist, source hashes, and raster previews are disposable outputs in ignored `generated/`. The three PDFs above are intentional reference artifacts.
 
 ## Photographed population and Rev6 changes
 
@@ -137,6 +139,6 @@ Checked on 2026-10-06:
 - [TI UA78M datasheet](https://www.ti.com/lit/ds/symlink/ua78m.pdf), SLVS059V, p3: TO-252 input/common/output mapping. Used only for the generic 78M33 functional mapping.
 - User-provided `IMG_1702`, `IMG_1703` and `IMG_1705`: actual population, revision/part markings, jumper and visible TCXO traces. Personal image contents are not redistributed.
 
-This is an independent redraw of documented electrical connections and visible population, not an official QRP Labs CAD release. The QRP Labs manual artwork and personal photographs were not copied into the project; no QRP Labs source license was established, and their material is not represented as repository-owned MIT work. Original project documentation/custom symbol work follows the repository [MIT license](../LICENSE.md).
+This is an independent redraw of documented electrical connections and visible population, not an official QRP Labs CAD release. The QRP Labs manual artwork and personal photographs were not copied into the project; no QRP Labs source license was established, and their material is not represented as repository-owned MIT work. Original project documentation/custom symbol work follows the repository [MIT license](../../LICENSE.md).
 
-Local symbols `R` and `C` come from KiCad 10.0.6 `Device`; `BSS123` is flattened from `Transistor_FET:BSS123` and its `Q_NMOS_GSD` parent; `78M33_Functional` modifies `Regulator_Linear:LM78M05_TO252` for the fixed 3.3 V functional model. Their KiCad copyright/license attribution and CC-BY-SA 4.0 design exception are retained in [KICAD-LIBRARY-LICENSE.md](KICAD-LIBRARY-LICENSE.md). New MS5351M, functional TCXO, module-pad, wire and external-boundary symbols were drawn for this project. No footprints or 3D models were imported.
+Local symbols `R` and `C` come from KiCad 10.0.6 `Device`; `BSS123` is flattened from `Transistor_FET:BSS123` and its `Q_NMOS_GSD` parent; `78M33_Functional` modifies `Regulator_Linear:LM78M05_TO252` for the fixed 3.3 V functional model. Their KiCad copyright/license attribution and CC-BY-SA 4.0 design exception are retained in [KICAD-LIBRARY-LICENSE.md](../KICAD-LIBRARY-LICENSE.md). New MS5351M, functional TCXO, module-pad, wire and external-boundary symbols were drawn for this project. No footprints or 3D models were imported.

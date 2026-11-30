@@ -12,7 +12,7 @@
 		(comment 1 "Electrical model only; uncertainty and sources in README.md")
 	)
 	(lib_symbols
-		(symbol "qrp-labs-models:78M33_Functional"
+		(symbol "QRP_Labs:78M33_Functional"
 			(pin_names
 				(offset 0.254)
 			)
@@ -169,7 +169,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "qrp-labs-models:BSS123"
+		(symbol "QRP_Labs:BSS123"
 			(property "Reference" "Q"
 				(at 5.08 1.905 0)
 				(show_name no)
@@ -501,7 +501,7 @@
 				)
 			)
 		)
-		(symbol "qrp-labs-models:C"
+		(symbol "QRP_Labs:C"
 			(pin_numbers
 				(hide yes)
 			)
@@ -658,7 +658,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "qrp-labs-models:Clock_Pads"
+		(symbol "QRP_Labs:Clock_Pads"
 			(pin_names
 				(offset 0.5)
 			)
@@ -779,7 +779,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "qrp-labs-models:MS5351M"
+		(symbol "QRP_Labs:MS5351M"
 			(pin_names
 				(offset 0.5)
 			)
@@ -1026,7 +1026,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "qrp-labs-models:Module_Header_Pads"
+		(symbol "QRP_Labs:Module_Header_Pads"
 			(pin_names
 				(offset 0.5)
 			)
@@ -1453,7 +1453,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "qrp-labs-models:R"
+		(symbol "QRP_Labs:R"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1593,7 +1593,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "qrp-labs-models:Repair_Wire"
+		(symbol "QRP_Labs:Repair_Wire"
 			(pin_names
 				(offset 0.5)
 			)
@@ -1721,7 +1721,7 @@
 		(uuid "3164569d-d74a-4314-a6ea-64598ed30b82")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:78M33_Functional")
+		(lib_id "QRP_Labs:78M33_Functional")
 		(at 74.93 48.26 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -1791,7 +1791,7 @@
 		)
 	)
 	(symbol
-		(lib_id "qrp-labs-models:C")
+		(lib_id "QRP_Labs:C")
 		(at 45.72 62.23 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -1860,7 +1860,7 @@
 		)
 	)
 	(symbol
-		(lib_id "qrp-labs-models:C")
+		(lib_id "QRP_Labs:C")
 		(at 104.14 62.23 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -1929,7 +1929,7 @@
 		)
 	)
 	(symbol
-		(lib_id "qrp-labs-models:C")
+		(lib_id "QRP_Labs:C")
 		(at 137.16 62.23 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -2279,7 +2279,7 @@
 		(uuid "9c9a510f-6164-4ead-b2df-12376b799ef0")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:BSS123")
+		(lib_id "QRP_Labs:BSS123")
 		(at 63.5 115.57 270)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -2349,7 +2349,7 @@
 		)
 	)
 	(symbol
-		(lib_id "qrp-labs-models:BSS123")
+		(lib_id "QRP_Labs:BSS123")
 		(at 63.5 152.4 270)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -2419,7 +2419,7 @@
 		)
 	)
 	(symbol
-		(lib_id "qrp-labs-models:Repair_Wire")
+		(lib_id "QRP_Labs:Repair_Wire")
 		(at 63.5 95.25 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -2549,7 +2549,7 @@
 		(uuid "e6e03b91-5f92-4637-b07b-a2a33fddf133")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:R")
+		(lib_id "QRP_Labs:R")
 		(at 38.1 107.95 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -2618,7 +2618,7 @@
 		)
 	)
 	(symbol
-		(lib_id "qrp-labs-models:R")
+		(lib_id "QRP_Labs:R")
 		(at 86.36 107.95 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -2816,7 +2816,7 @@
 		(uuid "08b32094-682b-4e62-8270-db1df7b8e5eb")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:R")
+		(lib_id "QRP_Labs:R")
 		(at 38.1 144.78 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -2885,7 +2885,7 @@
 		)
 	)
 	(symbol
-		(lib_id "qrp-labs-models:R")
+		(lib_id "QRP_Labs:R")
 		(at 86.36 144.78 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -3083,7 +3083,7 @@
 		(uuid "66877d54-b114-412b-9026-3bd86ae0a6e8")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:MS5351M")
+		(lib_id "QRP_Labs:MS5351M")
 		(at 129.54 118.11 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -3379,7 +3379,7 @@
 		(uuid "449b9e64-f3fe-47fc-b41e-4635559bdaef")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:Clock_Pads")
+		(lib_id "QRP_Labs:Clock_Pads")
 		(at 185.42 107.95 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -3512,7 +3512,7 @@
 		(uuid "d383ebf3-66d1-4f96-81df-7b30f28857b9")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:Clock_Pads")
+		(lib_id "QRP_Labs:Clock_Pads")
 		(at 185.42 134.62 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -3645,7 +3645,7 @@
 		(uuid "a2a90c2d-0515-4273-8649-1e83e03f605f")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:Clock_Pads")
+		(lib_id "QRP_Labs:Clock_Pads")
 		(at 185.42 161.29 0)
 		(unit 1)
 		(exclude_from_sim yes)
@@ -3778,7 +3778,7 @@
 		(uuid "43604112-0eea-4ad4-a954-4fb09d18c78d")
 	)
 	(symbol
-		(lib_id "qrp-labs-models:Module_Header_Pads")
+		(lib_id "QRP_Labs:Module_Header_Pads")
 		(at 241.3 106.68 0)
 		(unit 1)
 		(exclude_from_sim yes)

@@ -27,7 +27,7 @@ The operator is responsible for determining suitability and verifying the assemb
 | [WsprryPico GPIO Shield with GPS](WsprryPico%20GPIO%20Shield%20with%20GPS/README.md) | Direct Pico GP2 BS170 RF amplifier with onboard GNSS and independent local libraries | Placed and routed GPIO/GNSS design; see current validation |
 | [WsprryPico GPIO Shield with GPS - Torroid Edition](WsprryPico%20GPIO%20Shield%20with%20GPS%20-%20Torroid%20Edition/README.md) | GPIO amplifier with a bifilar transformer | Placed and routed within the original outline; all SMT on the underside; physical/RF qualification pending |
 | [WsprryPico Synth Shield with GPS](WsprryPico%20Synth%20Shield%20with%20GPS/README.md) | Pico 2 W TCXO/Si5351A shield with a BS170 amplifier and onboard GNSS | Implemented PCB for the 2200 m–10 m target; see current validation and bias setup |
-| [QRP Labs Modules](QRP%20Labs%20Modules/README.md) | Electrical models of the photographed 25 MHz TCXO and Rev6 synthesizer, with their interconnection | [Reference schematic PDF](QRP%20Labs%20Modules/QRP%20Labs%20Modules.pdf); separate from the proposed synth shield |
+| [QRP Labs electrical models](QRP%20Labs/Electrical%20Models/README.md) | Electrical models of the photographed 25 MHz TCXO and Rev6 synthesizer, with their interconnection | [Reference schematic PDF](QRP%20Labs/Electrical%20Models/QRP%20Labs%20Modules.pdf); separate from the proposed synth shield |
 | [RPi Full-Size HAT Template](RPi%20Full-Size%20HAT%20Template/README.md) | Official full-size HAT geometry and complete 40-pin interface | KiCad project template |
 | [RPi Zero HAT Template](RPi%20Zero%20HAT%20Template/README.md) | Zero-size uHAT geometry and complete HAT+ capable 40-pin interface | KiCad project template |
 | [WsprryPi Zero GPIO BS170](WsprryPi%20Zero%20GPIO%20BS170/README.md) | Zero-size Raspberry Pi GPIO RF amplifier with a single BS170 | **Ready for order:** headers and BS170 fitted by hand after manufacture; see [fabrication and assembly notes](WsprryPi%20Zero%20GPIO%20BS170/FABRICATION-NOTES.md) |
@@ -35,6 +35,8 @@ The operator is responsible for determining suitability and verifying the assemb
 [Project-local Pico 2 W library assets](Pico%202W%20Wattmeter%20Shield/pico-2w-libs/README.md) include a symbol, footprints, and STEP model with documented compatibility and provenance limits. They are stored inside the Wattmeter Shield project; the Shield Template uses its own independent local libraries.
 
 ## Open a design
+
+The [QRP Labs KiCad library](QRP%20Labs/README.md) provides board-mount symbols, host footprints, and STEP assemblies for the Si5351A Rev6 synthesizer and QLG3 GPS receiver.
 
 Clone [WsprryPi/WsprryPi-PCB-Designs](https://github.com/WsprryPi/WsprryPi-PCB-Designs) into a folder named `WsprryPi PCB Designs` and open the project's `.kicad_pro` file in KiCad. Read its README for assembly requirements, dependencies, and validation limits. Follow the applicable template's instructions to create a new shield or HAT project.
 

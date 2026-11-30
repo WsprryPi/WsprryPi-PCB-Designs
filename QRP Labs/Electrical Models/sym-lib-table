@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "QRP_Labs") (type "KiCad") (uri "${KIPRJMOD}/../QRP_Labs.kicad_sym") (options "") (descr "Electrical models; see README for evidence and uncertainty"))
+)

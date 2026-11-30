@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "QRP_Labs") (type "KiCad") (uri "${QRP_LABS_DIR}/QRP_Labs.pretty") (options "") (descr "QRP Labs daughterboards"))
+)
