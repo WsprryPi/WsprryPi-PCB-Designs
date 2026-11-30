@@ -36,6 +36,8 @@ The operator is responsible for determining suitability and verifying the assemb
 
 ## Open a design
 
+The [Adafruit KiCad library](Adafruit/README.md) provides socketed and directly soldered host footprints, symbols, and STEP models for the PCF8574 GPIO expander breakout (PID 5545).
+
 The [QRP Labs KiCad library](QRP%20Labs/README.md) provides board-mount symbols, host footprints, and STEP assemblies for the Si5351A Rev6 synthesizer and QLG3 GPS receiver.
 
 Clone [WsprryPi/WsprryPi-PCB-Designs](https://github.com/WsprryPi/WsprryPi-PCB-Designs) into a folder named `WsprryPi PCB Designs` and open the project's `.kicad_pro` file in KiCad. Read its README for assembly requirements, dependencies, and validation limits. Follow the applicable template's instructions to create a new shield or HAT project.

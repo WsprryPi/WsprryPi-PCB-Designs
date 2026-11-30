@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Adafruit") (type "KiCad") (uri "${ADAFRUIT_DIR}/Adafruit.kicad_sym") (options "") (descr "Adafruit breakout modules"))
+)
