@@ -113,6 +113,8 @@ L2 uses the builder-confirmed BN43-1502 with two primary turns and four secondar
 
 See the [current validation record](VALIDATION.md) for active findings, exclusions, library checks, and PCB status.
 
+The [TIS-1W model report](model/README.md) compares published and HP 437B bench results with a full-bridge model and extends the sweep from 2200 m through 2 m.
+
 KiCad 10.0.6 exported the single-sheet PDF. Visual review covered the input network, complementary logic paths, four driver packages, transformer, indicator circuit, and USB supply. The two bridge output nets each contain sixteen driver pins and their own pair of coupling capacitors.
 
 The amplifier sheet has zero active ERC findings. Six no-connect markers identify X1 SBU1/SBU2, U6 pin 4, D4 green/red and D5 red. Power flags at TP21 pad 1 (VDD) and pad 2 (GND) identify the supplied rails.
