@@ -1,16 +1,16 @@
 # Buffered BS170 Torroid Prototype
 
-Schematic-only bench prototype for the pinned 18 nH, one-cap design. Open the [KiCad project](Buffered%20BS170%20Torroid%20Prototype.kicad_pro) and its [schematic](Buffered%20BS170%20Torroid%20Prototype.kicad_sch) in KiCad 10. The project provides its own symbols, footprints, and referenced 3D models.
+Prototype B is a schematic-only RF amplifier with a buffered BS170 pair, a 10+10-turn mix 77 winding, an 18 nH trim inductor, and one 100 nF coupling capacitor. Open the [KiCad project](Buffered%20BS170%20Torroid%20Prototype.kicad_pro) and its [schematic](Buffered%20BS170%20Torroid%20Prototype.kicad_sch) in KiCad 10. The project provides its own symbols, footprints, and referenced 3D models.
 
 ## Shared schematic text
 
-In the Schematic Editor, open **File → Schematic Setup → Project → Text Variables** to edit the sheet title, date, revision, section headings, and notes. Edit the variable value there so its references on the sheet stay linked. KiCad stores these values in the `.kicad_pro` file.
+In the Schematic Editor, open **File → Schematic Setup → Project → Text Variables** to edit the sheet title, date, revision, section headings, and notes. KiCad stores these values in the `.kicad_pro` file and uses them wherever the sheet references the variables.
 
 The J11 pinout uses `POWER_INPUT_PINOUT`, the watchdog note uses `CLOCK_WATCHDOG_NOTE`, and the load-switch measurement note uses `DRAIN_CURRENT_NOTE`. The PA sequencing note uses `PA_ENABLE_NOTE`. The notes follow the symbols’ KiCad IDs, so their displayed references and net names update when the symbols are renumbered.
 
 ## Schematic reference numbers
 
-The saved schematic groups component numbers by circuit section.
+Reference numbers identify the circuit section.
 
 | Section | Range | Main references |
 | --- | --- | --- |
@@ -42,19 +42,17 @@ Connect common ground first and hold PA_EN low while applying power. Raise PA_EN
 
 - U31 (SN74LVC1G123DCUR) runs from 3.3 V and detects falling edges of the incoming clock at J51. B is held high and PA_EN drives active-low CLR. R31 (33 kΩ) and C32 (1 nF C0G) set a nominal 33 µs RC time constant. The actual one-shot pulse width depends on the device and timing parts. The longest operating clock period is about 7.4 µs.
 - U31 Q drives U51's `CLOCK_OK` input. U51 (SN74LVC1G08DBVR) passes the clock to U61 when `CLOCK_OK` is high and drives `CLOCK_DRV` low when it is low. A low input clock cuts drive immediately. If J51 stalls high, U31 times out and U51 forces drive low. Raising PA_EN while J51 is low can create one `CLOCK_OK` pulse. U51's other input is low during that pulse, which keeps the gates low. The clock can restart the gate drive automatically while PA_EN stays high.
-- PA_EN directly controls U21 and clears U31 when low. U21 supplies both U61 VCCB and the drain feed through R21. Every downstream 5 V load is on `5V_SW`, including during QRSS spaces. The 3.3 V logic stays powered while switched 5 V is off. R22 and U21's QOD discharge the downstream capacitors after PA_EN goes low.
+- PA_EN directly controls U21 and clears U31 when low. U21 supplies U61 VCCB directly through `5V_SW` and feeds the transformer through R21. Both 5 V loads stay powered during QRSS spaces. The 3.3 V logic stays powered while switched 5 V is off. R22 and U21's QOD discharge the downstream capacitors after PA_EN goes low.
 - R32 (10 kΩ) pulls `CLOCK_OK` low if U31 goes high impedance. U61 isolates its outputs if either supply is lost completely, and R63 (22 kΩ) pulls the shared gate-drive node low. PA_EN still controls drain power if the local 3.3 V rail drops. U31 monitors J51. The design covers a stalled input clock, with analog brownouts and faults inside U61 requiring separate qualification. [TI watchdog datasheet](https://www.ti.com/lit/ds/symlink/sn74lvc1g123.pdf) · [TI AND-gate datasheet](https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf) · [TI buffer datasheet](https://www.ti.com/lit/ds/symlink/sn74lvc2t45.pdf)
 
-Once the watchdog has armed, U51 passes the clock digitally. The first pulse after a gap can be skipped or shortened while the watchdog arms. The clock gate adds a short delay, and the RF network determines how the carrier settles. The load-switch ramp applies when PA_EN powers up the circuit for a message. The PA has no deliberate RF-envelope ramp between QRSS symbols.
+After a clock gap, the watchdog may skip or shorten the first pulse before U51 passes the clock. The RF network sets the carrier settling time once gate drive begins. The 5 V supply ramps when PA_EN goes high and stays on between QRSS symbols. The clock keys the carrier directly during the message.
 
 ## Circuit
 
-- U61 is the SN74LVC2T45DCUR. Both inputs share `CLOCK_DRV` and the two outputs share a wired node. The raw output drives Q71 and Q72 through separate 120 Ω gate resistors, with the two sources grounded. The gate drive sets the DC level.
-- U21 switches the common 5 V feed, including the original CT and output-discharge components. R21 remains 1 Ω, 0.25 W, and C23/C24 bypass the transformer feed. The 10 µF part specified at C24 must provide at least 4.7 µF effective at 5 V. The buffer activity detector and power LED are retained from the buffer design used in the model.
-- T81 is hand-wound with 10+10 bifilar turns on the coated Fair-Rite 5977000621 mix 77 core. Pin 1 goes to the bypassed supply. The two dotted starts are pins 1 and 3. Pins 2 and 3 join at the common drain node for series-aiding phasing. Pin 4 feeds L81, the Coilcraft 0603HP-18NXJRW 18 nH trim, followed by the single C81 Walsin 1206N104J500CT 100 nF C0G, 50 V coupling capacitor.
+- U61 is the SN74LVC2T45DCUR. Both inputs share `CLOCK_DRV`. The two outputs connect in parallel and drive Q71 and Q72 through separate 120 Ω gate resistors. Both MOSFET sources connect to ground.
+- U21 switches the common 5 V feed. R21 is a 1 Ω, 0.25 W current-sense shunt, and C23/C24 bypass the transformer feed. C24 is 10 µF nominal and must provide at least 4.7 µF effective capacitance at 5 V.
+- Wind T81 with 10+10 bifilar turns on the coated Fair-Rite 5977000621 mix 77 core. Pin 1 goes to the bypassed supply. The two dotted starts are pins 1 and 3. Pins 2 and 3 join at the common drain node for series-aiding phasing. Pin 4 feeds L81, the Coilcraft 0603HP-18NXJRW 18 nH trim, followed by the single C81 Walsin 1206N104J500CT 100 nF C0G, 50 V coupling capacitor.
 - J11 is a standard four-pin 2.54 mm bench header. J51 and J81 use the Adafruit 1865 SMA interface. The band filter is external so the same PA can be tested across the sweep.
-
-The prototype retains the mix 77 winding. See the [steady-state RF sweep](#steady-state-rf-sweep) for the mix 43 comparison and the 1 W results.
 
 ## Library provenance
 
@@ -67,21 +65,23 @@ The prototype retains the mix 77 winding. See the [steady-state RF sweep](#stead
 
 ### Current saved schematic
 
-After section-by-section re-annotation on 2026-11-26, KiCad 10.0.6 ERC reported **zero errors and zero warnings**, with no ignored checks. All 44 numbered components retained their symbol IDs, and all 26 nets matched the pre-annotation snapshot pin for pin.
+The KiCad 10.0.6 ERC report dated 2026-11-26 shows **zero errors and zero warnings**, with no ignored checks. The saved schematic matches the reviewed 26-net connectivity pin for pin. Connections use drawn wires, matching net labels, and GND symbols on the 50 mil connection grid.
 
-The rendered schematic resolved all 16 shared text variables. J11 shows pins 1–4 as `+5V`, `+3V3`, `GND`, and `PA_EN`. The watchdog note shows **33 µs** from R31 (33 kΩ) and C32 (1 nF C0G), with U51 driving `CLOCK_DRV` low via `CLOCK_OK`. The load-switch notes show `PA_EN` switching `5V_SW` and identify TP21/TP22 across R21. Temporary test copies also verified the ps and ns output and the unit-error messages, which now name R31 and C32.
+All 16 shared text variables resolve in the rendered schematic. J11 shows pins 1–4 as `+5V`, `+3V3`, `GND`, and `PA_EN`. The watchdog note shows **33 µs** from R31 (33 kΩ) and C32 (1 nF C0G), with U51 driving `CLOCK_DRV` low via `CLOCK_OK`. The load-switch notes show `PA_EN` switching `5V_SW` and identify TP21/TP22 across R21. Unit-format checks cover ps, ns, and µs. The unit-error messages identify the relevant component, R31 or C32.
 
 ### Pinned schematic
 
-Prototype B is the final schematic for the 18 nH trim and single 100 nF C0G coupling capacitor. The local snapshot in `generated/pinned/18nH-one-cap/` was refreshed on 2026-11-26 with the section reference numbers and shared text variables. It includes the KiCad project, schematic, local libraries, netlist, PDF, ERC report, and `SHA256SUMS`. The snapshot is schematic-only and Git-ignored. The previous snapshot is available locally at `generated/pinned/18nH-one-cap-pre-section-numbering/`.
-
-KiCad 10.0.6 ERC reported **zero errors and zero warnings** on the pinned copy, with every rule enabled and no exclusions. All 26 nets match the reviewed netlist pin for pin. Connections use drawn wires, matching net labels, and GND symbols on the 50 mil connection grid. The regenerated PDF shows the J11 pinout, the calculated 33 µs RC time constant from R31/C32, and the TP21/TP22 measurement across R21.
+The Git-ignored snapshot at `generated/pinned/18nH-one-cap/` contains the KiCad project, schematic, local libraries, schematic PDF, netlist, ERC report, mix 77 sweep and charts, and `SHA256SUMS`. Its KiCad 10.0.6 ERC report records zero errors, zero warnings, and no exclusions.
 
 ### Steady-state RF sweep
 
-The ngspice 45.2 sweep compares the retained 10+10-turn Fair-Rite 5977000621 mix 77 winding with the same-size 5943000621 mix 43 winding at 17 representative frequencies. Both models use the 18 nH trim, single 100 nF C0G coupling capacitor, and 120 Ω per gate. RF is the fundamental delivered to 50 Ω after the external seven-element C-first filter. Each band uses its own filter. Above 10 m, the model scales the 10 m filter values by frequency. The 8 m and 5 m rows are regional test points.
+The ngspice 45.2 sweep compares the prototype’s 10+10-turn Fair-Rite 5977000621 mix 77 winding with the same-size 5943000621 mix 43 winding at 17 test frequencies from 137.5 kHz to 144.4905 MHz. Both runs use the 18 nH trim, one 100 nF C0G coupling capacitor, and 120 Ω per gate. The model includes a band-specific seven-element C-first low-pass filter for every test frequency, including VHF. The filters are external to the PA, and the reported RF power is the fundamental delivered to 50 Ω after the filter. The 8 m and 5 m rows are regional test points.
 
-Nominal values use 127 nH of total winding leakage and 5 nH of modeled PCB series inductance. The RF ranges span nominal and the four combinations of 95 or 165 nH winding leakage and 0 or 12 nH PCB inductance, at nominal core inductance for each material. The 5 V current and per-transistor dissipation columns show nominal results. The model estimates core DC bias from drain-feed current. Winding fit, actual wound-core impedance, VHF filter behavior, RF output, and thermal performance remain open for prototype validation.
+Nominal values use 127 nH of total winding leakage and 5 nH of modeled PCB series inductance. The RF ranges span nominal and the four combinations of 95 or 165 nH winding leakage and 0 or 12 nH PCB inductance, at nominal core inductance for each material. The 5 V current and per-transistor dissipation columns use the nominal cases. The model estimates core DC bias from drain-feed current. Open bench checks cover winding fit and impedance, VHF filter response, RF output, and thermal performance.
+
+![Log–log plot of simulated mix 77 carrier power versus frequency from 2200 m to 2 m](docs/frequency-power-log-log.png)
+
+The chart shows nominal mix 77 carrier power and the range across the nominal case and four sampled winding and PCB corners. The dashed line marks the 1 W target.
 
 | Band | Test MHz | Mix 77 RF, mW | Mix 77 RF range, mW | Mix 43 RF, mW | Mix 43 RF range, mW | Avg. 5 V, mA (77 / 43) | Heat per BS170, mW (77 / 43) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -103,7 +103,7 @@ Nominal values use 127 nH of total winding leakage and 5 nH of modeled PCB serie
 | 4 m | 70.0925 | 127.3 | 113.8–308.4 | 128.4 | 114.0–312.7 | 106 / 106 | 114 / 113 |
 | 2 m | 144.4905 | 58.2 | 35.6–73.6 | 58.7 | 35.9–74.4 | 74 / 74 | 53 / 54 |
 
-Both windings reach 1 W nominally on 2200 m, 630 m, 160 m, 80 m, and 40 m. At nominal core inductance, 2200 m, 630 m, and 160 m stay above 1 W at every sampled winding and PCB corner. For the retained mix 77 winding, the highest sampled dissipation is 355 mW per BS170 on 60 m and the highest modeled buffer-pin peak is 47.7 mA on 15 m.
+Both windings reach 1 W nominally on 2200 m, 630 m, 160 m, 80 m, and 40 m. At nominal core inductance, 2200 m, 630 m, and 160 m stay above 1 W at every sampled winding and PCB corner. For mix 77, the highest sampled dissipation is 355 mW per BS170 on 60 m and the highest modeled buffer-pin peak is 47.7 mA on 15 m.
 
 Mix 43 adds 5.7 mW on 6 m, 3.7 mW on 5 m, 1.1 mW on 4 m, and 0.5 mW on 2 m. With mix 43 on 2200 m, output drops from 1.204 W to 1.161 W, average 5 V current rises from 377 to 454 mA, and dissipation rises from 185 to 349 mW per BS170. At 2200 m, reducing the mix 43 inductance factor by its catalog tolerance of 25% gives 0.999 W at nominal winding leakage and PCB inductance, or 0.881 W with the alternate DC-bias model. The mix 77 catalog tolerance endpoints of −30% and +25% give 1.176–1.268 W at the same nominal leakage and PCB inductance.
 
@@ -111,6 +111,6 @@ The per-band CSVs, matched corner cases, charts, and model assumptions are avail
 
 ### Keyed and stuck-clock simulations
 
-The keyed transient screen uses the pinned winding and band-filter models at 2200 m, 40 m, and 10 m. It starts with the 5 V rail charged and applies an ideal digital key to the modeled buffer. The cycle-averaged carrier amplitude enters and stays within 10% of its settled value about 15, 11, and 13 µs after the gated clock starts, respectively. These figures cover the modeled RF network and exclude U31 and U51 timing. Bench measurements are needed for actual watchdog timing, RF attack and decay into the band LPF, high-band clock duty cycle, and operation during supply ramps.
+The keyed transient model uses the prototype winding and the band-specific filters for 2200 m, 40 m, and 10 m. It starts with the 5 V rail charged and applies an ideal digital key to the modeled buffer. The cycle-averaged carrier amplitude enters and stays within 10% of its settled value about 15, 11, and 13 µs after the gated clock starts, respectively. These figures cover the modeled RF network and exclude U31 and U51 timing. Open bench checks cover watchdog timing, RF attack and decay into the band filter, high-band clock duty cycle, and operation during supply ramps.
 
-In nominal stuck-high simulations with the 5 V rail still enabled and an assumed 35 µs timeout, the drain peaked at about 32 V on 2200 m, 50.5 V on 40 m, and 39 V on 10 m when the gate drive was muted. The 40 m case reached 50.6 V with a 50 µs timeout. The fault-voltage margin to the BS170's 60 V rating still needs a bench check over winding and load variation. [onsemi BS170 datasheet](https://www.onsemi.com/download/data-sheet/pdf/mmbf170-d.pdf)
+With the 5 V rail enabled and an assumed 35 µs watchdog timeout, simulated drain voltage peaks at about 32 V on 2200 m, 50.5 V on 40 m, and 39 V on 10 m when gate drive stops. On 40 m, the peak is 50.6 V with a 50 µs timeout. The margin to the BS170’s 60 V rating remains a bench check across winding and load variation. [onsemi BS170 datasheet](https://www.onsemi.com/download/data-sheet/pdf/mmbf170-d.pdf)
