@@ -464,7 +464,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/D5_B")
+			(net "/D5_R")
 			(pinfunction "~_1")
 			(pintype "passive")
 			(uuid "35ee405e-1f67-442c-9245-1505ba474a42")
@@ -891,7 +891,7 @@
 				)
 			)
 		)
-		(property "Value" "1206 PPTC, likely 1.0–1.1 A hold"
+		(property "Value" "PolySW-1A-1206"
 			(at 0 1.83 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -914,7 +914,7 @@
 				)
 			)
 		)
-		(property "Description" "1206 polymer resettable fuse, marked JH. Likely hold current 1.0–1.1 A. Exact part number and rating unconfirmed."
+		(property "Description" "Rev 1 nominal 1 A, 1206 resettable PTC, marked JH."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1006,7 +1006,7 @@
 			(size 1.25 1.75)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.2)
-			(net "Net-(Q6-S)")
+			(net "/USBV+")
 			(pintype "passive")
 			(uuid "47a8c35d-b8fa-4966-adb3-741a444ce504")
 		)
@@ -1164,7 +1164,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "VDD")
+			(net "/USBV+")
 			(pinfunction "~_1")
 			(pintype "passive")
 			(uuid "05c93352-84ea-4408-bc44-9890bf222a3e")
@@ -1706,7 +1706,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VBUS")
+			(net "VDD")
 			(pinfunction "~_1")
 			(pintype "passive")
 			(uuid "defb2d52-0747-45b0-b466-140018f54f71")
@@ -3679,7 +3679,7 @@
 				)
 			)
 		)
-		(property "Value" "FBEAD0603"
+		(property "Value" "GZ1608D601TF"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3702,7 +3702,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0603 ferrite bead, 600 ohms at 100 MHz, 200 mA"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3713,7 +3713,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3725,7 +3725,7 @@
 				)
 			)
 		)
-		(property "MPN" "BLM18PG121SN1D"
+		(property "MPN" "GZ1608D601TF"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3737,7 +3737,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14709"
+		(property "LCSC" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -9792,7 +9792,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(Q6-S)")
+			(net "/USBV+")
 			(pinfunction "~_1")
 			(pintype "passive")
 			(uuid "1c0edb7d-13bc-4fba-87ea-5b8261ef14eb")
@@ -10690,7 +10690,7 @@
 			(at -1.475 0.15 180)
 			(size 0.95 0.88)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(D5-R-Pad1)")
+			(net "/D5_R")
 			(pinfunction "R_1")
 			(pintype "passive")
 			(uuid "e8bddf7e-01c9-4fd1-b5ca-8efca401eb4e")
@@ -10699,7 +10699,7 @@
 			(at 1.475 0.15 180)
 			(size 0.95 0.88)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "VDD")
+			(net "/USBV+")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "d922b9f1-c85e-45d5-8791-a70bc3c0cb43")
@@ -10708,7 +10708,7 @@
 			(at 0.4 0.37 180)
 			(size 0.5 0.44)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/D5_B")
+			(net "unconnected-(D5-B-Pad3)")
 			(pinfunction "B_3")
 			(pintype "passive")
 			(uuid "4017d41a-3d1b-4cf0-bfff-393df24507a9")
@@ -10878,7 +10878,7 @@
 			(at 1.475 0.15 180)
 			(size 0.95 0.88)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "VDD")
+			(net "/USBV+")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "67afd29b-1956-48f7-b947-758957f32dc4")
@@ -12326,7 +12326,7 @@
 			(size 1.475 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(Q6-S)")
+			(net "/USBV+")
 			(pinfunction "S_2")
 			(pintype "passive")
 			(uuid "eed45a7f-4fa2-4f35-bc68-ff07d74c7c2b")

@@ -17333,8 +17333,8 @@
 				)
 			)
 		)
-		(property "Value" "FBEAD0603"
-			(at 77.47 181.61 0)
+		(property "Value" "GZ1608D601TF"
+			(at 78.74 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17343,17 +17343,17 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" ""
 			(at 77.47 175.26 0)
 			(hide yes)
 			(effects (font (size 1 1)))
 		)
-		(property "MPN" "BLM18PG121SN1D"
+		(property "MPN" "GZ1608D601TF"
 			(at 77.47 175.26 0)
 			(hide yes)
 			(effects (font (size 1 1)))
 		)
-		(property "LCSC" "C14709"
+		(property "LCSC" ""
 			(at 77.47 175.26 0)
 			(hide yes)
 			(effects (font (size 1 1)))
@@ -17379,7 +17379,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "0603 ferrite bead, 600 ohms at 100 MHz, 200 mA" (hide yes)
 			(at 77.47 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18024,80 +18024,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "logic-buffer-amp:VDD")
-		(at 185.42 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "66fb3c2f-4b8b-4e65-b37b-5dd987a5e41b")
-		(property "Reference" "#PWR029"
-			(at 185.42 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.95 0.95)
-				)
-			)
-		)
-		(property "Value" "VDD"
-			(at 185.42 75.565 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.95 0.95)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 185.42 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 185.42 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45c89942-20d5-44cc-9741-2d406f2a719b")
-		)
-		(instances
-			(project "Quad Logic Buffer Amp"
-				(path "/42fb2efa-c288-4686-a90a-043ad23a327d"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
+(label "USBV+" (at 185.42 77.47 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "1d26ea86-06b1-4994-bc4b-6806bc129f35"))
 	(symbol
 		(lib_id "logic-buffer-amp:GND_Triangle")
 		(at 17.78 116.84 0)
@@ -23540,7 +23467,7 @@
 				)
 			)
 		)
-		(property "Value" "1206 PPTC, likely 1.0–1.1 A hold"
+		(property "Value" "PolySW-1A-1206"
 			(at 73.660 158.750 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23571,7 +23498,7 @@
 				)
 			)
 		)
-		(property "Description" "1206 polymer resettable fuse, marked JH. Likely hold current 1.0–1.1 A. Exact part number and rating unconfirmed." (hide yes)
+		(property "Description" "Rev 1 nominal 1 A, 1206 resettable PTC, marked JH." (hide yes)
 			(at 73.660 161.290 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23596,6 +23523,9 @@
 			)
 		)
 	)
+(wire (pts (xy 68.58 161.29) (xy 68.58 154.94)) (stroke (width 0) (type default)) (uuid "fca87c6f-a803-456a-b507-05c3ada42d2d"))
+(junction (at 68.58 161.29) (diameter 0) (color 0 0 0 0) (uuid "400534f8-ecce-41c0-aa7e-7b1fba090665"))
+(label "USBV+" (at 68.58 154.94 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "3f94967f-e515-4091-adc6-eb17fa4f0d4c"))
 (wire (pts (xy 68.58 175.26) (xy 68.58 161.29)) (stroke (width 0) (type default)) (uuid "b9a33bda-f042-4691-81d4-164bdb90e0ba"))
 (wire (pts (xy 68.58 161.29) (xy 71.12 161.29)) (stroke (width 0) (type default)) (uuid "d9bde3c6-3e4f-48d3-9bf0-945b87a54d84"))
 (wire (pts (xy 76.2 161.29) (xy 83.82 161.29)) (stroke (width 0) (type default)) (uuid "b8f8618c-055d-4256-9116-68429938fc01"))
@@ -23680,17 +23610,90 @@
 			)
 		)
 	)
-(wire (pts (xy 200.66 96.52) (xy 200.66 106.68)) (stroke (width 0) (type default)) (uuid "642eef60-c9dd-41c7-bff7-78405f79c913"))
-(label "D5_B" (at 200.66 106.68 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e6767355-1357-4130-8b73-e32b407a959a"))
+(wire (pts (xy 210.82 96.52) (xy 210.82 106.68)) (stroke (width 0) (type default)) (uuid "642eef60-c9dd-41c7-bff7-78405f79c913"))
+(label "D5_R" (at 210.82 106.68 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e6767355-1357-4130-8b73-e32b407a959a"))
 (wire (pts (xy 205.74 96.52) (xy 205.74 101.6)) (stroke (width 0) (type default)) (uuid "ca69a82a-12f6-49eb-86ca-2b32bd855fae"))
 (label "D5_G" (at 205.74 101.6 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a48559ce-b43c-40aa-9425-733e0114b127"))
-(no_connect (at 210.82 96.52) (uuid "dcb451dd-1961-41ea-b277-ed3dea30df6d"))
-(text "Red cathode unused" (at 210.82 101.6 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "6f461da7-209b-4c40-a7ff-fc2e355716a3"))
+(no_connect (at 200.66 96.52) (uuid "dcb451dd-1961-41ea-b277-ed3dea30df6d"))
 (text "Production D5 indicator driver" (at 27.94 209.55 0) (effects (font (size 1.65 1.65)) (justify left bottom)) (uuid "547bd145-260f-4f11-a7bd-1b90b24bdaf2"))
 (label "VBUS" (at 35.56 175.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "88930c00-fa80-4b62-b07e-2b9744dd9058"))
 (wire (pts (xy 46.99 217.17) (xy 46.99 219.71)) (stroke (width 0) (type default)) (uuid "28877038-d6b0-4bdf-ab9d-0455499c295c"))
-(label "VBUS" (at 46.99 217.17 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "b0da4c06-7f62-43d4-84f9-ecb384890bf3"))
-(text "R12 supply tap inferred from the in-circuit VBUS measurement." (at 27.94 214.63 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "77046211-3749-4b5a-8f15-a1714c727a5c"))
+
+	(symbol
+		(lib_id "logic-buffer-amp:VDD")
+		(at 46.99 217.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e0664922-4077-4963-9ba3-3f81834fe70e")
+		(property "Reference" "#PWR0901"
+			(at 46.99 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 46.99 215.265 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 217.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 217.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 46.99 217.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38e6e50c-54ae-4e45-842c-84b2dd5d9e18")
+		)
+		(instances
+			(project "Quad Logic Buffer Amp"
+				(path "/42fb2efa-c288-4686-a90a-043ad23a327d"
+					(reference "#PWR0901")
+					(unit 1)
+				)
+			)
+		)
+	)
+(text "R12 senses filtered driver VDD." (at 27.94 214.63 0) (effects (font (size 1.05 1.05)) (justify left bottom)) (uuid "77046211-3749-4b5a-8f15-a1714c727a5c"))
 	(symbol
 		(lib_id "logic-buffer-amp:R13")
 		(at 46.990 222.250 0)
@@ -24454,80 +24457,7 @@
 (label "D5_G" (at 76.2 215.9 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fba75b6a-ef09-406f-b1db-fd1f0f11aab7"))
 (wire (pts (xy 123.19 223.52) (xy 123.19 224.79)) (stroke (width 0) (type default)) (uuid "a5be17e2-f93f-4760-8cff-83f0d766f3e3"))
 (label "D5_G" (at 123.19 224.79 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "3ea96951-3b57-4d20-84d5-b8014f5ce8d5"))
-	(symbol
-		(lib_id "logic-buffer-amp:VDD")
-		(at 123.190 218.440 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e0664922-4077-4963-9ba3-3f81834fe70e")
-		(property "Reference" "#PWR0901"
-			(at 123.190 218.440 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.95 0.95)
-				)
-			)
-		)
-		(property "Value" "VDD"
-			(at 123.190 216.535 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.95 0.95)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 123.190 218.440 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.190 218.440 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 123.190 218.440 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "38e6e50c-54ae-4e45-842c-84b2dd5d9e18")
-		)
-		(instances
-			(project "Quad Logic Buffer Amp"
-				(path "/42fb2efa-c288-4686-a90a-043ad23a327d"
-					(reference "#PWR0901")
-					(unit 1)
-				)
-			)
-		)
-	)
+(label "USBV+" (at 123.19 218.44 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "ba827d48-3708-4104-8464-10d13f41844b"))
 (wire (pts (xy 148.59 218.44) (xy 148.59 215.9)) (stroke (width 0) (type default)) (uuid "cb40e43b-a3c1-4dad-9757-cd894338b443"))
-(label "D5_B" (at 148.59 215.9 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "de22965c-e601-48e7-bf35-35a5dbfb4161"))
+(label "D5_R" (at 148.59 215.9 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "de22965c-e601-48e7-bf35-35a5dbfb4161"))
 )

@@ -20,7 +20,9 @@ ERC reports zero active findings.
 
 U8 pins 4/6 and U59 pins 4/6 have individual ERC exclusions for their paralleled output pairs. The reports retain these exclusions and the existing ignored rule categories. No rule thresholds or exclusions are relaxed for this review.
 
-R12 pin 1 is assigned to raw X1 VBUS on the connector side of Q6. This tap is inferred from the reported in-circuit measurement. D5 pin 1 is intentionally unused on the production board and carries a no-connect marker. Routing is on hold. The transformer uses the BN43-1502 footprint with measured lead pitches of 6.5 mm across each pair and 17.5 mm between rows.
+Paul Elliot identified the examined board as Rev 1. His main and LED Control sheets confirm that R12 pin 1 senses filtered VDD after L1. Both indicator anodes and R16’s supply end use USBV+ after Q6 and before R7. D5 uses green through R13 for normal power and red through R15 for a tripped PTC, with blue unused. D4 uses blue for RF activity. The Rev 1 schematic specifies a 1 A 1206 PTC and Paul identifies L1 as GZ1608D601TF (600 Ω at 100 MHz, 200 mA). The saved schematic and PCB implement these Rev 1 assignments. R37 retains its fitted 100 Ω value and L2 retains the builder-confirmed BN43-1502 with 2:4 turns. KiCad 10.0.6 ERC and DRC with schematic parity ran outside the sandbox on 2026-12-02.
+
+Routing is on hold. The transformer uses the BN43-1502 footprint with measured lead pitches of 6.5 mm across each pair and 17.5 mm between rows.
 
 ## PCB findings
 
