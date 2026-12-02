@@ -2,6 +2,14 @@
 
 The drawing uses native symbols, 375 wire segments, branch junctions, and common VDD and GND power symbols. J2 and R6 connect the isolated output return to circuit ground as drawn. U1, U2, U4, and U5 use the reference symbol layout and the local TSSOP-20 footprint. The printed supplier code C6930 identifies [TI SN74ACT244PWR](https://www.lcsc.com/product-detail/C6930.html). The connector and RGB LED symbols reproduce the visible terminal functions. Their physical pin assignments and package selections are recorded below.
 
+## Manufacturer reference documents
+
+Paul Elliot supplied the two Rev 1 schematic sheets for the board examined in this project. Turn Island Systems published the Rev 2 schematic in its TIS-1W guide. These third-party documents retain their original notices.
+
+- Rev 1, sheet 1 of 2. [Main amplifier schematic](references/OneWatt%20v1.pdf)
+- Rev 1, sheet 2 of 2. [LED Control schematic](references/OneWatt%20v1-LED%20Control.pdf)
+- Rev 2. [Complete TIS-1W guide with schematic](references/TIS-1W.pdf) · [Publisher’s copy](https://turnislandsystems.com/wp-content/uploads/2025/09/TIS-1W.pdf)
+
 ## Standalone PCB
 
 The [PCB](Quad%20Logic%20Buffer%20Amp.kicad_pcb) uses an estimated **80 × 30 mm** rectangular outline. The finished instrument is specified as 85 × 30 × 45 mm. Page 4 shows the bare board nearly overhead. In a 1,650-pixel-high rendering, the board spans about 670 × 255 pixels and the USB-C shell spans about 75 pixels. Using the selected shell’s 8.94 mm nominal width gives about 80 × 30.4 mm. The roughly 2.6:1 board aspect ratio also matches the chosen outline. Shell variation, perspective, and edge selection limit the estimate to a few millimetres. The photo shows no distinct mounting holes. The PCB has a 1 mm fillet at each corner. [Product specifications](https://turnislandsystems.com/product/tis-1w-digital-1w-power-amplifier/) · [Board photograph and rendering, page 4](https://turnislandsystems.com/wp-content/uploads/2025/09/TIS-1W.pdf#page=4)
