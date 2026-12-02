@@ -58,25 +58,39 @@ A nominal E24 pair of **160 pF + 75 pF** at each capacitor position gives 235 pF
 
 ### Per-row targets
 
-The full [minimum-loss component table](minimum-loss-values.csv) includes literal mode bounds, capacitor pairs, and worst-window harmonic attenuation. Target values below are calculations, not component tolerances or finished winding specifications.
+Use three separate cores of the listed type. Wind L1 and L5 alike, then wind L3 to its own count. Each pass through the center of the toroid counts as one turn. The [downloadable component table](minimum-loss-values.csv) also gives capacitor pairs, frequency windows, and modeled harmonic attenuation.
 
-| Workbook build | Target minimum | L1 = L5 | L3 | C2 = C4 |
-| --- | ---: | ---: | ---: | ---: |
-| 2200 m | 137.500 kHz | 117.51 µH | 165.18 µH | 24.023 nF |
-| 630 m | 475.900 kHz | 33.951 µH | 47.724 µH | 6.9408 nF |
-| 160 m | 1.838000 MHz | 8.7907 µH | 12.357 µH | 1.7971 nF |
-| 80 m | 3.570000 MHz | 4.5259 µH | 6.3618 µH | 925.24 pF |
-| 60/80 m | 5.288650 MHz | 3.0551 µH | 4.2944 µH | 624.57 pF |
-| 40 m | 7.040000 MHz | 2.2951 µH | 3.2261 µH | 469.19 pF |
-| 30/40 m | 10.140100 MHz | 1.5934 µH | 2.2398 µH | 325.75 pF |
-| 22 m | 13.555475 MHz | 1.1919 µH | 1.6755 µH | 243.67 pF |
-| 20/22 m | 14.097000 MHz | 1.1462 µH | 1.6111 µH | 234.31 pF |
-| 17 m | 18.106000 MHz | 892.38 nH | 1.2544 µH | 182.43 pF |
-| 15/17 m | 21.096000 MHz | 765.90 nH | 1.0766 µH | 156.58 pF |
-| 12 m | 24.926000 MHz | 648.21 nH | 911.17 nH | 132.52 pF |
-| 10/12 m | 28.125950 MHz | 574.46 nH | 807.50 nH | 117.44 pF |
-| 6 m | 50.294400 MHz | 321.26 nH | 451.58 nH | 65.676 pF |
-| 2 m | 144.490000 MHz | 111.82 nH | 157.19 nH | 22.861 pF |
+| Workbook build | Target minimum | L1 = L5 | L3 | C2 = C4 | Candidate toroid | Turns on L1 and L5 (each) | Turns on L3 | Wire (AWG) |
+| --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |
+| 2200 m | 137.500 kHz | 117.51 µH | 165.18 µH | 24.023 nF | T37-3 | 99 | 117 | 34 |
+| 630 m | 475.900 kHz | 33.951 µH | 47.724 µH | 6.9408 nF | T37-2 | 92 | 109 | 30 |
+| 160 m | 1.838000 MHz | 8.7907 µH | 12.357 µH | 1.7971 nF | T37-2 | 47 | 56 | 30 |
+| 80 m | 3.570000 MHz | 4.5259 µH | 6.3618 µH | 925.24 pF | T37-2 | 34 | 40 | 28 |
+| 60/80 m | 5.288650 MHz | 3.0551 µH | 4.2944 µH | 624.57 pF | T37-2 | 28 | 33 | 28 |
+| 40 m | 7.040000 MHz | 2.2951 µH | 3.2261 µH | 469.19 pF | T37-6 | 28 | 33 | 28 |
+| 30/40 m | 10.140100 MHz | 1.5934 µH | 2.2398 µH | 325.75 pF | T37-6 | 23 | 27 | 28 |
+| 22 m | 13.555475 MHz | 1.1919 µH | 1.6755 µH | 243.67 pF | T37-6 | 20 | 24 | 28 |
+| 20/22 m | 14.097000 MHz | 1.1462 µH | 1.6111 µH | 234.31 pF | T37-6 | 20 | 23 | 28 |
+| 17 m | 18.106000 MHz | 892.38 nH | 1.2544 µH | 182.43 pF | T37-6 | 17 | 20 | 28 |
+| 15/17 m | 21.096000 MHz | 765.90 nH | 1.0766 µH | 156.58 pF | T37-6 | 16 | 19 | 28 |
+| 12 m | 24.926000 MHz | 648.21 nH | 911.17 nH | 132.52 pF | T37-6 | 15 | 17 | 28 |
+| 10/12 m | 28.125950 MHz | 574.46 nH | 807.50 nH | 117.44 pF | T37-2 | 12 | 14 | 28 |
+| 6 m | 50.294400 MHz | 321.26 nH | 451.58 nH | 65.676 pF | T37-17 | 15 | 17 | 28 |
+| 2 m | 144.490000 MHz | 111.82 nH | 157.19 nH | 22.861 pF | T25-17 | 10 | 11 | 28 |
+
+Wire gauges refer to enameled copper magnet wire. The core and wire selections for 630 m through 2 m come from the “Hand-Wound Inductors” sheet in the [original filter workbook](reference/LPF-Values.xlsx). The 2200 m row uses the winding described below. Starting counts are the nearest whole turn to `√(L/A_L)`, with L in nH. The nominal inductance factors in nH/turn² are 4.0 for T37-2, 12.0 for T37-3, 3.0 for T37-6, 1.5 for T37-17, and 1.2 for T25-17. [T37-2](https://datasheets.micrometals.com/T37-2-DataSheet.pdf) · [T37-3](https://datasheets.micrometals.com/T37-3-DataSheet.pdf) · [T37-6](https://datasheets.micrometals.com/T37-6-DataSheet.pdf) · [T37-17](https://datasheets.micrometals.com/T37-17-DataSheet.pdf) · [T25-17](https://datasheets.micrometals.com/T25-17-DataSheet.pdf)
+
+Measure each winding with its final lead length and adjust to the listed inductance. The modeled attenuation assumes those target inductances. On 80 m, for example, 34 and 40 turns give nominal values of 4.624 and 6.400 µH before adjustment. At 6 m and 2 m, verify the assembled response at the carrier and harmonics because lead inductance and winding self-capacitance become significant.
+
+The 630 m windings still need a fit check. At 92 and 109 turns of AWG 30, both exceed the T37-2 single-layer count of 42 and approach its full-winding figure of 117. [T37-2 winding data](https://datasheets.micrometals.com/T37-2-DataSheet.pdf)
+
+### 2200 m winding fit
+
+Use three **Micrometals T37-3** cores and **AWG 34 single-build enameled copper wire** for the prototype. The nominal 99-turn end coils give 117.612 µH each, and the 117-turn center coil gives 164.268 µH. The targets at 137.5 kHz are 117.51 and 165.18 µH. Micrometals specifies the inductance factor at 10 kHz with ±10% tolerance. At its lower limit, the center coil may need about 124 turns. The original T37-2 would need 203 turns at nominal on that same coil, exceeding its published full-winding count of 181 for AWG 32. [T37-3 datasheet](https://datasheets.micrometals.com/T37-3-DataSheet.pdf) · [T37-2 winding data](https://datasheets.micrometals.com/T37-2-DataSheet.pdf)
+
+- **Space in the hole.** The coated T37-3 has a minimum 4.83 mm bore. Elektrisola lists a maximum finished diameter of 0.183 mm for single-build AWG 34. Allowing 300° of winding arc and reserving 60° for the leads, the first two layers have room for approximately 66 and 61 close-wound turns. The estimate divides each layer’s wire-center arc length by the finished wire diameter, using diameters of 4.83 − 0.183 mm and 4.83 − 3 × 0.183 mm. That gives 127 turns, with only three to spare at the low inductance-factor limit. Gaps and crossovers consume some of that margin. [Core dimensions](https://datasheets.micrometals.com/T37-3-DataSheet.pdf) · [Wire dimensions](https://www.elektrisola.com/Attachments/TechnicalDataBySize/ELEKTRISOLA_EnCuWire_NEMAmetric_Datasheet_eng.pdf)
+- **Space on the board.** Two wire layers add 0.732 mm across each overall dimension. Using the maximum coated core dimensions, the wound body is approximately **10.64 mm diameter × 4.49 mm thick**, inside the **11.92 × 5.02 mm** upright footprint courtyard. For a coil centered at L3, the nearest capacitor row is 4.25 mm away. Its 1.05 mm courtyard half-width leaves about 0.95 mm to the estimated winding. A 3.5 mm thick capacitor centered on that row would leave about 0.25 mm. Check the actual capacitor body, winding crossovers, and formed leads before soldering. [Inductor footprint](../libraries/footprints/WsprryPi%20LPF-LCL.pretty/L_Axial_Horiz_Torroid_Vert_12mm_D5mm_P10.2mm.kicad_mod) · [Board layout](../WsprryPi%20LPF-LCL.kicad_pcb)
+- **RF check.** Measure L and Q of the finished coils at 137.5 kHz, then check assembled insertion loss, harmonic rejection, and temperature at the intended output power. The fine wire and multilayer winding add resistance and self-capacitance. The published ideal filter response excludes these effects. Physical fit and power handling remain unverified.
 
 ## Real component loss and tuning sensitivity
 

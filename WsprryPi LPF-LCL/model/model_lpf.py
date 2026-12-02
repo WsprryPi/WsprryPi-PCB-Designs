@@ -20,11 +20,11 @@ Z0 = 50.0
 NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 
 
-def workbook_rows():
+def workbook_rows(sheet_number=1):
     with ZipFile(REFERENCE / "LPF-Values.xlsx") as z:
         strings = ["".join(t.itertext()) for t in
                    ET.fromstring(z.read("xl/sharedStrings.xml"))]
-        root = ET.fromstring(z.read("xl/worksheets/sheet1.xml"))
+        root = ET.fromstring(z.read(f"xl/worksheets/sheet{sheet_number}.xml"))
         rows = []
         for row in root.findall(".//m:sheetData/m:row", NS):
             cells = {}

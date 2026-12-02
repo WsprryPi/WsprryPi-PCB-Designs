@@ -11,6 +11,8 @@ import re
 from model_lpf import HERE, REFERENCE, Z0, cap_pair, eng, network, prototype, workbook_rows
 
 TOP_ZERO = math.cos(math.pi/10)
+# Micrometals nominal inductance factors. Datasheets are linked in MINIMUM-LOSS.md.
+CORE_AL_NH = {"T37-2": 4.0, "T37-3": 12.0, "T37-6": 3.0, "T37-17": 1.5, "T25-17": 1.2}
 
 
 def frequency_window(text):
@@ -100,22 +102,33 @@ def main():
                        "maximum_ideal_loss_across_all_listed_modes_dB": worst,
                        "rows": len(rows), "QRSS_rows": 13}, "bands": rows}
     (HERE/"minimum-loss-results.json").write_text(json.dumps(data, indent=2)+"\n")
+    # The reference winding sheet adds spaces and footnote marks to band labels.
+    windings = {row["A"].replace(" ", "").rstrip("*†"): (row["B"], int(row["G"].removeprefix("AWG ")))
+                for row in workbook_rows(sheet_number=2) if row.get("G")}
+    # LCL-specific winding for the existing footprint. See the 2200 m fit calculation.
+    windings["2200m"] = ("T37-3", 34)
     with (HERE/"minimum-loss-values.csv").open("w", newline="") as out:
-        writer = csv.writer(out)
+        writer = csv.writer(out, lineterminator="\n")
         writer.writerow(["Band", "Target_minimum_Hz", "WSPR_low_Hz", "WSPR_high_Hz", "QRSS_low_Hz", "QRSS_high_Hz",
                          "L1_L5_H", "L3_H", "C2_C4_F", "Candidate_cap_pair", "Rounded_target_loss_dB",
                          "Worst_ideal_mode_loss_dB", "Worst_rounded_mode_loss_dB", "Worst_mode_2f_attenuation_dB",
-                         "Worst_mode_3f_attenuation_dB"])
+                         "Worst_mode_3f_attenuation_dB", "Candidate_core", "AL_nH_per_turn_squared",
+                         "Starting_turns_L1_L5_each", "Starting_turns_L3", "Magnet_wire_AWG"])
         for r in rows:
             v = r["minimum_design_SI"]
             pair = " + ".join(eng(p,"C") for p in r["cap_pair_F"] if p)
+            core, wire_awg = windings[r["band"].replace(" ", "")]
+            al = CORE_AL_NH[core]
+            end_turns = round(math.sqrt(v[0] * 1e9 / al))
+            middle_turns = round(math.sqrt(v[2] * 1e9 / al))
             writer.writerow([r["band"],r["target_minimum_Hz"], *r["mode_windows_Hz"]["WSPR"],
                              *r["mode_windows_Hz"].get("QRSS", ("", "")), v[0],v[2],v[1],pair,
                              r["rounded_attenuation_dB_f0_2f0_3f0_4f0_5f0"][0],
                              max(x["fundamental"]["maximum_dB"] for x in r["exact_modes"].values()),
                              max(x["maximum_dB"] for x in r["rounded_modes"].values()),
                              min(x["second_harmonic"]["minimum_dB"] for x in r["exact_modes"].values()),
-                             min(x["third_harmonic"]["minimum_dB"] for x in r["exact_modes"].values())])
+                             min(x["third_harmonic"]["minimum_dB"] for x in r["exact_modes"].values()),
+                             core, al, end_turns, middle_turns, wire_awg])
     print(json.dumps(data["checks"], indent=2))
     for r in rows:
         v = r["minimum_design_SI"]
