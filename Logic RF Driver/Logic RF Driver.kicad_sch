@@ -3329,6 +3329,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Adafruit"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1865"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product URL" "https://www.adafruit.com/product/1865"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0b351efa-9748-4cf9-bcd5-2a4e0c90f540")
 		)
@@ -3343,9 +3376,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "1865" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Product URL" "https://www.adafruit.com/product/1865" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 	)
 	(symbol
 		(lib_id "SN74LVC2T45_Amp:GND")
@@ -4525,6 +4555,39 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Adafruit"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1865"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product URL" "https://www.adafruit.com/product/1865"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3e16abde-0165-43dc-9265-831050e6ab87")
 		)
@@ -4539,9 +4602,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Adafruit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "1865" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Product URL" "https://www.adafruit.com/product/1865" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 	)
 	(symbol
 		(lib_id "SN74LVC2T45_Amp:Conn_01x03")
@@ -4599,9 +4659,42 @@
 		)
 		(property "Description" "Power connector: Adafruit 2136 or straight 1x3 header; 2.54 mm pitch"
 			(at 40.64 77.47 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Adafruit"
+			(at 40.64 76.2 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2136"
+			(at 40.64 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product URL" "https://www.adafruit.com/product/2136"
+			(at 40.64 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4625,9 +4718,6 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Adafruit" (at 40.64 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "2136" (at 40.64 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Product URL" "https://www.adafruit.com/product/2136" (at 40.64 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
 	)
 	(symbol
 		(lib_id "SN74LVC2T45_Amp:R_US")
