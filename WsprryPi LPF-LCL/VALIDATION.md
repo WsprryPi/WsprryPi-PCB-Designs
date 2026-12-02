@@ -1,5 +1,11 @@
 # WsprryPi LPF-LCL validation
 
+## End inductor placement and ground stitching, 2026-12-02
+
+L1 moved 1.25 mm toward J2 and L5 moved 0.75 mm toward J3, giving both a 10.25 mm horizontal spacing from L3. All 101 ground stitching via centers lie within the saved ground fills on both copper layers. The back ground pour is continuous. Eight tented via centers fall within the back silkscreen band-ID box. The front and back copper and silkscreen plots were visually inspected. Physical winding fit and RF performance remain unverified. [End winding clearance](model/MINIMUM-LOSS.md#end-winding-clearance)
+
+KiCad 10.0.6 checked the saved board with SHA-256 `75401137b8192a461b5ecaa37febf37bf61dc89a65875b2df9673ed9fe1952d7`. ERC reported zero violations. DRC with all severities and schematic parity reported zero violations, unconnected items, or parity issues on both the saved fills and an independent in-memory refill. The project checker passed with a fresh schematic netlist, including the placement grid, board outline, headers, SMA geometry, local libraries, capacitor mounting pitches, and five-element filter connectivity.
+
 ## Capacitor row placement, 2026-12-02
 
 KiCad 10.0.6 checked the saved PCB (SHA-256 `6997eef7571a00be919f4282a4e69f0b3e9b14eb051f610741a5d8c02466cd08`) with the upper and lower capacitor rows at Y = 94.25 and 104.00 mm. The first refill identified a 0.1625 mm gap between a ground via and the upper RF track against the 0.20 mm clearance rule. Moving that via from Y = 95.63 to 95.75 mm cleared the finding. DRC passed with saved zone refill and again on reopening the saved board, with zero violations, unconnected items, or schematic parity issues. ERC passed with zero violations. The project checker passed against a fresh netlist, including the placement grid, fixed interfaces, capacitor pitches, and filter connectivity. The front layout plot was visually inspected. The [winding fit notes](model/MINIMUM-LOSS.md#capacitor-clearance-at-l3) give the calculated component clearances. Physical fit remains unverified.

@@ -106,6 +106,18 @@ For each side, subtract half the winding thickness and half the capacitor thickn
 
 A centered **1.6 mm** capacitor leaves **0.76 mm** to either board edge. A centered **3.5 mm** body overhangs by about **0.19 mm** on each row. Check the installed capacitor thickness and available carrier clearance when selecting parts.
 
+### End winding clearance
+
+L1 and L5 sit at X = 126.50 and 147.00 mm, respectively, each 10.25 mm along X from L3. With the end coils perpendicular to L3, the estimated gap on either side is the 10.25 mm spacing less half the end winding’s thickness and half the center winding’s diameter.
+
+| Winding case | End winding thickness | L3 diameter | Gap from either end winding to L3 |
+| --- | ---: | ---: | ---: |
+| 2200 m, two layers on all coils | 4.492 mm | 10.642 mm | 2.68 mm |
+| 630 m, three layers on all coils | 5.464 mm | 11.614 mm | 1.71 mm |
+| 630 m, fourth layer at the outer diameter of L3 | 5.464 mm | 12.182 mm | 1.43 mm |
+
+Each calculated gap exceeds the corresponding L3 clearance to either 1.6 mm capacitor body in the table above. For the 630 m end windings, the nearest header pad edges are 2.45 mm from the estimated L1 body and 2.91 mm from L5. The nearer long board edge remains about 0.50 mm from either 11.614 mm diameter end winding. These estimates assume centered coils and exclude lead bends and solder fillets. [Board layout](../WsprryPi%20LPF-LCL.kicad_pcb)
+
 ## Real component loss and tuning sensitivity
 
 With the existing illustrative model `Rcoil = ωL/Q`, ideal capacitors, and fixed target values:
