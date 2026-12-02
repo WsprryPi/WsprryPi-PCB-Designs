@@ -1,6 +1,12 @@
-# WsprryPi LPF-LCL validation — Adafruit SMA update
+# WsprryPi LPF-LCL validation
 
-Date: **2026-11-22**. Connector replacement on the development design, based on repository HEAD `79b16fbc4cead7a90698ba5cb952b9d7eec6038f`. Both independent LPF projects now use **Adafruit 1865**. Exact current source/library/rule hashes are in [source-hashes.json](validation/source-hashes.json).
+## Capacitor row placement, 2026-12-02
+
+KiCad 10.0.6 checked the saved PCB (SHA-256 `6997eef7571a00be919f4282a4e69f0b3e9b14eb051f610741a5d8c02466cd08`) with the upper and lower capacitor rows at Y = 94.25 and 104.00 mm. The first refill identified a 0.1625 mm gap between a ground via and the upper RF track against the 0.20 mm clearance rule. Moving that via from Y = 95.63 to 95.75 mm cleared the finding. DRC passed with saved zone refill and again on reopening the saved board, with zero violations, unconnected items, or schematic parity issues. ERC passed with zero violations. The project checker passed against a fresh netlist, including the placement grid, fixed interfaces, capacitor pitches, and filter connectivity. The front layout plot was visually inspected. The [winding fit notes](model/MINIMUM-LOSS.md#capacitor-clearance-at-l3) give the calculated component clearances. Physical fit remains unverified.
+
+## Adafruit SMA update, 2026-11-22
+
+Date: **2026-11-22**. Connector replacement on the development design, based on repository HEAD `79b16fbc4cead7a90698ba5cb952b9d7eec6038f`. Both independent LPF projects now use **Adafruit 1865**. Source/library/rule hashes for the SMA update are in [source-hashes.json](validation/source-hashes.json).
 
 Rechecked for commit on **2026-11-23** using KiCad **10.0.6 outside the sandbox**. Current saved boards were refilled, checked with schematic parity, and visually reviewed. Reports and source hashes were refreshed. The original board's saved Samtec/Adafruit mismatch was repaired to retain the requested Adafruit connector selection. Recorded edge-rule control tests date from 2026-11-22.
 
