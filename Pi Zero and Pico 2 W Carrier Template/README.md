@@ -33,7 +33,7 @@ Coordinates are millimetres from the upper-left corner, with X increasing rightw
 | Antenna opening | The 9 × 14 mm keepout spans X = 49.17 to 58.17 and Y = 12.01 to 26.01. The opening extends to the right edge around the lower-right mounting land. |
 | Lower mounting lands | Each exposed upper shoulder follows an R3.33 mm arc concentric with its mounting hole, leaving 0.23 mm around the Ø6.20 mm land. At each outside edge a 0.17 mm tangent straight joins the shoulder to the R3.33 mm bottom corner. |
 | Upper cutout lips | R0.90 mm at the outer ends of the USB and antenna openings. |
-| Inside fillets | The USB wall tapers 2.18° into one R0.50 mm tangent blend at the lower-left mounting relief. The antenna opening also uses an R0.50 mm transition at the lower-right relief. The other inside fillets are R1.0 mm. |
+| Inside fillets | The USB wall is vertical at X = 6.005 mm and has a nominal R0.10 mm tangent blend at the lower-left mounting relief. The antenna opening also uses an R0.50 mm transition at the lower-right relief. The other inside fillets are R1.0 mm. |
 
 ## Validation
 
@@ -41,7 +41,7 @@ KiCad 10.0.6 ERC reports 86 errors for the unwired schematic (71 unconnected pin
 
 CLI schematic-parity DRC reports 80 “No corresponding pin found in schematic” warnings. A separate comparison of the exported schematic netlist against the PCB matched all 80 reference, pin, and net assignments and both schematic instance paths. Native editor parity remains unverified. The PCB and schematic exports were visually inspected. The 24 locked outline segments and arcs form one closed perimeter.
 
-Physical fit, cable-overmold clearance, mounting hardware, fabrication tolerance at the 0.23 mm margin, and installed antenna performance remain unverified. The template carries no application routing or HAT identification circuit.
+Physical fit, cable-overmold clearance, mounting hardware, fabrication tolerance at the 0.23 mm margin, tooling for the R0.10 mm inside radius, and installed antenna performance remain unverified. The template carries no application routing or HAT identification circuit.
 
 ## Sources
 
