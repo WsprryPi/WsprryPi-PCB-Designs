@@ -2,7 +2,7 @@
 
 A two-layer, 65 × 30 mm KiCad carrier for either a Raspberry Pi Zero or a Raspberry Pi Pico 2 W. Both hosts mate on the underside. The independent 40-pin interfaces are unwired so each derived project can define its own GPIO and power connections.
 
-![Recessed USB baseline showing the Pico, mounting lands, header positions, and antenna opening](recessed-usb-baseline.png)
+![Rounded carrier baseline with the Pico fitted and enlarged views of the two lower mounting lands](recessed-usb-baseline.png)
 
 ## Start a design
 
@@ -24,16 +24,17 @@ Coordinates are millimetres from the upper-left corner, with X increasing rightw
 | Carrier | 65 × 30 × 1.6 mm, outer corner radius 3 mm |
 | Pi mounting holes | Ø2.75 mm non-plated, centered at X = 3.50 and 61.50, Y = 3.50 and 26.50. Each has a Ø6.20 mm clear land. |
 | Pi header | Pin 1 at (8.37, 7.31), pin 2 at (8.37, 4.77) |
-| Pico header | Pin 1 at (8.54, 9.32), pin 40 at (8.54, 27.10) |
-| USB opening | 6.005 mm deep from the left edge, Y = 13.17 to 23.17. The template USB face is flush with the inner edge. |
-| Antenna opening | The 9 × 14 mm clear rectangle spans X = 49.17 to 58.17, Y = 11.21 to 25.21. The cut continues to the right edge and steps around the lower-right mounting land. |
-| Closest clearances | 0.23 mm from the lower-left mounting land to the USB cutout and 0.57 mm from that land to the projected Pico PCB. The 7.7 mm USB reference leaves 1.15 mm per side in the opening. |
+| Pico header | Pin 1 at (8.54, 10.12), pin 40 at (8.54, 27.90) |
+| USB opening | The receptacle face is at X = 6.005 mm. The rounded recess leaves at least 1.15 mm on either side of the 7.7 mm receptacle reference at its face. Along the plug approach, the lower clearance narrows to 0.35 mm above the lower-left land. |
+| Antenna opening | The 9 × 14 mm keepout spans X = 49.17 to 58.17 and Y = 12.01 to 26.01. The opening extends to the right edge around the lower-right mounting land. |
+| Lower mounting lands | Both cutouts follow R3.33 mm arcs centered on the holes, leaving 0.23 mm from each Ø6.20 mm land to the board edge. |
+| Inside fillets | R1.0 mm throughout, with one R0.5 mm transition between the antenna opening and the lower-right relief to retain the full rectangular antenna keepout. |
 
 ## Validation
 
-KiCad 10.0.6 ERC reports 86 errors for the unwired schematic (71 unconnected pins, 13 undriven power inputs, and two undriven signal inputs). DRC reports one overlapping socket courtyard and 20 Pico plated holes intersecting the Pi socket courtyard. These findings remain visible at the baseline placement. Fit one host socket set and verify its underside body and solder joints against the unused pad row. DRC also reports nine unrouted connections among the Pi interface’s repeated power and ground pads.
+KiCad 10.0.6 ERC reports 86 errors for the unwired schematic (71 unconnected pins, 13 undriven power inputs, and two undriven signal inputs). DRC reports zero rule violations and nine unrouted connections among the Pi interface’s repeated power and ground pads.
 
-CLI schematic-parity DRC reports 80 “No corresponding pin found in schematic” warnings. A separate comparison of the exported schematic netlist against the PCB matched all 80 reference, pin, and net assignments and both schematic instance paths. Native editor parity remains unverified. The PCB and schematic exports were visually inspected. The 18 locked perimeter primitives form one closed outline and match the reference vertices.
+CLI schematic-parity DRC reports 80 “No corresponding pin found in schematic” warnings. A separate comparison of the exported schematic netlist against the PCB matched all 80 reference, pin, and net assignments and both schematic instance paths. Native editor parity remains unverified. The PCB and schematic exports were visually inspected. The 27 locked outline segments and arcs form one closed perimeter.
 
 Physical fit, cable-overmold clearance, mounting hardware, fabrication tolerance at the 0.23 mm margin, and installed antenna performance remain unverified. The template carries no application routing or HAT identification circuit.
 
