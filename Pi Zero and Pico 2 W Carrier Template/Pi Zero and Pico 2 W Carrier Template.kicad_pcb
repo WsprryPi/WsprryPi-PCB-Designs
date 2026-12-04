@@ -1998,8 +1998,8 @@
 	)
 	(gr_arc
 		(start 100.17 96.5)
-		(mid 101.981826 93.536211)
-		(end 105.445704 93.797569)
+		(mid 102.044904 93.504738)
+		(end 105.558346 93.882346)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2022,7 +2022,7 @@
 	)
 	(gr_line
 		(start 100.9 82.97)
-		(end 105.005 82.97)
+		(end 105.004274 82.97)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2055,9 +2055,9 @@
 		(uuid "a5163c35-2544-4edd-8663-0681ca82fb1c")
 	)
 	(gr_arc
-		(start 105.005 82.97)
-		(mid 105.712107 83.262893)
-		(end 106.005 83.97)
+		(start 105.004274 82.97)
+		(mid 105.697786 83.249555)
+		(end 106.003549 83.931919)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2067,8 +2067,8 @@
 		(uuid "f76e76fb-9737-4304-9eb6-7dde1d42b38d")
 	)
 	(gr_line
-		(start 106.005 83.97)
-		(end 106.005 91.239782)
+		(start 106.003549 83.931919)
+		(end 106.367044 93.470264)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2078,9 +2078,9 @@
 		(uuid "206d1866-0f89-405e-b822-7e6969b19c43")
 	)
 	(gr_arc
-		(start 106.5175 92.112905)
-		(mid 106.873721 93.52281)
-		(end 105.445704 93.797569)
+		(start 106.367044 93.470264)
+		(mid 106.094415 93.934801)
+		(end 105.558346 93.882346)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2088,18 +2088,6 @@
 		(locked yes)
 		(layer "Edge.Cuts")
 		(uuid "0ae1c6b9-1ff3-4322-b868-70262f8165a0")
-	)
-	(gr_arc
-		(start 106.5175 92.112905)
-		(mid 106.142597 91.745992)
-		(end 106.005 91.239782)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(locked yes)
-		(layer "Edge.Cuts")
-		(uuid "ba16b779-2cf8-45c4-b2dd-30164054c7cd")
 	)
 	(gr_arc
 		(start 148.17 83.01)
