@@ -13,6 +13,10 @@ Set KiCad’s user template directory (`KICAD_USER_TEMPLATE_DIR`) to the reposit
 | Pi Zero | U1, one 2×20 female socket at 2.54 mm pitch | Both U2 rows |
 | Pico 2 W | U2, two 1×20 female sockets at 2.54 mm pitch, 17.78 mm between rows | U1 |
 
+![Same-scale plan views of the Pi Zero fitted on the left and the Pico 2 W fitted on the right. The dashed outline marks the carrier edge, and the gold region shows the Pico antenna keepout over the notch.](fitted-carriers.png)
+
+Connector bodies are approximate.
+
 H1 supplies the Pi socket’s board-only 3D preview. U2 carries both Pico socket models. The default 3D view shows all three generic socket bodies. Select the socket parts, mating height, and matching host pins for the chosen assembly. Add the selected sockets to the assembly BOM. Wire the required pins, update the PCB from the schematic, and rerun ERC and DRC on the derived project.
 
 ## Mechanical baseline
