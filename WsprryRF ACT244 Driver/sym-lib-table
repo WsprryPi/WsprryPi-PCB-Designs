@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib
+		(name "ACT244_RF")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/libraries/ACT244_RF.kicad_sym")
+		(options "")
+		(descr "WsprryRF ACT244 Driver project library")
+	)
+)

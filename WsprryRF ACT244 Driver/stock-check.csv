@@ -1,0 +1,15 @@
+Designator,MPN,Qty per board,Supplier,Distributor part,Reported available,Source
+"C1,C4",CL10A105KB8NNNC,2,JLCPCB public stock,C15849,14338195,https://jlcpcb.com/partdetail/C15849
+"C3,C5,C6",CC0603KRX7R9BB104,3,JLCPCB public stock,C14663,34442404,https://jlcpcb.com/partdetail/C14663
+"C7,C8",GJM1555C1H9R0WB01D,2,JLCPCB public stock,C3011675,142,https://jlcpcb.com/partdetail/C3011675
+D1,1N4148W,1,JLCPCB public stock,C81598,3676961,https://jlcpcb.com/partdetail/C81598
+D2,KT-0603R,1,JLCPCB public stock,C2286,7722728,https://jlcpcb.com/partdetail/C2286
+D3,KT-0603G,1,JLCPCB public stock,C12624,70300,https://jlcpcb.com/partdetail/C12624
+Q1,MMBT3904(RANGE:100-300),1,JLCPCB public stock,C20526,3742882,https://jlcpcb.com/partdetail/C20526
+"R1,R5,R6",0603WAF1002T5E,3,JLCPCB public stock,C25804,50701615,https://jlcpcb.com/partdetail/C25804
+R3,0603WAF1000T5E,1,JLCPCB public stock,C22775,13914540,https://jlcpcb.com/partdetail/C22775
+R4,0603WAF1003T5E,1,JLCPCB public stock,C25803,15544255,https://jlcpcb.com/partdetail/C25803
+R7,0603WAF6800T5E,1,JLCPCB public stock,C23228,1359075,https://jlcpcb.com/partdetail/C23228
+"RN1,RN2",YC124-FR-0734R8L,2,JLCPCB Global Sourcing,C854811,0,https://jlcpcb.com/partdetail/C854811
+U1,SN74ACT244PWR,1,JLCPCB public stock,C6930,86767,https://jlcpcb.com/partdetail/C6930
+R8,0603WAF0000T5E,1,LCSC catalog listing,C21189,13742900,https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_Uniroyal-Elec-0603WAF0000T5E_C21189.html
