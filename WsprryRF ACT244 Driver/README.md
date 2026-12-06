@@ -18,6 +18,6 @@ Measure primary inductance at 137.5 kHz with the secondary open before installat
 
 ## Routed model and validation
 
-The saved main PCB has 90 ground vias, each 0.60 mm in diameter with a 0.30 mm drill. All 1,075 archived scenarios passed the detailed ground-aware sweep. The lowest filtered power was 101.038 mW on 6 m. The highest output-pin current was 23.816 mA on U1 pin 5 on 2200 m. The 2200 m archive covers WSPR only. The 22 m ISM window is supplemental. Bench qualification remains open. [Full 90-via sweep](model/full-90-via/README.md) · [Per-pin cases](model/full-90-via/cases.csv) · [Earlier 1.35 mm keepout study](40m-rf-pour-keepout/wider-keepout-four-band/full-1.35mm/README.md)
+The saved main PCB has 90 ground vias, each 0.60 mm in diameter with a 0.30 mm drill. All 1,075 archived scenarios passed the detailed ground-aware sweep. The lowest filtered power was 101.038 mW on 6 m. The highest output-pin current was 23.816 mA on U1 pin 5 on 2200 m. The 2200 m archive covers WSPR only. The 22 m ISM window is supplemental. Bench qualification remains open. [Full 90-via sweep](model/full-90-via/README.md) · [Per-pin cases](model/full-90-via/cases.csv)
 
 KiCad 10.0.6 reported zero DRC violations, zero unconnected items, zero schematic parity issues, and zero ERC violations. [DRC and parity report](validation/drc.rpt) · [Schematic ERC report](validation/erc.rpt)
