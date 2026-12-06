@@ -1,0 +1,221 @@
+{
+  "assets": [
+    {
+      "kind": "model",
+      "source": "KiCad/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "file": "libraries/ACT244_RF.3dshapes/C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+    },
+    {
+      "kind": "footprint",
+      "source": "Capacitor_SMD:C_0603_1608Metric",
+      "source_sha256": "fe0dbfefbb181a0466f93a8de52d84ba7b00fcd9acdbb69575f4128a0af4e405",
+      "file": "libraries/ACT244_RF.pretty/C_0603_1608Metric.kicad_mod",
+      "sha256": "c3969b4139345fe45bc2300391c4afded131301125be8e6aa4ee3c1ab1d6a03b",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF.3dshapes/C_0603_1608Metric.step"
+    },
+    {
+      "kind": "model",
+      "source": "KiCad/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "file": "libraries/ACT244_RF.3dshapes/R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "kind": "footprint",
+      "source": "Resistor_SMD:R_0603_1608Metric",
+      "source_sha256": "7190ac4a00125b807e54129ef0d87d87f2a658eeb74d025a7028203419b09f23",
+      "file": "libraries/ACT244_RF.pretty/R_0603_1608Metric.kicad_mod",
+      "sha256": "6442d3ec6d75d7b7c0dc3464e166b8fbfc90d88dc7b5ce28d7b3f20725a08da7",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF.3dshapes/R_0603_1608Metric.step"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Device",
+      "source_symbol": "C",
+      "source_file_sha256": "f65c9dd13ef986c482165e5c8237ccf4f691bc7321868cf05e01dafbc1326b24"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Device",
+      "source_symbol": "R_US",
+      "source_file_sha256": "f65c9dd13ef986c482165e5c8237ccf4f691bc7321868cf05e01dafbc1326b24"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Connector",
+      "source_symbol": "Conn_Coaxial",
+      "source_file_sha256": "50b42bf755009d3d459c310182dca1c37e1ff1a01fa6ae23846b416fafffc914",
+      "local_adaptation": "Default footprint, datasheet, and filter target the local Adafruit 1865 edge-launch connector."
+    },
+    {
+      "kind": "symbol",
+      "source_library": "power",
+      "source_symbol": "GND",
+      "source_file_sha256": "8113f8fe90853413603d619987cc744e33dc47ff27faac19a58d7caf8c334fd0"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "power",
+      "source_symbol": "PWR_FLAG",
+      "source_file_sha256": "8113f8fe90853413603d619987cc744e33dc47ff27faac19a58d7caf8c334fd0"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Device",
+      "source_symbol": "C_Small",
+      "source_file_sha256": "f65c9dd13ef986c482165e5c8237ccf4f691bc7321868cf05e01dafbc1326b24"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Transistor_BJT",
+      "source_symbol": "MMBT3904",
+      "source_file_sha256": "e88f0c9bd2bb124915b54783b25792db26896f913a1f5b3e7201c996bedf4390"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Device",
+      "source_symbol": "LED",
+      "source_file_sha256": "f65c9dd13ef986c482165e5c8237ccf4f691bc7321868cf05e01dafbc1326b24",
+      "local_symbol": "LED_KT0603R",
+      "modification": "KENTO terminal numbering: 1=A, 2=K; graphical positions preserved"
+    },
+    {
+      "kind": "model",
+      "source": "KiCad/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "file": "libraries/ACT244_RF.3dshapes/SOT-23.step",
+      "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0"
+    },
+    {
+      "kind": "footprint",
+      "source": "Package_TO_SOT_SMD:SOT-23",
+      "source_sha256": "0d88c86c1b6d8c1aae4aa8c09386264c089d4451a128b6ccd63ed253f4300b15",
+      "file": "libraries/ACT244_RF.pretty/SOT-23.kicad_mod",
+      "sha256": "8150809e5a6e1a51762ee4a0405b328d0088d9a47e016b74062bf56a2e485303",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF.3dshapes/SOT-23.step"
+    },
+    {
+      "kind": "model",
+      "source": "KiCad/LED_SMD.3dshapes/LED_0603_1608Metric.step",
+      "file": "libraries/ACT244_RF.3dshapes/LED_0603_1608Metric.step",
+      "sha256": "98343205ec260ec165026ba2d44329a23096779ac36c553ea84aa7b370242e6d"
+    },
+    {
+      "kind": "footprint",
+      "source": "LED_SMD:LED_0603_1608Metric",
+      "source_sha256": "7931ed1efba34cb13c8d74a60eb1dca4b0be57d950c38e08c3e7f007db500a1c",
+      "file": "libraries/ACT244_RF.pretty/LED_KT0603R.kicad_mod",
+      "sha256": "cd98b7da0307fc24d7ff6dfe2f7382f75eac661d2586c0d8c0a2809871bf7964",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF.3dshapes/LED_0603_1608Metric.step",
+      "modification": "KENTO terminal numbering: pad 1 anode, pad 2 cathode; copper and 3D model geometry preserved"
+    },
+    {
+      "kind": "footprint",
+      "source": "Adafruit Eagle Library SMA_EDGELAUNCH package",
+      "source_url": "https://github.com/adafruit/Adafruit-Eagle-Library",
+      "source_sha256": "3d2af8aa33f0629a2b5c75b7fac3f5a1775724983b71f44c05028fa264d0e99e",
+      "file": "libraries/ACT244_RF.pretty/SMA_Adafruit_1865_EdgeLaunch.kicad_mod",
+      "sha256": "b6ffb91b630d340db53910d432fa03877827203abbc73094a8241f423f1211c0",
+      "license": "Public Domain (Adafruit library); retain Adafruit attribution",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF.3dshapes/SMA_Adafruit_1865_EdgeLaunch.step",
+      "conversion": "Eagle X/Y pads mapped to KiCad X/-Y; pad P=1, all GND pads=2; no paste apertures; edge origin; added courtyards and local model."
+    },
+    {
+      "kind": "model",
+      "source": "Original project simplified envelope based on Adafruit C2387-001 drawing",
+      "source_url": "https://cdn-shop.adafruit.com/product-files/1865/C2387-001_datasheet.pdf",
+      "source_sha256": "1bdebaaa5a424340d7d08b4511af09b9f43dee1d238ce706adcf5ba3e93bc3f2",
+      "file": "libraries/ACT244_RF.3dshapes/SMA_Adafruit_1865_EdgeLaunch.step",
+      "sha256": "80502a14418efd66d6dbe0854aa37bb7d8de5b6d62c69e1de4572c76ca004bea",
+      "license": "MIT (original project geometry)",
+      "geometry_scope": "Simplified 13.4 mm axial envelope with nominal 6.5 mm body, ground forks and signal contact; nominal 1.57 mm board slot; no thread/internal RF detail; not manufacturer geometry or fit proof."
+    },
+    {
+      "kind": "footprint",
+      "source": "footprints/Package_SO.pretty/Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm.kicad_mod",
+      "file": "libraries/ACT244_RF.pretty/Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm.kicad_mod",
+      "source_sha256": "73dee364d87283d361758b0997250aea3133a9e220091e8713434ef4f8598105",
+      "sha256": "95c76fc8bfb83cab96e593ec6b36a7129fc1ed36b4081e6d9f9f96055cff25ad"
+    },
+    {
+      "kind": "model",
+      "source": "3dmodels/Package_SO.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step",
+      "file": "libraries/ACT244_RF.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step",
+      "source_sha256": "97339947f3a7196470ec2f1d9f9b92bb2fc2ab66ad53be0cf105192585ef3c9a",
+      "sha256": "97339947f3a7196470ec2f1d9f9b92bb2fc2ab66ad53be0cf105192585ef3c9a"
+    },
+    {
+      "kind": "footprint",
+      "source": "footprints/Diode_SMD.pretty/D_SOD-123.kicad_mod",
+      "file": "libraries/ACT244_RF.pretty/D_SOD-123.kicad_mod",
+      "source_sha256": "fd16785935b01254e1076f490e12f0f096da73cf087adefce51225585c62557a",
+      "sha256": "fd70d27048960e906a42ddfac38b4e40d6347a0af8beff03b12e53ce6bca24a2"
+    },
+    {
+      "kind": "model",
+      "source": "3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+      "file": "libraries/ACT244_RF.3dshapes/D_SOD-123.step",
+      "source_sha256": "b3dc4065573abc72e3d5b4cca0e908f72a24205a41b6284b1f75ccacbe99adf8",
+      "sha256": "b3dc4065573abc72e3d5b4cca0e908f72a24205a41b6284b1f75ccacbe99adf8"
+    },
+    {
+      "kind": "footprint",
+      "source": "footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "source_sha256": "5301303268f72ba9cc94b7fdbac355951933e6854272ce8d300b679b86b5d45d",
+      "file": "libraries/ACT244_RF.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "sha256": "006043b2979d843124ac05440d5b6c663ea3d3be4ee424319f297eabf42029ee"
+    },
+    {
+      "kind": "model",
+      "source": "3dmodels/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+      "source_sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41",
+      "file": "libraries/ACT244_RF.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+      "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41"
+    },
+    {
+      "kind": "model",
+      "file": "libraries/ACT244_RF.3dshapes/C_0402_1005Metric.step",
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "kind": "model",
+      "file": "libraries/ACT244_RF.3dshapes/R_Array_Convex_4x0402.step",
+      "sha256": "36ded1f7b7c9e9dcddde3eb3200acdf1c0e0b60046893660e6f043afc2ec7fad"
+    },
+    {
+      "kind": "model",
+      "file": "libraries/ACT244_RF.3dshapes/Transformer_BN43-1502_Flat_4Lead.wrl",
+      "sha256": "aa72e4562b937d361ea46d364ebcbd1a0142074d1fd52c3fbd71563cd73e955a"
+    },
+    {
+      "kind": "footprint",
+      "file": "libraries/ACT244_RF.pretty/BN43_1502_4Lead.kicad_mod",
+      "sha256": "d8128157e8a3ac1ab250869dad885975e4dc65f9c0bf3a03739f576519ffa91c"
+    },
+    {
+      "kind": "footprint",
+      "file": "libraries/ACT244_RF.pretty/C_0402_1005Metric.kicad_mod",
+      "sha256": "e9d108c0b711a518e0f50d6dd3cdd9fccd8a704bd4831d90d2126dd32fa26f4b"
+    },
+    {
+      "kind": "footprint",
+      "file": "libraries/ACT244_RF.pretty/YC124.kicad_mod",
+      "sha256": "5460aa54ae00de24bf8a9c2fff83e4cb0b35c2c99d8bbe1742cf56b6fdd65b9d"
+    },
+    {
+      "kind": "footprint",
+      "file": "libraries/ACT244_RF.pretty/LED_XL1606_SideView.kicad_mod",
+      "sha256": "efe97eb3bba5d6b47bb9a68322d0469fca3cb73eb88a05601ffcfbcade17db1d",
+      "source": "XINGLIGHT XL-1606SURC and XL-1606UGC mechanical drawing, page 7"
+    },
+    {
+      "kind": "model",
+      "file": "libraries/ACT244_RF.3dshapes/LED_XL1606_SideView.wrl",
+      "sha256": "01ec178f1be8c4711064f8f12ef0447cdc14db3c078f93c87de2ad91b6112ed4",
+      "source": "XINGLIGHT XL-1606SURC and XL-1606UGC mechanical drawing, page 7"
+    }
+  ],
+  "act244_symbol_library": {
+    "file": "libraries/ACT244_RF.kicad_sym",
+    "sha256": "de829cc1dfa7a994aaebccbbd08ffc4dbcc1ab31b9d1180c50647dc30947c179"
+  }
+}
