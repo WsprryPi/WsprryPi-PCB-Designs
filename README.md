@@ -20,6 +20,7 @@ The operator is responsible for determining suitability and verifying the assemb
 | [Pico 2W Wattmeter Shield](Pico%202W%20Wattmeter%20Shield/README.md) | ADL5904 RF detector and ADS1115 ADC shield | See project assembly drawings |
 | [Pico 2W Shield Template](Pico%202W%20Shield%20Template/README.md) | Unwired shield interface, outline, and antenna notch | KiCad project template |
 | [Logic RF Driver](Logic%20RF%20Driver/README.md) | Compact SN74LVC2T45 clock driver with paralleled outputs | Routed two-layer prototype for the 137 kHz–145 MHz target; RF performance unqualified |
+| [WsprryRF ACT244 Driver](WsprryRF%20ACT244%20Driver/README.md) | 5 V ACT244 driver with 34.8 Ω per output and a hand-wound 120 µH, 2:3 binocular transformer | Outside-core layout with eight individual resistors. All 1,075 simulated cases passed. Bench qualification pending. |
 | [RF Indicator LED](RF%20Indicator%20LED/README.md) | RF indicator circuit draft | Incomplete component selection; empty PCB, see project validation |
 | [Quad Logic Buffer Amp](Quad%20Logic%20Buffer%20Amp/README.md) | Logic buffer RF amplifier schematic | Standalone 80 × 30 mm estimated PCB, placed and unrouted |
 | [WsprryPico Quad Logic Buffer Amp](WsprryPico%20Quad%20Logic%20Buffer%20Amp/README.md) | Independent Pico shield copy of Quad Logic Buffer Amp with project-local libraries | Placement review pending, unrouted |
