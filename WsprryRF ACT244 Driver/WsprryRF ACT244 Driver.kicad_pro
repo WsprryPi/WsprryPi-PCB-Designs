@@ -722,7 +722,7 @@
         "uuid": "352defa3-d745-4ba9-87b4-4917a4a2b4c3"
       }
     ],
-    "used_designators": "RN3,U1,R1-7,R31-34,C1-6,C31-32,#PWR1-17,D1-3,D31-32,Q1,Q31,#FLG1-6,J1-3,T1",
+    "used_designators": "T1,J1-3,#FLG1-6,Q1,Q31,D1-3,D31-32,#PWR1-17,C1-6,C31-32,R1-7,R31-34,U1,RN3",
     "variants": []
   },
   "sheets": [
@@ -732,21 +732,11 @@
     ]
   ],
   "text_variables": {
-    "BOARD_NAME": "WsprryRF ACT244 Driver",
-    "BOARD_STATUS_LABEL": "ROUTED PROTOTYPE",
-    "GROUND_LABEL": "GND",
-    "PCB_LAYOUT_NOTE": "2-layer FR4, 1.57 mm nominal, 35 um copper\nEnd-launch SMA J1/J3: board edge at local X=+2.54 mm\nProject-local footprint pad geometry retained",
-    "PCB_STATUS": "Compact routed 120 µH prototype",
-    "POWER_CONNECTION_NOTE": "J2 pin 1 = +5 V    pin 2 = GND\nThe clock source shares this ground.",
     "PROJECT_COMPANY": "Lee Bussy [AA0NT]",
     "PROJECT_DATE": "2026-12-04",
     "PROJECT_REVISION": "0.0.1",
-    "PROJECT_TITLE": "WsprryRF ACT244 Driver – 120 µH prototype",
-    "RF_INPUT_LABEL": "IN",
-    "RF_OUTPUT_LABEL": "OUT",
-    "SCHEMATIC_HEADING": "WsprryRF ACT244 Driver — 120 µH prototype",
-    "SCHEMATIC_STATUS": "2200 m through 6 m | 100 mW nominal design target",
-    "SUPPLY_5V_LABEL": "5V"
+    "PROJECT_STATUS": "2200 m through 6 m | 100 mW nominal design target",
+    "PROJECT_TITLE": "WsprryRF ACT244 Driver"
   },
   "tuning_profiles": {
     "meta": {

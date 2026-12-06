@@ -9,7 +9,7 @@
 		(date "${PROJECT_DATE}")
 		(rev "${PROJECT_REVISION}")
 		(company "${PROJECT_COMPANY}")
-		(comment 1 "${SCHEMATIC_STATUS}")
+		(comment 1 "${PROJECT_STATUS}")
 	)
 	(lib_symbols
 		(symbol "ACT244_RF:+5V"
@@ -3907,6 +3907,239 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ACT244_RF:RC-02K34R8FT"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "34.8 Ω"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ACT244_RF:R_0402_1005Metric"
+				(at 1.016 -0.254 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K34R8FT_C453655.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "34.8 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Class" "Extended"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part #" "C453655"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC-02K34R8FT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RC-02K34R8FT_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RC-02K34R8FT_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ACT244_RF:SN74ACT244PW"
 			(pin_names
 				(offset 0.635)
@@ -5193,38 +5426,11 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "${SCHEMATIC_HEADING}"
-		(exclude_from_sim no)
-		(at 41.148 44.196 0)
-		(effects
-			(font
-				(size 2 2)
-			)
-			(justify left top)
-		)
-		(uuid "9347a762-73ca-41da-86b9-49f93e3eaa19")
-	)
-	(text "Power and TX LED"
-		(exclude_from_sim no)
-		(at 140.462 89.916 0)
-		(effects
-			(font
-				(size 2 2)
-			)
-			(justify left top)
-		)
-		(uuid "e24957bf-8a7d-4eb7-9ecc-8fc13f9aaa64")
-	)
-	(text "${POWER_CONNECTION_NOTE}"
-		(exclude_from_sim no)
-		(at 41.148 51.816 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "f7933dbe-b86f-49d2-b439-c69b3d112c41")
+	(junction
+		(at 49.53 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0188ebee-f1c8-4705-95b1-e9904db8d258")
 	)
 	(junction
 		(at 63.5 110.49)
@@ -5239,22 +5445,10 @@
 		(uuid "0e32a5c4-8017-4254-acf5-aa7fe3aa8c3b")
 	)
 	(junction
-		(at 92.71 76.2)
+		(at 184.15 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "16f8d922-9e49-41b5-8b1f-d7471a05d557")
-	)
-	(junction
-		(at 72.39 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1d7bdbc8-3e53-441f-80ae-9cdddeded2ed")
-	)
-	(junction
-		(at 173.99 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1e2422ef-c1cf-4063-942f-42937d4f9596")
+		(uuid "28b1936f-dcdb-4490-ae48-2715b5cddb9c")
 	)
 	(junction
 		(at 119.38 102.87)
@@ -5269,52 +5463,22 @@
 		(uuid "3bd80ab0-4920-4532-a128-7f742f2ba600")
 	)
 	(junction
-		(at 72.39 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4281d6ee-92da-4c30-8eb3-86cec2a25c89")
-	)
-	(junction
-		(at 53.34 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4920795f-8b7f-480f-8265-73a2a8a03030")
-	)
-	(junction
 		(at 119.38 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51287157-a705-4b81-9e21-c6a192bf13ef")
 	)
 	(junction
-		(at 166.37 109.22)
+		(at 92.71 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "59dd312a-2605-44ca-bbac-26de060666b9")
+		(uuid "543bf34e-f50e-4230-b737-d54230bee967")
 	)
 	(junction
-		(at 92.71 90.17)
+		(at 173.99 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6fc5d1ba-bd22-49ad-b18b-6f940d38127e")
-	)
-	(junction
-		(at 78.74 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "719a1a54-8ab3-44c0-83b9-95226fd63c6b")
-	)
-	(junction
-		(at 54.61 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79a719b1-8b9b-4f4d-9d53-6612f51f5d7f")
-	)
-	(junction
-		(at 219.71 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7e729edc-ce1f-4900-b083-2915bf6dbb97")
+		(uuid "7c60ec54-b78e-4dda-bf50-daa0c278c2dd")
 	)
 	(junction
 		(at 119.38 110.49)
@@ -5323,10 +5487,10 @@
 		(uuid "8a9597ef-f04e-4e38-84aa-6a77b3e4620c")
 	)
 	(junction
-		(at 63.5 123.19)
+		(at 92.71 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8eca1ccb-1543-469c-95aa-29a213dfae26")
+		(uuid "8c5002e1-8d1f-4fd8-b9df-ce6265107dfe")
 	)
 	(junction
 		(at 63.5 105.41)
@@ -5341,28 +5505,16 @@
 		(uuid "9daf740d-1b5d-4419-8491-7872a1bfe36c")
 	)
 	(junction
-		(at 92.71 80.01)
+		(at 54.61 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "aae12d5f-9a44-4f4f-805e-f493c2f3b494")
-	)
-	(junction
-		(at 62.23 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "abfbb09b-9802-4c55-80de-2b759009efe7")
+		(uuid "9ff3d3e2-61e3-4d87-a93c-703766e55b6a")
 	)
 	(junction
 		(at 119.38 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6f72a6c-9ef7-4110-b1fc-e85522b7fb44")
-	)
-	(junction
-		(at 199.39 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb8464d7-a16f-4f2b-a6a6-06944f05d5fa")
 	)
 	(junction
 		(at 119.38 105.41)
@@ -5377,16 +5529,34 @@
 		(uuid "c2e25342-8de1-48f2-a0e9-d241906c7ad3")
 	)
 	(junction
+		(at 92.71 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca4ee69d-b49c-4dcf-a653-73367662dc3e")
+	)
+	(junction
 		(at 119.38 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc93d8a7-5717-42a8-9b88-b69f8e761752")
 	)
 	(junction
+		(at 63.5 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e0b03b42-bce6-4d6b-8a15-2650cf1828b6")
+	)
+	(junction
 		(at 63.5 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e158e3cd-22e5-47e3-a3b2-9327ead37311")
+	)
+	(junction
+		(at 92.71 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb75183f-cf10-426e-9b96-85c75cd22a49")
 	)
 	(junction
 		(at 119.38 100.33)
@@ -5412,13 +5582,23 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 102.87) (xy 213.36 111.76)
+			(xy 101.6 85.09) (xy 102.87 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0589885b-df10-49db-940f-80fb1ccc8668")
+		(uuid "0a05a42e-8016-4c45-b939-32504fc4e28c")
+	)
+	(wire
+		(pts
+			(xy 226.06 104.14) (xy 226.06 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "114804f5-3653-4825-b3c7-cfe5a2f41751")
 	)
 	(wire
 		(pts
@@ -5442,103 +5622,43 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 137.16) (xy 50.8 137.16)
+			(xy 214.63 106.68) (xy 214.63 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "14f39140-76bd-401a-beff-fd82f963349d")
+		(uuid "15422a87-848a-4fc5-a09d-aa8055875151")
 	)
 	(wire
 		(pts
-			(xy 39.37 100.33) (xy 39.37 102.87)
+			(xy 54.61 104.14) (xy 54.61 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "19276f46-291e-4c6c-9342-6ee00f0a443f")
+		(uuid "1bb73c09-c1d0-461f-a3d7-ee8ab294ea57")
 	)
 	(wire
 		(pts
-			(xy 62.23 137.16) (xy 62.23 139.7)
+			(xy 45.72 52.07) (xy 49.53 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1cce6f50-3331-47b7-82a0-4f7ce5d91886")
+		(uuid "2285044f-8ed4-419c-8061-32f46547803c")
 	)
 	(wire
 		(pts
-			(xy 166.37 109.22) (xy 173.99 109.22)
+			(xy 184.15 106.68) (xy 184.15 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1d2e7c3e-15ad-4f1a-9c32-39d7625d2944")
-	)
-	(wire
-		(pts
-			(xy 104.14 144.78) (xy 107.95 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2191238f-bb6a-4822-9ac9-5a88db59cd77")
-	)
-	(wire
-		(pts
-			(xy 72.39 137.16) (xy 83.82 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21d2fa03-61c2-4e98-b349-f55d8300970e")
-	)
-	(wire
-		(pts
-			(xy 199.39 114.3) (xy 199.39 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22a4ec14-faac-441e-af48-10c3e2e3d3b8")
-	)
-	(wire
-		(pts
-			(xy 72.39 144.78) (xy 78.74 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23afed6d-a0f4-4c68-b7e2-b48356f5b7dc")
-	)
-	(wire
-		(pts
-			(xy 104.14 137.16) (xy 121.92 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2507b801-9499-4011-b143-783c4978b5a3")
-	)
-	(wire
-		(pts
-			(xy 180.34 109.22) (xy 173.99 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b65fb01-118a-4d9a-8666-4599c49a5b22")
+		(uuid "2498621e-1ddd-42c0-bd6b-a2f40d739612")
 	)
 	(wire
 		(pts
@@ -5552,73 +5672,33 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 102.87) (xy 213.36 102.87)
+			(xy 93.98 85.09) (xy 92.71 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "31944772-b923-4d08-b597-18a9a8325b24")
+		(uuid "2db74b8d-0c65-4c36-b855-621740551675")
 	)
 	(wire
 		(pts
-			(xy 199.39 102.87) (xy 199.39 104.14)
+			(xy 43.18 100.33) (xy 43.18 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "335dc44d-5a2d-4ab8-b413-9f3c92044f39")
+		(uuid "35abb066-9462-48a6-b49d-a1b4efde02be")
 	)
 	(wire
 		(pts
-			(xy 229.87 97.79) (xy 229.87 96.52)
+			(xy 165.1 99.06) (xy 157.48 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "352ae54a-509f-4c74-9afe-ca8fd4d8459f")
-	)
-	(wire
-		(pts
-			(xy 92.71 90.17) (xy 93.98 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3608edb1-5a52-43cf-b806-b77fcf81f376")
-	)
-	(wire
-		(pts
-			(xy 157.48 109.22) (xy 153.67 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39dacc6a-38a4-4563-b7a5-70715c3e1643")
-	)
-	(wire
-		(pts
-			(xy 199.39 96.52) (xy 199.39 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a1c78f1-ad60-401d-8a2b-2989a96bf067")
-	)
-	(wire
-		(pts
-			(xy 229.87 114.3) (xy 229.87 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f6630b3-04c0-471a-baa3-705b42cc913b")
+		(uuid "3834df25-5aa0-4fbf-9c3a-7dc14bd9e72f")
 	)
 	(wire
 		(pts
@@ -5642,23 +5722,13 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 107.95) (xy 100.33 107.95)
+			(xy 91.44 107.95) (xy 101.6 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "445130bf-c85e-44d8-a95e-70343efbb53e")
-	)
-	(wire
-		(pts
-			(xy 219.71 96.52) (xy 229.87 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "494a40ec-53ac-4d8d-8139-8c6c251e748a")
 	)
 	(wire
 		(pts
@@ -5672,16 +5742,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 95.25) (xy 54.61 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ce6c609-6dff-43bc-8178-b0e236492980")
-	)
-	(wire
-		(pts
 			(xy 119.38 107.95) (xy 119.38 110.49)
 		)
 		(stroke
@@ -5689,16 +5749,6 @@
 			(type default)
 		)
 		(uuid "4de783f9-c939-4ca9-aa95-2918b3307c51")
-	)
-	(wire
-		(pts
-			(xy 62.23 144.78) (xy 72.39 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f2f0769-1760-4ed1-b478-4004c5c7aa0e")
 	)
 	(wire
 		(pts
@@ -5712,27 +5762,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 109.22) (xy 146.05 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5261d334-b5f2-4d83-b571-b79d7e34cd58")
-	)
-	(wire
-		(pts
-			(xy 166.37 121.92) (xy 166.37 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52ade44f-bbfc-4b02-869c-e47b57d369b1")
-	)
-	(wire
-		(pts
-			(xy 110.49 105.41) (xy 119.38 105.41)
+			(xy 109.22 105.41) (xy 119.38 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5752,7 +5782,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 110.49) (xy 119.38 110.49)
+			(xy 109.22 110.49) (xy 119.38 110.49)
 		)
 		(stroke
 			(width 0)
@@ -5762,7 +5792,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 97.79) (xy 100.33 97.79)
+			(xy 91.44 97.79) (xy 101.6 97.79)
 		)
 		(stroke
 			(width 0)
@@ -5772,17 +5802,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 121.92) (xy 173.99 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cab7a61-366c-45af-8167-7a06f9106271")
-	)
-	(wire
-		(pts
-			(xy 91.44 110.49) (xy 100.33 110.49)
+			(xy 91.44 110.49) (xy 101.6 110.49)
 		)
 		(stroke
 			(width 0)
@@ -5792,7 +5812,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 113.03) (xy 119.38 113.03)
+			(xy 109.22 113.03) (xy 119.38 113.03)
 		)
 		(stroke
 			(width 0)
@@ -5812,33 +5832,43 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 90.17) (xy 92.71 90.17)
+			(xy 54.61 95.25) (xy 63.5 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6489959b-f5b6-4efb-b199-7579ab1987c5")
+		(uuid "629b1b54-c93f-4c55-8741-af6e314ec8fe")
 	)
 	(wire
 		(pts
-			(xy 46.99 67.31) (xy 53.34 67.31)
+			(xy 45.72 54.61) (xy 49.53 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6a64be07-fe6c-4421-9a2e-268d70640368")
+		(uuid "69eef41e-691d-4c6d-b438-3d9613bb4f13")
 	)
 	(wire
 		(pts
-			(xy 78.74 144.78) (xy 78.74 148.59)
+			(xy 191.77 106.68) (xy 191.77 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6b5e8864-7e5b-4bd9-a32a-c9e56ba3db1c")
+		(uuid "6addc0bd-f6b6-41a1-8193-def20c2121ec")
+	)
+	(wire
+		(pts
+			(xy 173.99 99.06) (xy 173.99 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f134352-d07a-4445-9883-15ec71aba3ca")
 	)
 	(wire
 		(pts
@@ -5852,7 +5882,17 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 102.87) (xy 100.33 102.87)
+			(xy 193.04 106.68) (xy 191.77 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70f54616-2ec1-4ac3-bfbf-823dfddf0572")
+	)
+	(wire
+		(pts
+			(xy 91.44 102.87) (xy 101.6 102.87)
 		)
 		(stroke
 			(width 0)
@@ -5862,27 +5902,37 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 93.98) (xy 219.71 96.52)
+			(xy 173.99 106.68) (xy 173.99 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "769ae2a0-9ac2-4f18-8484-7245ed055efc")
+		(uuid "718ecf37-2f8f-470b-926a-01a8cb05dbce")
 	)
 	(wire
 		(pts
-			(xy 162.56 109.22) (xy 166.37 109.22)
+			(xy 193.04 99.06) (xy 184.15 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "797b719b-d178-4997-a1aa-ebdf693cc2cd")
+		(uuid "7c9a855c-8fb5-427b-b08a-97330720c02a")
 	)
 	(wire
 		(pts
-			(xy 119.38 113.03) (xy 123.19 113.03)
+			(xy 92.71 72.39) (xy 92.71 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cf2fbb3-eb2f-41b3-b13b-ca9e0d5f83a3")
+	)
+	(wire
+		(pts
+			(xy 119.38 113.03) (xy 125.73 113.03)
 		)
 		(stroke
 			(width 0)
@@ -5892,13 +5942,13 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 109.22) (xy 191.77 109.22)
+			(xy 92.71 85.09) (xy 92.71 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "812b2116-3845-42c6-b81d-37dabc8a06a8")
+		(uuid "7feb4103-e3b3-4836-a660-07095457d1b7")
 	)
 	(wire
 		(pts
@@ -5912,7 +5962,47 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 113.03) (xy 100.33 113.03)
+			(xy 102.87 74.93) (xy 102.87 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8247f97f-ef9f-4069-a5b9-255e340bdf0b")
+	)
+	(wire
+		(pts
+			(xy 54.61 96.52) (xy 54.61 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "880fd3d9-ee48-4d5d-8283-c19599bd804e")
+	)
+	(wire
+		(pts
+			(xy 172.72 99.06) (xy 173.99 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dac34ae-54ea-4b8c-a9db-fba937952e97")
+	)
+	(wire
+		(pts
+			(xy 92.71 90.17) (xy 92.71 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e269b4c-4bf7-416e-8bc9-f82d38b5565e")
+	)
+	(wire
+		(pts
+			(xy 91.44 113.03) (xy 101.6 113.03)
 		)
 		(stroke
 			(width 0)
@@ -5922,17 +6012,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 137.16) (xy 72.39 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f7eedd5-5735-4938-b811-79fa37bf1869")
-	)
-	(wire
-		(pts
-			(xy 92.71 80.01) (xy 93.98 80.01)
+			(xy 92.71 74.93) (xy 93.98 74.93)
 		)
 		(stroke
 			(width 0)
@@ -5942,33 +6022,23 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 105.41) (xy 54.61 107.95)
+			(xy 184.15 99.06) (xy 173.99 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "93fe7de3-e7e6-4a8c-92f4-1777fa524013")
+		(uuid "92da536c-f360-44a7-8148-c8cdd00e88f6")
 	)
 	(wire
 		(pts
-			(xy 200.66 96.52) (xy 199.39 96.52)
+			(xy 92.71 69.85) (xy 92.71 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "968afe41-a8ae-412e-922d-cea0cde2cf1c")
-	)
-	(wire
-		(pts
-			(xy 78.74 144.78) (xy 83.82 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "989fef7c-6c90-4974-9f42-203e8a857b70")
+		(uuid "94478249-13c1-4cf0-870c-7fa03007f072")
 	)
 	(wire
 		(pts
@@ -5982,23 +6052,43 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 113.03) (xy 173.99 109.22)
+			(xy 63.5 124.46) (xy 63.5 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9e48c79d-d720-4f5f-ac1a-8cd101c06509")
+		(uuid "9b7fb075-4af3-4f06-a053-3cc71f3ae3f8")
 	)
 	(wire
 		(pts
-			(xy 101.6 80.01) (xy 102.87 80.01)
+			(xy 213.36 99.06) (xy 220.98 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bd7789e-5f78-4edd-bbe7-9819e7b27049")
+	)
+	(wire
+		(pts
+			(xy 101.6 74.93) (xy 102.87 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9f610e58-c57a-4acb-8e6c-c44d731abf27")
+	)
+	(wire
+		(pts
+			(xy 91.44 90.17) (xy 92.71 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0115d4e-4911-470c-afef-135c15aec9e9")
 	)
 	(wire
 		(pts
@@ -6032,33 +6122,13 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 95.25) (xy 119.38 95.25)
+			(xy 109.22 95.25) (xy 119.38 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a38d9276-f26f-4462-81d4-1aa0395cbe2e")
-	)
-	(wire
-		(pts
-			(xy 92.71 90.17) (xy 92.71 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa81b564-f6c3-4f61-9dd5-1f24f5e70d93")
-	)
-	(wire
-		(pts
-			(xy 72.39 137.16) (xy 72.39 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abd73df4-608a-483d-805a-85729c2d12d0")
 	)
 	(wire
 		(pts
@@ -6072,7 +6142,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 95.25) (xy 63.5 95.25)
+			(xy 48.26 95.25) (xy 54.61 95.25)
 		)
 		(stroke
 			(width 0)
@@ -6082,37 +6152,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 76.2) (xy 86.36 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7558752-2baa-496a-9cbb-ee80e9730e2c")
-	)
-	(wire
-		(pts
-			(xy 107.95 144.78) (xy 107.95 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b79780f6-7d09-4a74-bcc6-eb842fd59427")
-	)
-	(wire
-		(pts
-			(xy 63.5 123.19) (xy 63.5 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7f63067-641e-4e84-afa9-99eae0c5c732")
-	)
-	(wire
-		(pts
-			(xy 110.49 97.79) (xy 119.38 97.79)
+			(xy 109.22 97.79) (xy 119.38 97.79)
 		)
 		(stroke
 			(width 0)
@@ -6152,23 +6192,13 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 118.11) (xy 213.36 116.84)
+			(xy 83.82 71.12) (xy 92.71 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c06b35ff-c5fd-4140-bdf6-084475400053")
-	)
-	(wire
-		(pts
-			(xy 44.45 95.25) (xy 54.61 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2b10523-59f1-45f0-9349-afc928e8b315")
+		(uuid "c4471ff1-57de-4cdd-980d-00fe92703e74")
 	)
 	(wire
 		(pts
@@ -6182,7 +6212,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 95.25) (xy 100.33 95.25)
+			(xy 91.44 95.25) (xy 101.6 95.25)
 		)
 		(stroke
 			(width 0)
@@ -6192,7 +6222,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 69.85) (xy 53.34 71.12)
+			(xy 49.53 54.61) (xy 49.53 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6202,17 +6232,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 69.85) (xy 53.34 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c899451b-672c-4375-b3f0-c67599cdf8ae")
-	)
-	(wire
-		(pts
-			(xy 110.49 100.33) (xy 119.38 100.33)
+			(xy 109.22 100.33) (xy 119.38 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6222,33 +6242,23 @@
 	)
 	(wire
 		(pts
-			(xy 127 142.24) (xy 127 144.78)
+			(xy 213.36 106.68) (xy 214.63 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ce05d463-a0ae-4786-8fb4-96c04a66d31e")
+		(uuid "ceda2ff3-f794-4b71-ab9a-a19f48a443e6")
 	)
 	(wire
 		(pts
-			(xy 91.44 100.33) (xy 100.33 100.33)
+			(xy 91.44 100.33) (xy 101.6 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d44b4cae-f040-43bb-8a4b-77a83e397a01")
-	)
-	(wire
-		(pts
-			(xy 208.28 96.52) (xy 210.82 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "deca30df-5476-45b7-a927-7dfc9e737489")
 	)
 	(wire
 		(pts
@@ -6259,6 +6269,16 @@
 			(type default)
 		)
 		(uuid "dfd747f0-7a22-4ab1-9a44-7a051b9dbf30")
+	)
+	(wire
+		(pts
+			(xy 102.87 85.09) (xy 102.87 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0b801f2-4783-4f78-bf1f-0f3cd2461f0f")
 	)
 	(wire
 		(pts
@@ -6282,16 +6302,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 113.03) (xy 166.37 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e649ccbd-f79d-40b9-90f8-49522c3deb37")
-	)
-	(wire
-		(pts
 			(xy 63.5 118.11) (xy 63.5 120.65)
 		)
 		(stroke
@@ -6302,17 +6312,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 137.16) (xy 62.23 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e962dde1-7544-4937-bb6f-9cd0fb204cae")
-	)
-	(wire
-		(pts
-			(xy 92.71 76.2) (xy 92.71 80.01)
+			(xy 92.71 71.12) (xy 92.71 72.39)
 		)
 		(stroke
 			(width 0)
@@ -6322,17 +6322,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 105.41) (xy 229.87 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef56d3d3-29a1-48d0-9fed-0bb9bacaa001")
-	)
-	(wire
-		(pts
-			(xy 110.49 107.95) (xy 119.38 107.95)
+			(xy 109.22 107.95) (xy 119.38 107.95)
 		)
 		(stroke
 			(width 0)
@@ -6342,7 +6332,17 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 67.31) (xy 92.71 68.58)
+			(xy 184.15 100.33) (xy 184.15 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f10f5496-9f00-4363-8e67-28fe311ab999")
+	)
+	(wire
+		(pts
+			(xy 92.71 60.96) (xy 92.71 62.23)
 		)
 		(stroke
 			(width 0)
@@ -6352,7 +6352,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 102.87) (xy 119.38 102.87)
+			(xy 109.22 102.87) (xy 119.38 102.87)
 		)
 		(stroke
 			(width 0)
@@ -6362,33 +6362,13 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 90.17) (xy 110.49 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f294b339-1ada-4e37-b0dc-4bf5aeadb0e7")
-	)
-	(wire
-		(pts
-			(xy 91.44 105.41) (xy 100.33 105.41)
+			(xy 91.44 105.41) (xy 101.6 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f2fd88d9-bdc3-4843-9a40-716bd328f0ba")
-	)
-	(wire
-		(pts
-			(xy 218.44 96.52) (xy 219.71 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5ba4b17-8deb-4bf6-b387-ae7588bb52be")
 	)
 	(wire
 		(pts
@@ -6400,20 +6380,11 @@
 		)
 		(uuid "fe2cf058-1e7f-4273-a64c-cb72d49b02d9")
 	)
-	(wire
-		(pts
-			(xy 102.87 80.01) (xy 102.87 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fed1dc3c-0a75-4697-8a42-e95a870c71d8")
-	)
 	(label "+5V"
-		(at 52.07 67.31 180)
+		(at 49.53 52.07 180)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
@@ -6424,16 +6395,18 @@
 		(at 91.44 113.03 0)
 		(effects
 			(font
-				(size 0.85 0.85)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
 		(uuid "19832294-a74c-44f1-ab47-21984cd28fd4")
 	)
 	(label "RF_OUT"
-		(at 121.92 137.16 180)
+		(at 220.98 99.06 180)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
@@ -6441,30 +6414,22 @@
 		(uuid "2f9a3a53-cdca-4b97-8963-062ddd93e0f9")
 	)
 	(label "RF_RAW"
-		(at 123.19 113.03 0)
+		(at 125.73 113.03 180)
 		(effects
 			(font
-				(size 0.85 0.85)
-			)
-			(justify left bottom)
-		)
-		(uuid "362c3be3-3bae-4e7c-8b7e-cd2fbc53331f")
-	)
-	(label "CLK_IN"
-		(at 139.7 109.22 0)
-		(effects
-			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "3e160bf8-4473-46c6-96da-b81c8a2b5fad")
+		(uuid "362c3be3-3bae-4e7c-8b7e-cd2fbc53331f")
 	)
 	(label "Y12"
 		(at 91.44 102.87 0)
 		(effects
 			(font
-				(size 0.85 0.85)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -6474,7 +6439,8 @@
 		(at 91.44 110.49 0)
 		(effects
 			(font
-				(size 0.85 0.85)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -6484,7 +6450,8 @@
 		(at 91.44 97.79 0)
 		(effects
 			(font
-				(size 0.85 0.85)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -6494,26 +6461,29 @@
 		(at 91.44 100.33 0)
 		(effects
 			(font
-				(size 0.85 0.85)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
 		(uuid "a778e0b2-bb08-423a-a6a4-8d45f7d97672")
 	)
 	(label "CLK_IN"
-		(at 54.61 95.25 0)
+		(at 54.61 95.25 180)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "adcd119e-29f8-402a-903b-adb56e7007b6")
 	)
 	(label "RF_RAW"
-		(at 40.64 137.16 0)
+		(at 157.48 99.06 0)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
@@ -6524,7 +6494,8 @@
 		(at 91.44 107.95 0)
 		(effects
 			(font
-				(size 0.85 0.85)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -6534,26 +6505,40 @@
 		(at 91.44 105.41 0)
 		(effects
 			(font
-				(size 0.85 0.85)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
 		(uuid "d082041e-e03d-4b5b-af81-707e60ef73b4")
 	)
+	(label "GND"
+		(at 49.53 54.61 180)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dfb0fadd-6946-400e-913f-d8c8098dec5d")
+	)
 	(label "Y18"
 		(at 91.44 95.25 0)
 		(effects
 			(font
-				(size 0.85 0.85)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
 		(uuid "e0e52d87-9a02-4c12-ae37-df53906b529c")
 	)
 	(label "VCC_U1"
-		(at 86.36 76.2 0)
+		(at 83.82 71.12 0)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
@@ -6561,8 +6546,8 @@
 		(uuid "e61c9fec-57dd-43b8-9adf-fa0129be00d3")
 	)
 	(symbol
-		(lib_id "ACT244_RF:0603WAF2201T5E")
-		(at 204.47 96.52 90)
+		(lib_id "ACT244_RF:RC-02K34R8FT")
+		(at 105.41 110.49 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6570,114 +6555,147 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "07023f01-0b55-4d02-a86f-f157e4cde069")
-		(property "Reference" "R6"
-			(at 204.47 91.44 90)
+		(uuid "09fa0e40-7dd3-4685-b026-9235dc3016b0")
+		(property "Reference" "R32"
+			(at 101.85 109.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "2.2 kΩ"
-			(at 204.47 93.98 90)
+		(property "Value" "34.8 Ω"
+			(at 112.395 109.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "ACT244_RF:R_0603_1608Metric"
-			(at 204.47 96.52 90)
+		(property "Footprint" "ACT244_RF:R_0402_1005Metric"
+			(at 105.41 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C4190.html"
-			(at 204.47 96.52 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K34R8FT_C453655.pdf"
+			(at 105.41 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
-			(at 204.47 96.52 0)
+		(property "Description" "34.8 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+			(at 105.41 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
-			(at 204.47 96.52 0)
+		(property "JLCPCB Class" "Extended"
+			(at 105.41 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part #" "C4190"
-			(at 204.47 96.52 0)
+		(property "Tolerance" "1%"
+			(at 105.41 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MPN" "0603WAF2201T5E"
-			(at 204.47 96.52 0)
+		(property "Rating" "62.5 mW"
+			(at 105.41 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 204.47 96.52 0)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 105.41 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(pin "2"
-			(uuid "70d83c01-6e64-443e-b5da-cfd8869a723d")
+		(property "MPN" "RC-02K34R8FT"
+			(at 105.41 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C453655"
+			(at 105.41 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "4ccc36b1-830d-48ce-804a-e4a7d167ee74")
+			(uuid "91ed22c9-116a-49bb-adad-ad52ddc217b2")
+		)
+		(pin "2"
+			(uuid "5d035a2a-6abc-4b27-9cea-dfa10314ae9f")
 		)
 		(instances
 			(project "WsprryRF ACT244 Driver"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R6")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -6685,7 +6703,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:Conn_Coaxial")
-		(at 39.37 95.25 0)
+		(at 43.18 95.25 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6696,87 +6714,95 @@
 		(dnp no)
 		(uuid "0b90f44e-7fdd-42e8-8236-48154f37937c")
 		(property "Reference" "J1"
-			(at 39.37 87.63 0)
+			(at 39.37 94.234 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "CLOCK IN"
-			(at 39.37 90.17 0)
+			(at 35.814 96.774 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:SMA_Adafruit_1865_EdgeLaunch"
-			(at 39.37 95.25 0)
+			(at 43.18 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1865/C2387-001_datasheet.pdf"
-			(at 39.37 95.25 0)
+			(at 43.18 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 39.37 95.25 0)
+			(at 43.18 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Manufacturer" "Adafruit"
-			(at -1.27 -24.13 0)
+			(at 2.54 -24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" "1865"
-			(at -1.27 -24.13 0)
+			(at 2.54 -24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Product URL" "https://www.adafruit.com/product/1865"
-			(at -1.27 -24.13 0)
+			(at 2.54 -24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -6798,7 +6824,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:GND")
-		(at 102.87 82.55 0)
+		(at 102.87 76.2 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6809,55 +6835,60 @@
 		(dnp no)
 		(uuid "119f755f-9389-4e2c-8015-1cf31ed148fd")
 		(property "Reference" "#PWR010"
-			(at 102.87 78.74 0)
+			(at 102.87 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "GND"
-			(at 102.87 86.36 0)
+			(at 102.87 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 82.55 0)
+			(at 102.87 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 82.55 0)
+			(at 102.87 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 102.87 82.55 0)
+			(at 102.87 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -6876,7 +6907,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:0603WAF0000T5E")
-		(at 92.71 72.39 0)
+		(at 92.71 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6886,120 +6917,131 @@
 		(dnp no)
 		(uuid "1580dda7-d509-4122-b996-721476af7c5e")
 		(property "Reference" "R8"
-			(at 96.52 71.12 0)
+			(at 95.758 65.024 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "0 Ω"
-			(at 96.52 73.66 0)
+			(at 96.266 67.056 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:R_0603_1608Metric"
-			(at 92.71 72.39 0)
+			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C21189.html"
-			(at 92.71 72.39 0)
+			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 92.71 72.39 0)
+			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "JLCPCB Class" "Basic"
-			(at 92.71 72.39 0)
+			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Tolerance" "50 mΩ max"
-			(at 92.71 72.39 0)
+			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Rating" "0.1 W, 1 A jumper"
-			(at 92.71 72.39 0)
+			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 92.71 72.39 0)
+			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" "0603WAF0000T5E"
-			(at 92.71 72.39 0)
+			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "LCSC Part #" "C21189"
-			(at 92.71 72.39 0)
+			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -7021,7 +7063,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:Binocular_2to3")
-		(at 93.98 140.97 0)
+		(at 203.2 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7031,98 +7073,107 @@
 		(dnp no)
 		(uuid "1ad1298e-9334-42b1-b80a-8425f63ca713")
 		(property "Reference" "T1"
-			(at 93.98 129.54 0)
+			(at 203.2 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "2:3 / 120 µH"
-			(at 93.98 132.08 0)
+			(at 203.2 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:BN43_1502_4Lead"
-			(at 93.98 132.08 0)
+			(at 203.2 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" "https://fair-rite.com/printer_friendly_datasheet.php?part=2843001502"
-			(at 93.98 132.08 0)
+			(at 203.2 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" "Hand-wound BN43-1502 binocular. Primary inductance 120 µH target at 137.5 kHz, secondary open."
-			(at 93.98 132.08 0)
+			(at 203.2 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "JLCPCB Class" "Hand fit"
-			(at 93.98 132.08 0)
+			(at 203.2 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" ""
-			(at 93.98 132.08 0)
+			(at 203.2 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Manufacturer" ""
-			(at 93.98 132.08 0)
+			(at 203.2 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 93.98 132.08 0)
+			(at 203.2 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -7150,7 +7201,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:PWR_FLAG")
-		(at 86.36 76.2 0)
+		(at 92.71 72.39 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7160,56 +7211,61 @@
 		(dnp no)
 		(uuid "1c4d8959-f26c-498a-8fae-e5a8597b7d82")
 		(property "Reference" "#FLG04"
-			(at 86.36 72.39 0)
+			(at 88.9 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 86.36 80.01 0)
+			(at 96.52 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 76.2 0)
+			(at 92.71 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 76.2 0)
+			(at 92.71 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 86.36 76.2 0)
+			(at 92.71 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -7228,8 +7284,8 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:GND")
-		(at 110.49 90.17 90)
-		(mirror x)
+		(at 184.15 106.68 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7237,341 +7293,68 @@
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "23454658-71f6-43b3-9e32-0b73d47ac14a")
-		(property "Reference" "#PWR08"
-			(at 102.87 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 115.57 90.17 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 102.87 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4ae31f1d-30f9-415d-b1e0-bce64fc59da7")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ACT244_RF:CC0603KRX7R9BB104_Small")
-		(at 160.02 109.22 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2a55686a-cd81-43d1-9676-3afd6fd36019")
-		(property "Reference" "C5"
-			(at 160.02 104.14 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100 nF"
-			(at 160.02 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ACT244_RF:C_0603_1608Metric"
-			(at 160.02 109.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
-			(at 160.02 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 160.02 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Basic"
-			(at 160.02 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C14663"
-			(at 160.02 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 160.02 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 160.02 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f442e0b1-361e-41cb-9e78-1733ae69cd92")
-		)
-		(pin "1"
-			(uuid "eaffe0df-29fd-4cc1-ae75-ac71b7a49121")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ACT244_RF:+5V")
-		(at 219.71 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "35c6be43-ec17-4f2a-9ba5-2d881aee414e")
-		(property "Reference" "#PWR015"
-			(at 219.71 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 219.71 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 219.71 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 219.71 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8f59bb80-1ca3-464d-94b8-c3003deda3a5")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ACT244_RF:GND")
-		(at 173.99 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "3a86b34c-0642-4488-b2ef-0865e9a9f7b2")
+		(uuid "20e65a94-187f-479e-b959-a2e894629af6")
 		(property "Reference" "#PWR012"
-			(at 173.99 121.92 0)
+			(at 184.15 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "GND"
-			(at 173.99 125.73 0)
+			(at 184.15 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 121.92 0)
+			(at 184.15 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 121.92 0)
+			(at 184.15 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 173.99 121.92 0)
+			(at 184.15 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "b1a2ab15-a6d9-45c5-b18d-f811727b81e1")
+			(uuid "c9a45a18-e017-487a-84f2-9e7347329a66")
 		)
 		(instances
 			(project "WsprryRF ACT244 Driver"
@@ -7583,8 +7366,91 @@
 		)
 	)
 	(symbol
+		(lib_id "ACT244_RF:GND")
+		(at 173.99 106.68 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2e8b5fb0-5a0c-4b95-b5f7-1ab1ed8d7f2f")
+		(property "Reference" "#PWR06"
+			(at 173.99 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 173.99 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 173.99 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba0b1cad-30b2-4fdc-81aa-c719efed2919")
+		)
+		(instances
+			(project "WsprryRF ACT244 Driver"
+				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ACT244_RF:CC0603KRX7R9BB104")
-		(at 97.79 90.17 90)
+		(at 97.79 85.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7594,131 +7460,143 @@
 		(dnp no)
 		(uuid "3c50f5d0-292d-4eb6-a34d-5541303a696d")
 		(property "Reference" "C3"
-			(at 97.79 86.868 90)
+			(at 97.79 81.788 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "100n"
-			(at 98.044 93.472 90)
+		(property "Value" "100 nF"
+			(at 98.044 88.392 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:C_0603_1608Metric"
-			(at 97.79 90.17 0)
+			(at 97.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
-			(at 97.79 90.17 0)
+			(at 97.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 97.79 90.17 0)
+			(at 97.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "JLCPCB Class" "Basic"
-			(at 97.79 90.17 0)
+			(at 97.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 97.79 90.17 0)
+			(at 97.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Voltage" "50 V"
-			(at 97.79 90.17 0)
+			(at 97.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 97.79 90.17 0)
+			(at 97.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 97.79 90.17 0)
+			(at 97.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "LCSC Part #" "C14663"
-			(at 97.79 90.17 0)
+			(at 97.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 97.79 90.17 0)
+			(at 97.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -7739,8 +7617,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:0603WAF1002T5E")
-		(at 229.87 101.6 180)
+		(lib_id "ACT244_RF:RC-02K34R8FT")
+		(at 105.41 95.25 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7748,270 +7626,147 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3fdec5fe-2b34-4f14-bb82-8fb832102f7f")
-		(property "Reference" "R7"
-			(at 227.584 100.838 0)
+		(uuid "3d166135-1d8e-47fd-8658-963a7b2296b8")
+		(property "Reference" "R38"
+			(at 101.85 94.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "10 kΩ"
-			(at 234.188 103.632 0)
+		(property "Value" "34.8 Ω"
+			(at 112.395 94.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "ACT244_RF:R_0603_1608Metric"
-			(at 228.854 101.346 90)
+		(property "Footprint" "ACT244_RF:R_0402_1005Metric"
+			(at 105.41 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25804.html"
-			(at 229.87 101.6 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K34R8FT_C453655.pdf"
+			(at 105.41 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "5 V power LED series resistor, 680 ohm, 1%, 0603"
-			(at 229.87 101.6 0)
+		(property "Description" "34.8 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+			(at 105.41 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Voltage" "75 V"
-			(at 229.87 101.6 0)
+		(property "JLCPCB Class" "Extended"
+			(at 105.41 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rating" "0.1 W"
-			(at 229.87 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 229.87 101.6 0)
+			(at 105.41 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
-			(at 229.87 101.6 0)
+		(property "Rating" "62.5 mW"
+			(at 105.41 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part #" "C25804"
-			(at 229.87 101.6 0)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 105.41 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 229.87 101.6 0)
+		(property "MPN" "RC-02K34R8FT"
+			(at 105.41 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 229.87 101.6 0)
+		(property "LCSC Part #" "C453655"
+			(at 105.41 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "27fb8df8-f26e-464e-afe6-1c92819a2f21")
-		)
-		(pin "1"
-			(uuid "7158c8f1-d5b9-4fdd-bd0f-fd8f0902fdab")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ACT244_RF:0603WAF1002T5E")
-		(at 184.15 109.22 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "40e20d2c-65d8-4297-9c83-0da3fc594b9f")
-		(property "Reference" "R5"
-			(at 184.15 104.14 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10 kΩ"
-			(at 184.15 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ACT244_RF:R_0603_1608Metric"
-			(at 184.15 109.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 184.15 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 184.15 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Basic"
-			(at 184.15 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25804"
-			(at 184.15 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 184.15 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 184.15 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "5157d652-11d3-4dd1-83a6-fff9eeb3b65f")
+			(uuid "2c6c0056-5eef-4da5-b773-8a64a88dddca")
 		)
 		(pin "2"
-			(uuid "028d5669-10e7-4ae2-820d-ec40e93064c1")
+			(uuid "5b48d449-f2e6-4f50-ae94-982fed51cd63")
 		)
 		(instances
 			(project "WsprryRF ACT244 Driver"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R5")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -8019,7 +7774,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:GJM1555C1H9R0WB01D")
-		(at 62.23 142.24 0)
+		(at 173.99 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8029,98 +7784,107 @@
 		(dnp no)
 		(uuid "44ef00d9-a05e-4ad6-ac7d-2b82ed554264")
 		(property "Reference" "C7"
-			(at 66.23 140.97 0)
+			(at 177.038 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "9 pF"
-			(at 66.23 143.51 0)
+			(at 177.99 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:C_0402_1005Metric"
-			(at 62.23 142.24 0)
+			(at 173.99 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/murata-electronics/GJM1555C1H9R0WB01D/2593199"
-			(at 62.23 142.24 0)
+			(at 173.99 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" "9 pF ±0.05 pF, 50 V, C0G, high-Q"
-			(at 62.23 142.24 0)
+			(at 173.99 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "JLCPCB Class" "Extended"
-			(at 62.23 142.24 0)
+			(at 173.99 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "LCSC Part #" "C3011675"
-			(at 62.23 142.24 0)
+			(at 173.99 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" "GJM1555C1H9R0WB01D"
-			(at 62.23 142.24 0)
+			(at 173.99 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 62.23 142.24 0)
+			(at 173.99 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -8142,7 +7906,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:Conn_Coaxial")
-		(at 127 137.16 0)
+		(at 226.06 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8152,87 +7916,95 @@
 		(dnp no)
 		(uuid "476cb4d7-1b82-4489-b4a7-9523acd43d14")
 		(property "Reference" "J3"
-			(at 127 129.54 0)
+			(at 229.616 98.298 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "RF TO LPF"
-			(at 127 132.08 0)
+			(at 233.426 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:SMA_Adafruit_1865_EdgeLaunch"
-			(at 127 137.16 0)
+			(at 226.06 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1865/C2387-001_datasheet.pdf"
-			(at 127 137.16 0)
+			(at 226.06 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 127 137.16 0)
+			(at 226.06 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Manufacturer" "Adafruit"
-			(at 12.7 17.78 0)
+			(at 111.76 -20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" "1865"
-			(at 12.7 17.78 0)
+			(at 111.76 -20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Product URL" "https://www.adafruit.com/product/1865"
-			(at 12.7 17.78 0)
+			(at 111.76 -20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -8253,131 +8025,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:0603WAF1000T5E")
-		(at 149.86 109.22 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "49c92ce4-6098-4194-844a-bb9cf92ecf80")
-		(property "Reference" "R3"
-			(at 149.86 104.14 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100 Ω"
-			(at 149.86 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ACT244_RF:R_0603_1608Metric"
-			(at 149.86 109.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF1000T5E_C22775.pdf"
-			(at 149.86 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 149.86 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Basic"
-			(at 149.86 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C22775"
-			(at 149.86 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1000T5E"
-			(at 149.86 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 149.86 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a328024-c822-4787-9a46-695ad41c7077")
-		)
-		(pin "2"
-			(uuid "f6d77c3a-5001-4c89-b573-fcbe850b1f1a")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ACT244_RF:Conn_01x02")
-		(at 41.91 67.31 0)
+		(at 40.64 52.07 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8388,54 +8037,59 @@
 		(dnp no)
 		(uuid "4d7cdbd0-cd9c-4eca-b482-4f0cc2ccdc48")
 		(property "Reference" "J2"
-			(at 41.91 59.69 0)
+			(at 40.64 46.228 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "POWER"
-			(at 41.91 62.23 0)
+			(at 40.64 48.768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:PinHeader_1x02_P2.54mm_Vertical"
-			(at 41.91 67.31 0)
+			(at 40.64 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 67.31 0)
+			(at 40.64 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" "Hand-fit two-pin power header, 2.54 mm pitch"
-			(at 41.91 67.31 0)
+			(at 40.64 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -8456,8 +8110,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:CC0603KRX7R9BB104_Small")
-		(at 213.36 114.3 0)
+		(lib_id "ACT244_RF:RC-02K34R8FT")
+		(at 105.41 105.41 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8465,122 +8119,155 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4e69c7b5-0d7e-4670-80f6-19a52d301d30")
-		(property "Reference" "C6"
-			(at 219.71 113.03 0)
+		(uuid "59049b6b-2b14-41db-9773-1b1f10d8551e")
+		(property "Reference" "R34"
+			(at 101.85 104.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "100 nF"
-			(at 219.71 115.57 0)
+		(property "Value" "34.8 Ω"
+			(at 112.395 104.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "ACT244_RF:C_0603_1608Metric"
-			(at 213.36 114.3 0)
+		(property "Footprint" "ACT244_RF:R_0402_1005Metric"
+			(at 105.41 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
-			(at 213.36 114.3 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K34R8FT_C453655.pdf"
+			(at 105.41 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
-			(at 213.36 114.3 0)
+		(property "Description" "34.8 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+			(at 105.41 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
-			(at 213.36 114.3 0)
+		(property "JLCPCB Class" "Extended"
+			(at 105.41 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part #" "C14663"
-			(at 213.36 114.3 0)
+		(property "Tolerance" "1%"
+			(at 105.41 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 213.36 114.3 0)
+		(property "Rating" "62.5 mW"
+			(at 105.41 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 213.36 114.3 0)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 105.41 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(pin "2"
-			(uuid "19382f81-46d8-4a5c-ae37-77b6e39f05fe")
+		(property "MPN" "RC-02K34R8FT"
+			(at 105.41 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C453655"
+			(at 105.41 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "cc0a19c5-93c5-4987-b170-9f533920cd0e")
+			(uuid "e30af22f-1254-47c7-abda-0d48630417e2")
+		)
+		(pin "2"
+			(uuid "1a9d2f8f-e3ab-4435-a172-5ccd9ef592ac")
 		)
 		(instances
 			(project "WsprryRF ACT244 Driver"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "C6")
+					(reference "R34")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:0603WAF1003T5E")
-		(at 173.99 116.84 0)
+		(lib_id "ACT244_RF:RC-02K34R8FT")
+		(at 105.41 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8588,114 +8275,147 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "54d4a2fb-a45b-4d75-99da-f8d000a61b1e")
-		(property "Reference" "R4"
-			(at 177.546 115.57 0)
+		(uuid "5f6fa7d8-98a8-4a9b-9b5a-1f47a5a70bdc")
+		(property "Reference" "R36"
+			(at 101.85 99.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "100 kΩ"
-			(at 179.324 118.11 0)
+		(property "Value" "34.8 Ω"
+			(at 112.395 99.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "ACT244_RF:R_0603_1608Metric"
-			(at 173.99 116.84 0)
+		(property "Footprint" "ACT244_RF:R_0402_1005Metric"
+			(at 105.41 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1003T5E_C25803.pdf"
-			(at 173.99 116.84 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K34R8FT_C453655.pdf"
+			(at 105.41 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
-			(at 173.99 116.84 0)
+		(property "Description" "34.8 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+			(at 105.41 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
-			(at 173.99 116.84 0)
+		(property "JLCPCB Class" "Extended"
+			(at 105.41 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part #" "C25803"
-			(at 173.99 116.84 0)
+		(property "Tolerance" "1%"
+			(at 105.41 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MPN" "0603WAF1003T5E"
-			(at 173.99 116.84 0)
+		(property "Rating" "62.5 mW"
+			(at 105.41 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 173.99 116.84 0)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 105.41 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC-02K34R8FT"
+			(at 105.41 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C453655"
+			(at 105.41 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "f0ae8fd5-a116-4c10-9b14-e9c22021c75f")
+			(uuid "46d3cd3a-8b46-4bc3-b73a-f4045f55d642")
 		)
 		(pin "2"
-			(uuid "af312f08-2ebb-431f-8151-b328bd1aa80d")
+			(uuid "1b4b151f-6e97-4d86-bfe7-34dd0458cfd0")
 		)
 		(instances
 			(project "WsprryRF ACT244 Driver"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R4")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -8703,76 +8423,82 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:GND")
-		(at 166.37 121.92 0)
+		(at 191.77 107.95 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
-		(uuid "6a5932df-f952-4db3-a11d-5c8aa50e9e67")
-		(property "Reference" "#PWR011"
-			(at 166.37 121.92 0)
+		(uuid "67df99a0-c3f8-4d3d-bd01-a7923c0d1803")
+		(property "Reference" "#PWR08"
+			(at 191.77 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "GND"
-			(at 166.37 125.73 0)
+			(at 191.77 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 166.37 121.92 0)
+			(at 191.77 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 121.92 0)
+			(at 191.77 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 166.37 121.92 0)
+			(at 191.77 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "57e1d6f8-48aa-4f33-ac3b-dfcf3cf1d105")
+			(uuid "e01e3a82-762e-4cea-9b8b-81f8c007ce55")
 		)
 		(instances
 			(project "WsprryRF ACT244 Driver"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "#PWR011")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -8780,7 +8506,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:PWR_FLAG")
-		(at 53.34 69.85 0)
+		(at 49.53 54.61 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8790,56 +8516,61 @@
 		(dnp no)
 		(uuid "6d8e7f56-2022-48bb-a88f-78afee207624")
 		(property "Reference" "#FLG03"
-			(at 53.34 66.04 0)
+			(at 53.34 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 53.34 73.66 0)
+			(at 45.72 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 69.85 0)
+			(at 49.53 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 69.85 0)
+			(at 49.53 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 53.34 69.85 0)
+			(at 49.53 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -8857,85 +8588,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:GND")
-		(at 199.39 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "7fab8315-d56b-4444-953a-736cdefffdd3")
-		(property "Reference" "#PWR013"
-			(at 199.39 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 199.39 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 199.39 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 199.39 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 199.39 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "66378f34-ecf7-440e-ab98-d04db05e4e13")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ACT244_RF:CL10A105KB8NNNC")
-		(at 54.61 137.16 90)
+		(at 168.91 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8945,142 +8599,155 @@
 		(dnp no)
 		(uuid "82c3f84f-f7ef-4e38-9f4f-ff07077821d6")
 		(property "Reference" "C1"
-			(at 54.61 133.604 90)
+			(at 168.91 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "1μ"
-			(at 54.61 140.716 90)
+			(at 168.91 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:C_0603_1608Metric"
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do"
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "JLCPCB Class" "Basic"
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Voltage" "50 V"
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Function" "RF DC block"
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "LCSC Part #" "C15849"
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" "CL10A105KB8NNNC"
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 54.61 137.16 0)
+			(at 168.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9101,85 +8768,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:GND")
-		(at 213.36 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "843fe7ef-da1e-4b43-b971-6a95c60d939c")
-		(property "Reference" "#PWR014"
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 213.36 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 213.36 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5dba090a-3c5c-47f1-8e26-0e959f702515")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ACT244_RF:+5V")
-		(at 92.71 67.31 0)
+		(at 92.71 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9189,55 +8779,60 @@
 		(dnp no)
 		(uuid "856c1b7b-7374-4734-a5a7-bd454f021e3a")
 		(property "Reference" "#PWR017"
-			(at 92.71 71.12 0)
+			(at 92.71 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "+5V"
-			(at 92.71 63.246 0)
+			(at 92.71 56.896 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 67.31 0)
+			(at 92.71 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 67.31 0)
+			(at 92.71 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 92.71 67.31 0)
+			(at 92.71 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9255,8 +8850,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:MMBT3904_RANGE_100-300")
-		(at 196.85 109.22 0)
+		(lib_id "ACT244_RF:RC-02K34R8FT")
+		(at 105.41 102.87 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9264,393 +8859,147 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "86497497-5bbc-474f-a373-c134cddb1b6c")
-		(property "Reference" "Q1"
-			(at 202.438 107.95 0)
+		(uuid "8e0dd656-f31a-404b-81db-8b5e9506b804")
+		(property "Reference" "R35"
+			(at 101.85 101.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "MMBT3904"
-			(at 206.248 110.49 0)
+		(property "Value" "34.8 Ω"
+			(at 112.395 101.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "ACT244_RF:SOT-23"
-			(at 196.85 109.22 0)
+		(property "Footprint" "ACT244_RF:R_0402_1005Metric"
+			(at 105.41 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2207041900_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--MMBT3904-RANGE-100-300_C20526.pdf"
-			(at 196.85 109.22 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K34R8FT_C453655.pdf"
+			(at 105.41 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
-			(at 196.85 109.22 0)
+		(property "Description" "34.8 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+			(at 105.41 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Basic"
-			(at 196.85 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C20526"
-			(at 196.85 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MMBT3904(RANGE:100-300)"
-			(at 196.85 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
-			(at 196.85 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9075fd50-37c8-4cd6-aa11-b63dfbaaee6d")
-		)
-		(pin "2"
-			(uuid "b3cc61bd-a781-485d-b7b0-ee4a93bfda4d")
-		)
-		(pin "3"
-			(uuid "38252a28-f5fa-4cae-b429-70b755dc5259")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ACT244_RF:XL-1606SURC")
-		(at 214.63 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8d8790bc-864e-47e7-bdaa-b238af47765f")
-		(property "Reference" "D2"
-			(at 213.106 91.186 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Red LED"
-			(at 213.106 93.726 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ACT244_RF:LED_XL1606_SideView"
-			(at 214.63 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.xinglight.cn/uploadfile/202602/f5f802031cc8ff7.pdf"
-			(at 214.63 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Red side-view LED, pin 1 cathode, pin 2 anode"
-			(at 214.63 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "JLCPCB Class" "Extended"
-			(at 214.63 96.52 0)
+			(at 105.41 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "LCSC Part #" "C965860"
-			(at 214.63 96.52 0)
+		(property "Tolerance" "1%"
+			(at 105.41 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MPN" "XL-1606SURC"
-			(at 214.63 96.52 0)
+		(property "Rating" "62.5 mW"
+			(at 105.41 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Manufacturer" "XINGLIGHT"
-			(at 214.63 96.52 0)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 105.41 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 214.63 96.52 0)
+		(property "MPN" "RC-02K34R8FT"
+			(at 105.41 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(pin "2"
-			(uuid "82b5d2bb-841a-43d2-a124-b790418a5ed6")
-		)
-		(pin "1"
-			(uuid "cd636e91-c4e6-4201-9be7-087d44fa3ee5")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ACT244_RF:YC124-FR-0734R8L")
-		(at 105.41 99.06 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "941015f3-26f0-4f60-8f15-b6f16eeddd50")
-		(property "Reference" "RN2"
-			(at 125.73 100.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "4x34R8 1%"
-			(at 125.73 98.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "ACT244_RF:YC124"
-			(at 105.41 99.06 0)
+		(property "LCSC Part #" "C453655"
+			(at 105.41 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://store.comet.bg/download-file.php?id=8605"
-			(at 105.41 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "Four isolated 34.8 Ω ±1% resistors, 0402x4"
-			(at 105.41 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "YC124-FR-0734R8L"
-			(at 105.41 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 105.41 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC Part #" "C854811"
-			(at 105.41 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Global Sourcing"
-			(at 105.41 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "392255ea-c72b-4de3-965a-df5a924f216a")
+			(uuid "cf9bd3a0-86de-4914-af9b-042ee0350691")
 		)
 		(pin "2"
-			(uuid "f0ab9ac0-bb82-4a27-bd4d-0b9a2e701125")
-		)
-		(pin "3"
-			(uuid "15141f9d-b731-440b-9db1-1ce70e26da2f")
-		)
-		(pin "4"
-			(uuid "465b25f9-4eb2-4ceb-b614-b3d3caeaba02")
-		)
-		(pin "5"
-			(uuid "7100f279-adb7-40cf-bebc-2b1e692c5155")
-		)
-		(pin "6"
-			(uuid "5f6f4804-5fda-4907-8316-9acb0e11db2c")
-		)
-		(pin "7"
-			(uuid "c5848d86-b56c-48d9-8f9b-d8ba04612e93")
-		)
-		(pin "8"
-			(uuid "11f84f94-89b2-46f5-a805-53073fafb87b")
+			(uuid "cbfa4670-9407-4e3f-a57d-afea6c4e6efe")
 		)
 		(instances
 			(project "WsprryRF ACT244 Driver"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "RN2")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -9673,6 +9022,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9683,6 +9033,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9694,6 +9045,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9705,6 +9057,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9716,6 +9069,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9727,6 +9081,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9738,6 +9093,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9749,6 +9105,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9760,6 +9117,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9835,7 +9193,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:GND")
-		(at 107.95 148.59 0)
+		(at 214.63 107.95 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -9846,55 +9204,60 @@
 		(dnp no)
 		(uuid "9651204f-a92a-41d0-b8af-83a072a7646e")
 		(property "Reference" "#PWR07"
-			(at 107.95 144.78 0)
+			(at 214.63 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "GND"
-			(at 107.95 152.4 0)
+			(at 214.63 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 148.59 0)
+			(at 214.63 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 148.59 0)
+			(at 214.63 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 107.95 148.59 0)
+			(at 214.63 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9912,153 +9275,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:XL-1606UGC")
-		(at 229.87 110.49 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9c161a2c-08fb-4fb6-9d59-3320772efa38")
-		(property "Reference" "D3"
-			(at 226.822 110.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Green LED"
-			(at 236.22 110.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ACT244_RF:LED_XL1606_SideView"
-			(at 229.87 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.xinglight.cn/uploadfile/202602/bd338870f2bbcea.pdf"
-			(at 229.87 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Green side-view LED, pin 1 cathode, pin 2 anode"
-			(at 229.87 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Color" "Green"
-			(at 229.87 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Extended"
-			(at 229.87 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C965863"
-			(at 229.87 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "XL-1606UGC"
-			(at 229.87 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "XINGLIGHT"
-			(at 229.87 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 229.87 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3c0029b1-3c23-402d-a051-1467473d6f5d")
-		)
-		(pin "1"
-			(uuid "2442c37f-9745-4414-aeeb-f769b4dbfb8f")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ACT244_RF:GND")
-		(at 63.5 125.73 0)
+		(at 63.5 124.46 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10069,55 +9287,60 @@
 		(dnp no)
 		(uuid "9d81577f-1268-45db-bd08-fbf3bffebba6")
 		(property "Reference" "#PWR04"
-			(at 63.5 121.92 0)
+			(at 63.5 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "GND"
-			(at 63.5 129.54 0)
+			(at 63.5 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 125.73 0)
+			(at 63.5 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 125.73 0)
+			(at 63.5 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 63.5 125.73 0)
+			(at 63.5 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10135,8 +9358,164 @@
 		)
 	)
 	(symbol
+		(lib_id "ACT244_RF:RC-02K34R8FT")
+		(at 105.41 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a851c0c9-edf6-459a-8771-4672d90b2d20")
+		(property "Reference" "R31"
+			(at 101.85 112.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "34.8 Ω"
+			(at 112.395 112.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ACT244_RF:R_0402_1005Metric"
+			(at 105.41 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K34R8FT_C453655.pdf"
+			(at 105.41 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "34.8 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+			(at 105.41 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Extended"
+			(at 105.41 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 105.41 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "62.5 mW"
+			(at 105.41 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 105.41 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC-02K34R8FT"
+			(at 105.41 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C453655"
+			(at 105.41 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35dc7152-5be6-40f8-accd-41cf8c5def9c")
+		)
+		(pin "2"
+			(uuid "10989011-4db7-4bc8-b15f-b556e883bd22")
+		)
+		(instances
+			(project "WsprryRF ACT244 Driver"
+				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ACT244_RF:GND")
-		(at 78.74 148.59 0)
+		(at 102.87 86.36 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10145,68 +9524,73 @@
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a9595cb1-e5c0-454d-8d0e-c3bac9d9898d")
-		(property "Reference" "#PWR05"
-			(at 78.74 144.78 0)
+		(uuid "aa8e3881-1fe3-4830-ba5c-dbd8e453be4e")
+		(property "Reference" "#PWR011"
+			(at 102.87 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 152.4 0)
+			(at 102.87 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 148.59 0)
+			(at 102.87 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 148.59 0)
+			(at 102.87 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 78.74 148.59 0)
+			(at 102.87 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "c928da1f-658e-4bbf-a28f-d5e98124b311")
+			(uuid "82df70f6-be01-4413-a5dc-6dfa83b45c8f")
 		)
 		(instances
 			(project "WsprryRF ACT244 Driver"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "#PWR05")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -10214,7 +9598,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:PWR_FLAG")
-		(at 53.34 67.31 0)
+		(at 49.53 52.07 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10224,56 +9608,61 @@
 		(dnp no)
 		(uuid "b6fb3208-2cef-4293-997c-40b321a9399d")
 		(property "Reference" "#FLG02"
-			(at 53.34 63.5 0)
+			(at 53.34 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 53.34 71.12 0)
+			(at 45.72 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 67.31 0)
+			(at 49.53 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 67.31 0)
+			(at 49.53 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 53.34 67.31 0)
+			(at 49.53 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10292,7 +9681,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:GND")
-		(at 39.37 102.87 0)
+		(at 43.18 101.6 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10303,55 +9692,60 @@
 		(dnp no)
 		(uuid "b7df71e5-f57b-4da3-b2f8-709adc5d15c3")
 		(property "Reference" "#PWR01"
-			(at 39.37 99.06 0)
+			(at 43.18 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "GND"
-			(at 39.37 106.68 0)
+			(at 43.18 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 39.37 102.87 0)
+			(at 43.18 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 102.87 0)
+			(at 43.18 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 39.37 102.87 0)
+			(at 43.18 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10369,150 +9763,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:YC124-FR-0734R8L")
-		(at 105.41 109.22 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bdc2a57b-9545-4bce-a667-cf837d16dfe6")
-		(property "Reference" "RN1"
-			(at 125.73 110.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "4x34R8 1%"
-			(at 125.73 108.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "ACT244_RF:YC124"
-			(at 105.41 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" "https://store.comet.bg/download-file.php?id=8605"
-			(at 105.41 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Description" "Four isolated 34.8 Ω ±1% resistors, 0402x4"
-			(at 105.41 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "MPN" "YC124-FR-0734R8L"
-			(at 105.41 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 105.41 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC Part #" "C854811"
-			(at 105.41 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Global Sourcing"
-			(at 105.41 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "af9f6f8f-e528-4616-b48d-46f1542a4b10")
-		)
-		(pin "2"
-			(uuid "9dac0b7b-bb38-4e0d-9944-0876186339b6")
-		)
-		(pin "3"
-			(uuid "cfae21f1-124d-4e5a-806c-cd62341d94c1")
-		)
-		(pin "4"
-			(uuid "e2275b68-aac7-43a4-aaa0-3d750a3621b8")
-		)
-		(pin "5"
-			(uuid "c26e3ba5-160c-458c-b803-261bf8335ba9")
-		)
-		(pin "6"
-			(uuid "23087b95-5f6d-470c-8fed-726a9e4bae69")
-		)
-		(pin "7"
-			(uuid "4f8de1d3-4aa4-426d-aa04-de1686e5f199")
-		)
-		(pin "8"
-			(uuid "a3e2c579-5326-4746-ab00-64e92d718d11")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "RN1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ACT244_RF:GND")
-		(at 54.61 107.95 0)
+		(at 54.61 105.41 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10523,55 +9775,60 @@
 		(dnp no)
 		(uuid "c464fee6-7957-4a06-8015-11a9527e4b02")
 		(property "Reference" "#PWR03"
-			(at 54.61 104.14 0)
+			(at 54.61 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "GND"
-			(at 54.61 111.76 0)
+			(at 54.61 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 54.61 107.95 0)
+			(at 54.61 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 107.95 0)
+			(at 54.61 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 54.61 107.95 0)
+			(at 54.61 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10590,7 +9847,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:GJM1555C1H9R0WB01D")
-		(at 72.39 142.24 0)
+		(at 184.15 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10600,98 +9857,107 @@
 		(dnp no)
 		(uuid "c848eca7-8c1f-437e-88ba-1e443ad0a020")
 		(property "Reference" "C8"
-			(at 76.39 140.97 0)
+			(at 187.198 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "9 pF"
-			(at 76.39 143.51 0)
+			(at 188.214 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:C_0402_1005Metric"
-			(at 72.39 142.24 0)
+			(at 184.15 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/murata-electronics/GJM1555C1H9R0WB01D/2593199"
-			(at 72.39 142.24 0)
+			(at 184.15 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" "9 pF ±0.05 pF, 50 V, C0G, high-Q"
-			(at 72.39 142.24 0)
+			(at 184.15 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "JLCPCB Class" "Extended"
-			(at 72.39 142.24 0)
+			(at 184.15 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "LCSC Part #" "C3011675"
-			(at 72.39 142.24 0)
+			(at 184.15 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" "GJM1555C1H9R0WB01D"
-			(at 72.39 142.24 0)
+			(at 184.15 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 72.39 142.24 0)
+			(at 184.15 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10712,131 +9978,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:1N4148W")
-		(at 166.37 116.84 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cd511983-557f-4ef6-a77f-f8ac2e6b6023")
-		(property "Reference" "D1"
-			(at 162.814 115.57 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148W"
-			(at 159.766 118.11 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ACT244_RF:D_SOD-123"
-			(at 166.37 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811061725_ST-Semtech-1N4148W_C81598.pdf"
-			(at 166.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 166.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Basic"
-			(at 166.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C81598"
-			(at 166.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "1N4148W"
-			(at 166.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ST(Semtech)"
-			(at 166.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d2254b90-22da-4d52-be7c-1e6d692b4169")
-		)
-		(pin "2"
-			(uuid "81f950b6-a567-49e9-abc5-efa2dd03bf2e")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ACT244_RF:0603WAF1002T5E")
-		(at 54.61 101.6 0)
+		(at 54.61 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10846,120 +9989,131 @@
 		(dnp no)
 		(uuid "d010d802-db91-4c14-af77-359b39d3d7ea")
 		(property "Reference" "R1"
-			(at 58.42 100.33 0)
+			(at 57.404 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "10k"
-			(at 58.42 102.87 0)
+			(at 57.912 101.346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:R_0603_1608Metric"
-			(at 54.61 101.6 0)
+			(at 54.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 54.61 101.6 0)
+			(at 54.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 54.61 101.6 0)
+			(at 54.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "JLCPCB Class" "Basic"
-			(at 54.61 101.6 0)
+			(at 54.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 54.61 101.6 0)
+			(at 54.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Rating" "0.1 W"
-			(at 54.61 101.6 0)
+			(at 54.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 54.61 101.6 0)
+			(at 54.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
-			(at 54.61 101.6 0)
+			(at 54.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "LCSC Part #" "C25804"
-			(at 54.61 101.6 0)
+			(at 54.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10981,7 +10135,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:CL10A105KB8NNNC")
-		(at 97.79 80.01 90)
+		(at 97.79 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10991,131 +10145,143 @@
 		(dnp no)
 		(uuid "d7b8e858-6797-4bd4-b123-9ec8a7965dc4")
 		(property "Reference" "C4"
-			(at 97.79 76.708 90)
+			(at 97.79 71.628 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "1μ"
-			(at 97.79 83.312 90)
+		(property "Value" "1 µF"
+			(at 97.79 78.232 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" "ACT244_RF:C_0603_1608Metric"
-			(at 97.79 80.01 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do"
-			(at 97.79 80.01 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 97.79 80.01 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "JLCPCB Class" "Basic"
-			(at 97.79 80.01 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 97.79 80.01 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Voltage" "50 V"
-			(at 97.79 80.01 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 97.79 80.01 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" "CL10A105KB8NNNC"
-			(at 97.79 80.01 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "LCSC Part #" "C15849"
-			(at 97.79 80.01 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 97.79 80.01 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -11136,8 +10302,164 @@
 		)
 	)
 	(symbol
+		(lib_id "ACT244_RF:RC-02K34R8FT")
+		(at 105.41 107.95 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df8b2631-6d3e-4910-a5d3-3b3e51b22956")
+		(property "Reference" "R33"
+			(at 101.85 106.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "34.8 Ω"
+			(at 112.395 106.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ACT244_RF:R_0402_1005Metric"
+			(at 105.41 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K34R8FT_C453655.pdf"
+			(at 105.41 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "34.8 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+			(at 105.41 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Extended"
+			(at 105.41 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 105.41 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "62.5 mW"
+			(at 105.41 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 105.41 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC-02K34R8FT"
+			(at 105.41 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C453655"
+			(at 105.41 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b927f848-04a7-422e-b3f7-118de2115e6c")
+		)
+		(pin "2"
+			(uuid "bf340639-23c1-4c47-a444-f47836e2b135")
+		)
+		(instances
+			(project "WsprryRF ACT244 Driver"
+				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ACT244_RF:GND")
-		(at 53.34 71.12 0)
+		(at 49.53 55.88 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -11148,55 +10470,60 @@
 		(dnp no)
 		(uuid "e17e5575-f25e-469e-b3bd-daeeaec01d5d")
 		(property "Reference" "#PWR02"
-			(at 53.34 67.31 0)
+			(at 49.53 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "GND"
-			(at 53.34 74.93 0)
+			(at 49.53 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 71.12 0)
+			(at 49.53 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 71.12 0)
+			(at 49.53 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 53.34 71.12 0)
+			(at 49.53 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -11214,8 +10541,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ACT244_RF:GND")
-		(at 229.87 115.57 0)
+		(lib_id "ACT244_RF:RC-02K34R8FT")
+		(at 105.41 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11223,68 +10550,147 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f4197c8c-7f53-4afe-899b-6d1f84e0a26e")
-		(property "Reference" "#PWR016"
-			(at 229.87 121.92 0)
+		(uuid "f3a36d2b-b865-4843-a4b1-5721159baf90")
+		(property "Reference" "R37"
+			(at 101.85 96.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "34.8 Ω"
+			(at 112.395 96.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ACT244_RF:R_0402_1005Metric"
+			(at 105.41 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 229.87 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 229.87 115.57 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-RC-02K34R8FT_C453655.pdf"
+			(at 105.41 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 229.87 115.57 0)
+		(property "Description" "34.8 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+			(at 105.41 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 229.87 115.57 0)
+		(property "JLCPCB Class" "Extended"
+			(at 105.41 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 105.41 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "62.5 mW"
+			(at 105.41 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 105.41 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC-02K34R8FT"
+			(at 105.41 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C453655"
+			(at 105.41 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "21d6af18-b311-4126-8377-6cbadf1baa81")
+			(uuid "b0015799-33cf-443d-9612-2a4c06991889")
+		)
+		(pin "2"
+			(uuid "4790cd4c-651b-4e75-94a3-9623229d7951")
 		)
 		(instances
 			(project "WsprryRF ACT244 Driver"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "#PWR016")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -11292,7 +10698,7 @@
 	)
 	(symbol
 		(lib_id "ACT244_RF:GND")
-		(at 127 144.78 0)
+		(at 226.06 105.41 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -11303,55 +10709,60 @@
 		(dnp no)
 		(uuid "f495754d-4b82-4fdc-9491-32bbf2f25358")
 		(property "Reference" "#PWR09"
-			(at 127 140.97 0)
+			(at 226.06 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Value" "GND"
-			(at 127 148.59 0)
+			(at 226.06 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Footprint" ""
-			(at 127 144.78 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 144.78 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 127 144.78 0)
+			(at 226.06 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
