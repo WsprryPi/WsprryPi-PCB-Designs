@@ -1029,7 +1029,7 @@
 			(size 1.5 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y3")
+			(net "Net-(U1-2Y4)")
 			(pinfunction "2Y4_3")
 			(pintype "tri_state")
 			(teardrops
@@ -1071,7 +1071,7 @@
 			(size 1.5 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y5")
+			(net "Net-(U1-2Y3)")
 			(pinfunction "2Y3_5")
 			(pintype "tri_state")
 			(teardrops
@@ -1113,7 +1113,7 @@
 			(size 1.5 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y7")
+			(net "Net-(U1-2Y2)")
 			(pinfunction "2Y2_7")
 			(pintype "tri_state")
 			(teardrops
@@ -1155,7 +1155,7 @@
 			(size 1.5 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y9")
+			(net "Net-(U1-2Y1)")
 			(pinfunction "2Y1_9")
 			(pintype "tri_state")
 			(teardrops
@@ -1218,7 +1218,7 @@
 			(size 1.5 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y12")
+			(net "Net-(U1-1Y4)")
 			(pinfunction "1Y4_12")
 			(pintype "tri_state")
 			(teardrops
@@ -1260,7 +1260,7 @@
 			(size 1.5 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y14")
+			(net "Net-(U1-1Y3)")
 			(pinfunction "1Y3_14")
 			(pintype "tri_state")
 			(teardrops
@@ -1302,7 +1302,7 @@
 			(size 1.5 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y16")
+			(net "Net-(U1-1Y2)")
 			(pinfunction "1Y2_16")
 			(pintype "tri_state")
 			(teardrops
@@ -1344,7 +1344,7 @@
 			(size 1.5 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y18")
+			(net "Net-(U1-1Y1)")
 			(pinfunction "1Y1_18")
 			(pintype "tri_state")
 			(teardrops
@@ -2170,7 +2170,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y16")
+			(net "Net-(U1-1Y2)")
 			(uuid "26a4d8c2-0fe0-4232-aec7-2e2bdda873e0")
 		)
 		(pad "2" smd roundrect
@@ -2876,7 +2876,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y5")
+			(net "Net-(U1-2Y3)")
 			(uuid "fd936b99-ec9a-400b-9616-d3ba2a7b0f15")
 		)
 		(pad "2" smd roundrect
@@ -2918,7 +2918,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10 kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3596,7 +3596,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y12")
+			(net "Net-(U1-1Y4)")
 			(uuid "0460d53b-c506-408e-a975-bf4eeb4c2630")
 		)
 		(pad "2" smd roundrect
@@ -4039,7 +4039,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y7")
+			(net "Net-(U1-2Y2)")
 			(uuid "a76047a2-db9f-47bc-a3a1-0b9b0fecad3f")
 		)
 		(pad "2" smd roundrect
@@ -4262,7 +4262,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y18")
+			(net "Net-(U1-1Y1)")
 			(uuid "93eff6aa-b8a6-4239-990f-97aae0d33f22")
 		)
 		(pad "2" smd roundrect
@@ -5477,7 +5477,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y14")
+			(net "Net-(U1-1Y3)")
 			(uuid "a646943e-023f-4250-8f82-b53b63de0a88")
 		)
 		(pad "2" smd roundrect
@@ -5700,7 +5700,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y3")
+			(net "Net-(U1-2Y4)")
 			(uuid "f4c087be-71cd-4e0b-a562-5d537c4e3b36")
 		)
 		(pad "2" smd roundrect
@@ -5923,7 +5923,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Y9")
+			(net "Net-(U1-2Y1)")
 			(uuid "db755c9c-9992-4810-85bc-c28b741dd99b")
 		)
 		(pad "2" smd roundrect
@@ -7584,7 +7584,7 @@
 		(end 132.395 96.98)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Y3")
+		(net "Net-(U1-2Y4)")
 		(uuid "8f7ee2b0-bac6-4b25-b615-a97bff1633ff")
 	)
 	(segment
@@ -7592,7 +7592,7 @@
 		(end 131.095 96.98)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Y5")
+		(net "Net-(U1-2Y3)")
 		(uuid "884d92b1-6c3c-4159-a8d9-c0684b76a438")
 	)
 	(segment
@@ -7600,7 +7600,7 @@
 		(end 129.795 96.98)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Y7")
+		(net "Net-(U1-2Y2)")
 		(uuid "07878b4f-71fb-4c16-8e43-754efae798a0")
 	)
 	(segment
@@ -7608,7 +7608,7 @@
 		(end 128.495 96.98)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Y9")
+		(net "Net-(U1-2Y1)")
 		(uuid "9f5c50bd-77ad-4b5f-adb7-bb111e690f89")
 	)
 	(segment
@@ -7616,7 +7616,7 @@
 		(end 128.495 106.08)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Y12")
+		(net "Net-(U1-1Y4)")
 		(uuid "e822ec53-f7d7-4863-8fe0-545f156fc2aa")
 	)
 	(segment
@@ -7624,7 +7624,7 @@
 		(end 129.795 106.08)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Y14")
+		(net "Net-(U1-1Y3)")
 		(uuid "9fcea0e1-b0c9-4e87-b8ba-a33490a1890d")
 	)
 	(segment
@@ -7632,7 +7632,7 @@
 		(end 131.095 106.08)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Y16")
+		(net "Net-(U1-1Y2)")
 		(uuid "2808c66f-3f35-4ea6-ad9a-33ec5fd1cc49")
 	)
 	(segment
@@ -7640,7 +7640,7 @@
 		(end 132.395 106.08)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/Y18")
+		(net "Net-(U1-1Y1)")
 		(uuid "68838930-7346-4177-8c8b-20e677133f47")
 	)
 	(segment
@@ -8516,7 +8516,7 @@
 		)
 	)
 	(zone
-		(net "/Y5")
+		(net "Net-(U1-2Y3)")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30032)
@@ -8748,7 +8748,7 @@
 		)
 	)
 	(zone
-		(net "/Y7")
+		(net "Net-(U1-2Y2)")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30037)
@@ -8911,7 +8911,7 @@
 		)
 	)
 	(zone
-		(net "/Y3")
+		(net "Net-(U1-2Y4)")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30034)
@@ -9619,7 +9619,7 @@
 		)
 	)
 	(zone
-		(net "/Y12")
+		(net "Net-(U1-1Y4)")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30039)
@@ -9831,7 +9831,7 @@
 		)
 	)
 	(zone
-		(net "/Y18")
+		(net "Net-(U1-1Y1)")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30036)
@@ -10028,7 +10028,7 @@
 		)
 	)
 	(zone
-		(net "/Y9")
+		(net "Net-(U1-2Y1)")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30035)
@@ -11172,7 +11172,7 @@
 		)
 	)
 	(zone
-		(net "/Y16")
+		(net "Net-(U1-1Y2)")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30033)
@@ -12322,7 +12322,7 @@
 		)
 	)
 	(zone
-		(net "/Y14")
+		(net "Net-(U1-1Y3)")
 		(layer "F.Cu")
 		(hatch none 0.1)
 		(priority 30038)
