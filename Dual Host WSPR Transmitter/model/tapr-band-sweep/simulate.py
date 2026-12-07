@@ -40,13 +40,20 @@ def vector(name):
 
 R11 = 11500
 R12 = 20000
+R18 = 2_200_000
+
+
+def wiper_equivalent(position, rail, pot, r11):
+    lower = position * pot
+    upper = r11 + pot - lower
+    lower = lower * R18 / (lower + R18)
+    bias = rail * lower / (upper + lower)
+    return bias, lower * upper / (upper + lower)
 
 
 def simulate(path, band, target, position, steps, periods=96, *, rail, pot, r11):
-    lower = position * pot
-    upper = r11 + pot - lower
-    bias = rail * lower / (upper + lower)
-    bias_feed = R12 + lower * upper / (upper + lower)
+    bias, resistance = wiper_equivalent(position, rail, pot, r11)
+    bias_feed = R12 + resistance
     _, mhz, end, inner, series, choke = band
     t = 1e-6 / mhz
     rcoil = 2 * math.pi * mhz * series / 45
@@ -145,7 +152,7 @@ def run():
                     position, (current, powers, vmin, vmax), check = solve(path, band, target, circuit)
                     bias.writerow([band[0], rail, pot, r11, round(target*1000), round(position*100, 4), round(current*1000, 4), round(powers[0]*1000, 5)])
                     if rail == 5:
-                        wiper = rail * position * pot / (r11 + pot)
+                        wiper, _ = wiper_equivalent(position, **circuit)
                         for n, power in enumerate(powers, 1):
                             vals = [band[0], round(target*1000), current*1000, wiper, n, n*band[1], power*1000,
                                     10*np.log10(power*1000), 10*np.log10(power/powers[0]), vmin, vmax,
