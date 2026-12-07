@@ -212,10 +212,51 @@
       "file": "libraries/ACT244_RF.3dshapes/LED_XL1606_SideView.wrl",
       "sha256": "01ec178f1be8c4711064f8f12ef0447cdc14db3c078f93c87de2ad91b6112ed4",
       "source": "XINGLIGHT XL-1606SURC and XL-1606UGC mechanical drawing, page 7"
+    },
+    {
+      "kind": "model",
+      "source": "3dmodels/Diode_SMD.3dshapes/D_SOD-323.step",
+      "file": "libraries/ACT244_RF.3dshapes/D_SOD-323.step",
+      "source_sha256": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d",
+      "sha256": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d"
+    },
+    {
+      "kind": "footprint",
+      "source": "footprints/Diode_SMD.pretty/D_SOD-323.kicad_mod",
+      "file": "libraries/ACT244_RF.pretty/D_SOD-323.kicad_mod",
+      "source_sha256": "03669ee95335b8ad49c3458e5262e7c2fd7ace6fe481bfd00f46b6f2f32abc8a",
+      "sha256": "2483e4c70ac273bde521426e6804f2d3e76fef61fec10b330e12410f33828a04"
+    },
+    {
+      "kind": "model",
+      "source": "3dmodels/Diode_SMD.3dshapes/D_SOD-923.step",
+      "file": "libraries/ACT244_RF.3dshapes/D_SOD-923.step",
+      "source_sha256": "2ab2eb57942276dc90db0148894bc98e40b6ed97c8a35c3c24e1f40fc146235f",
+      "sha256": "2ab2eb57942276dc90db0148894bc98e40b6ed97c8a35c3c24e1f40fc146235f"
+    },
+    {
+      "kind": "footprint",
+      "source": "footprints/Diode_SMD.pretty/D_SOD-923.kicad_mod",
+      "file": "libraries/ACT244_RF.pretty/D_SOD-923.kicad_mod",
+      "source_sha256": "bca0d9433311b266af79622f40d076b884fede3fd781aac45a9dea3760c5ecdc",
+      "sha256": "b3a446cebb39649628f9ac18e2980c7ac9e1b8a94683251c4d6a9e7de61d9d60"
+    },
+    {
+      "kind": "footprint",
+      "source": "KiCad Diode_SMD:D_0201_0603Metric with Comchip QW-G0034 Rev A p4 pads; pitch 0.48 mm",
+      "file": "libraries/ACT244_RF.pretty/D_Comchip_DFN0603_0201.kicad_mod",
+      "source_sha256": "e648c3b9ea34a79ff5ddc712055764b392f0feac17eb347ceb133761eb4547eb",
+      "sha256": "28b71dded0a4e3b7e5f1f8fb9b97941f8b5eeb86d1536bafde6ae915babb9a5e"
+    },
+    {
+      "kind": "model",
+      "source": "Project model from Comchip QW-G0034 Rev A pp1,4",
+      "file": "libraries/ACT244_RF.3dshapes/D_Comchip_DFN0603_0201.wrl",
+      "sha256": "15beddb165a68edca5c77241023718a9a22ff24f05b8f8089e51c8f52be7278b"
     }
   ],
   "act244_symbol_library": {
     "file": "libraries/ACT244_RF.kicad_sym",
-    "sha256": "de829cc1dfa7a994aaebccbbd08ffc4dbcc1ab31b9d1180c50647dc30947c179"
+    "sha256": "a4b3376c166d4b09312a317f9049ed0a68ec30965106d7b7bd74374a995adfd1"
   }
 }
