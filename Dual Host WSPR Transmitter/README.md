@@ -61,3 +61,5 @@ Factory-fit Q11 on the Pico face using the onsemi MMBF170LT1G (SOT-23, LCSC C288
 KiCad 10.0.6 reported zero [ERC errors or warnings](validation/erc.txt) and zero [DRC violations, unconnected pads or schematic parity findings](validation/drc.txt). The [copper plots](copper.png) and board-face views show the SOT-23 layout. The traveling archive includes Gerber and Excellon drill files under `fabrication/` and assembly exports under `production/`. Use the factory placement file with the factory BOM for the 18 top-side placements. The exported BOM excludes the eight band-selected parts and the four bare test pads.
 
 Physical fit, trimmer and probe access with each host installed, RF output into 50 Ω, harmonics, filter loss and detector response remain unverified.
+
+The [band simulation report](model/tapr-band-sweep/README.md) gives modeled carrier power and harmonics for all nine bands at 30 mA and 60 mA, along with filter tolerance results and the [TAPR v1.8 component table](references/TAPR-VW-UW-WSPR-v1.8.pdf).
