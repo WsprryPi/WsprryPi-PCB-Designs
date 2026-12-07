@@ -18,6 +18,6 @@ Measure primary inductance at 137.5 kHz with the secondary open before installat
 
 ## Routed model and validation
 
-The saved main PCB has 90 ground vias, each 0.60 mm in diameter with a 0.30 mm drill. All 1,075 archived scenarios passed the detailed ground-aware sweep. The lowest filtered power was 101.038 mW on 6 m. The highest output-pin current was 23.816 mA on U1 pin 5 on 2200 m. The 2200 m archive covers WSPR only. The 22 m ISM window is supplemental. Bench qualification remains open. [Full 90-via sweep](model/full-90-via/README.md) · [Per-pin cases](model/full-90-via/cases.csv)
+The [88-via board snapshot](model/full-88-via/simulated.kicad_pcb) includes the connected detector and both LEDs. All 1,075 WSPR/QRSS scenarios passed at both detector-diode capacitance limits with the Pi 5 at 2 mA drive and 5.0 V at the ACT244. The lowest fundamental power after the filter was 100.996 mW on 6 m. The highest output current was 23.961 mA on U41 pin 5 on 10 m. The 2200 m cases cover WSPR only. The 22 m ISM window is supplemental. Bench qualification remains open. [Full sweep and simulation decks](model/full-88-via/README.md) · [Per-pin results](model/full-88-via/cases.csv)
 
-KiCad 10.0.6 reported zero DRC violations, zero unconnected items, zero schematic parity issues, and zero ERC violations. [DRC and parity report](validation/drc.rpt) · [Schematic ERC report](validation/erc.rpt)
+KiCad 10.0.6 reported zero unconnected pads and zero schematic parity issues on the modeled board, with one silkscreen clearance warning between D63 and R65. The assembly files and validation reports above and under `validation/` belong to the earlier carrier revision. [Modeled board DRC report](model/full-88-via/drc.rpt)
