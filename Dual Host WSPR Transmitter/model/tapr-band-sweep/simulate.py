@@ -38,26 +38,34 @@ def vector(name):
     v = lib.ngGet_Vec_Info(name.encode()).contents
     return np.ctypeslib.as_array(v.real, (v.length,)).copy()
 
-def simulate(path, band, target, bias, steps, periods=96):
+R11 = 11500
+R12 = 20000
+
+
+def simulate(path, band, target, position, steps, periods=96, *, rail, pot, r11):
+    lower = position * pot
+    upper = r11 + pot - lower
+    bias = rail * lower / (upper + lower)
+    bias_feed = R12 + lower * upper / (upper + lower)
     _, mhz, end, inner, series, choke = band
     t = 1e-6 / mhz
     rcoil = 2 * math.pi * mhz * series / 45
     # Precharge the two coupling capacitors and the bypass to periodic mean estimates.
     path.write_text(f"""Dual Host RF stage
-VCC vcc 0 5
+VCC vcc 0 {rail}
 R15 vcc bypass 1
-C14 bypass 0 100n ic={5-target}
+C14 bypass 0 100n ic={rail-target}
 Rch bypass feed .5
 L4 feed d {choke}u ic={target}
 Vgpio src 0 pulse(0 3.3 0 2n 2n {t/2-2e-9} {t})
 Rgpio src gpio 25
 C11 gpio ac 100n ic={1.65-bias}
 Vbias trim 0 {bias}
-Rbias trim ac 24k
+Rbias trim ac {bias_feed}
 R13 ac g 47
 M11 d g 0 0 FET
 .model FET VDMOS(Vto=1.824 Rg=270 Rs=1.572 Rd=1.436 Rb=.768 Kp=.1233 Cgdmax=20p Cgdmin=3p Cgs=28p Cjo=35p Rds=1.2e8 Is=5p Bv=60 Ibv=10u Tt=161.6n)
-C13 d a 100n ic={5-1.5*target}
+C13 d a 100n ic={rail-1.5*target}
 C1 a 0 {end}p
 L1 a x {series}u
 R1loss x b {rcoil}
@@ -100,33 +108,52 @@ Rload out 0 50
         raise ValueError('Direct and reconstructed J13 fundamental disagree')
     return current.mean(), powers, drain.min(), drain.max()
 
+def solve(path, band, target, circuit):
+    low, high = 0.0, 1.0
+    for _ in range(16):
+        position = (low + high) / 2
+        current, *_ = simulate(path, band, target, position, 160, **circuit)
+        if current < target:
+            low = position
+        else:
+            high = position
+        if abs(current - target) < .000005:
+            break
+    first = simulate(path, band, target, position, 160, **circuit)
+    refined = simulate(path, band, target, position, 320, 192, **circuit)
+    if abs(refined[0] - target) > .00005:
+        raise ValueError((band, target, circuit, refined[0]))
+    check = 10*np.log10(refined[1][:3]/first[1][:3])
+    return position, refined, check
+
+
 def run():
-    with tempfile.TemporaryDirectory() as tmp, Path(__file__).with_name('spectrum.csv').open('w') as out:
-        rows = csv.writer(out, lineterminator='\n')
-        rows.writerow('band_m,set_mA,sim_mA,bias_V,harmonic,MHz,mW,dBm,dBc,drain_min_V,drain_max_V,carrier_eff_pct,stock_trim_reachable,check_H1_dB,check_H2_dB,check_H3_dB'.split(','))
+    directory = Path(__file__).parent
+    with tempfile.TemporaryDirectory() as tmp, (directory/'spectrum.csv').open('w') as out, (directory/'bias-sweep.csv').open('w') as bias_out:
+        spectrum = csv.writer(out, lineterminator='\n')
+        bias = csv.writer(bias_out, lineterminator='\n')
+        spectrum.writerow('band_m,set_mA,sim_mA,bias_V,harmonic,MHz,mW,dBm,dBc,drain_min_V,drain_max_V,carrier_eff_pct,trim_pct,check_H1_dB,check_H2_dB,check_H3_dB'.split(','))
+        bias.writerow('band_m,rail_V,pot_ohm,R11_ohm,setting,trim_pct,sim_mA'.split(','))
         path = Path(tmp)/'case.cir'
         for band in bands:
-            for target in (.03,.06):
-                low, high = .2, 3.3
-                for _ in range(17):
-                    bias = (low+high)/2
-                    current, *_ = simulate(path, band, target, bias, 64)
-                    if current < target:
-                        low = bias
-                    else:
-                        high = bias
-                    if abs(current-target)<.00002:
-                        break
-                current, powers, vmin, vmax = simulate(path, band, target, bias, 160)
-                if abs(current-target)>.0003:
-                    raise ValueError((band[0], target, current, bias))
-                _, refined, _, _ = simulate(path, band, target, bias, 320, 192)
-                check = 10*np.log10(refined[:3]/powers[:3])
-                for n,p in enumerate(powers,1):
-                    vals = [band[0], round(target*1000), current*1000, bias, n, n*band[1], p*1000,
-                            10*np.log10(p*1000), 10*np.log10(p/powers[0]), vmin, vmax, 100*powers[0]/(5*current), int(bias <= 5*20/35), *check]
-                    rows.writerow([f'{v:.9g}' for v in vals])
-                out.flush()
-                print(band[0], target, powers[0]*1000, flush=True)
+            for rail, pot, r11 in ((5, 20000, R11), (4.75, 18000, R11), (4.75, 18000, round(R11*1.01))):
+                circuit = dict(rail=rail, pot=pot, r11=r11)
+                initial, *_ = simulate(path, band, .06, 1, 160, **circuit)
+                full, *_ = simulate(path, band, initial, 1, 320, 192, **circuit)
+                bias.writerow([band[0], rail, pot, r11, 'full', 100, round(full*1000, 4)])
+                for target in (.03, .06):
+                    position, (current, powers, vmin, vmax), check = solve(path, band, target, circuit)
+                    bias.writerow([band[0], rail, pot, r11, round(target*1000), round(position*100, 4), round(current*1000, 4)])
+                    if rail == 5:
+                        wiper = rail * position * pot / (r11 + pot)
+                        for n, power in enumerate(powers, 1):
+                            vals = [band[0], round(target*1000), current*1000, wiper, n, n*band[1], power*1000,
+                                    10*np.log10(power*1000), 10*np.log10(power/powers[0]), vmin, vmax,
+                                    100*powers[0]/(rail*current), position*100, *check]
+                            spectrum.writerow([f'{v:.9g}' for v in vals])
+            out.flush()
+            bias_out.flush()
+
+
 if __name__ == '__main__':
     run()

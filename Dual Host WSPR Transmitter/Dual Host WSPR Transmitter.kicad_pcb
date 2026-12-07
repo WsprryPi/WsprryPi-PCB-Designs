@@ -3687,7 +3687,7 @@
 				)
 			)
 		)
-		(property "Value" "15 kΩ"
+		(property "Value" "11.5 kΩ"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3721,7 +3721,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C17475"
+		(property "LCSC Part #" "C17418"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3733,7 +3733,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F1502T5E"
+		(property "MPN" "0805W8F1152T5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
