@@ -1,5 +1,5 @@
 ** Drc report for Dual Host WSPR Transmitter.kicad_pcb **
-** Created on 2026-12-07T11:09:51 **
+** Created on 2026-12-07T17:54:58 **
 ** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 0 DRC violations **
