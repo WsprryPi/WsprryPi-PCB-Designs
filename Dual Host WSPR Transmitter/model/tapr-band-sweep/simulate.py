@@ -133,17 +133,17 @@ def run():
         spectrum = csv.writer(out, lineterminator='\n')
         bias = csv.writer(bias_out, lineterminator='\n')
         spectrum.writerow('band_m,set_mA,sim_mA,bias_V,harmonic,MHz,mW,dBm,dBc,drain_min_V,drain_max_V,carrier_eff_pct,trim_pct,check_H1_dB,check_H2_dB,check_H3_dB'.split(','))
-        bias.writerow('band_m,rail_V,pot_ohm,R11_ohm,setting,trim_pct,sim_mA'.split(','))
+        bias.writerow('band_m,rail_V,pot_ohm,R11_ohm,setting,trim_pct,sim_mA,carrier_mW'.split(','))
         path = Path(tmp)/'case.cir'
         for band in bands:
             for rail, pot, r11 in ((5, 20000, R11), (4.75, 18000, R11), (4.75, 18000, round(R11*1.01))):
                 circuit = dict(rail=rail, pot=pot, r11=r11)
                 initial, *_ = simulate(path, band, .06, 1, 160, **circuit)
-                full, *_ = simulate(path, band, initial, 1, 320, 192, **circuit)
-                bias.writerow([band[0], rail, pot, r11, 'full', 100, round(full*1000, 4)])
+                full, full_powers, *_ = simulate(path, band, initial, 1, 320, 192, **circuit)
+                bias.writerow([band[0], rail, pot, r11, 'full', 100, round(full*1000, 4), round(full_powers[0]*1000, 5)])
                 for target in (.03, .06):
                     position, (current, powers, vmin, vmax), check = solve(path, band, target, circuit)
-                    bias.writerow([band[0], rail, pot, r11, round(target*1000), round(position*100, 4), round(current*1000, 4)])
+                    bias.writerow([band[0], rail, pot, r11, round(target*1000), round(position*100, 4), round(current*1000, 4), round(powers[0]*1000, 5)])
                     if rail == 5:
                         wiper = rail * position * pot / (r11 + pot)
                         for n, power in enumerate(powers, 1):

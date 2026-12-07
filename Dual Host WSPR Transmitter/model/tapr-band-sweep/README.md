@@ -8,33 +8,51 @@ The [TAPR VW/UW WSPR sheet v1.8](../../references/TAPR-VW-UW-WSPR-v1.8.pdf), pag
 
 These runs use a 5.00 V rail, 20 kΩ RV11, and nominal R11. H2 is the strongest harmonic on all nine bands at both currents. Harmonic levels are in dBc relative to each run’s carrier. The [full spectrum](spectrum.csv) gives frequencies and absolute powers through H10.
 
-| Band | Carrier MHz | 30 mA carrier (mW) | H2 (dBc) | H3 (dBc) | 60 mA carrier (mW) | H2 (dBc) | H3 (dBc) |
+| Band | Carrier MHz | Drain mA | Carrier mW | H2 mW | H2 dBc | H3 mW | H3 dBc |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 160 m | 1.8381 | 47.3 | -64.3 | -90.3 | 167.8 | -60.9 | -87.4 |
-| 80 m | 3.5701 | 39.7 | -59.2 | -90.4 | 146.5 | -59.8 | -88.7 |
-| 40 m | 7.0401 | 44.7 | -65.6 | -99.5 | 139.8 | -68.8 | -96.6 |
-| 30 m | 10.1402 | 47.2 | -65.1 | -99.4 | 121.1 | -72.4 | -97.3 |
-| 20 m | 14.0971 | 52.1 | -68.3 | -95.1 | 90.0 | -64.4 | -95.0 |
-| 17 m | 18.1061 | 44.4 | -48.2 | -89.1 | 87.7 | -56.0 | -87.1 |
-| 15 m | 21.0961 | 41.6 | -70.4 | -98.7 | 61.6 | -64.0 | -95.2 |
-| 12 m | 24.9261 | 37.3 | -69.2 | -98.3 | 51.7 | -62.1 | -93.5 |
-| 10 m | 28.1261 | 26.7 | -78.5 | -106.3 | 37.4 | -72.4 | -101.5 |
+| 160 m | 1.8381 | 30 | 47.3 | 1.75e-05 | -64.3 | 4.39e-08 | -90.3 |
+| 160 m | 1.8381 | 60 | 167.8 | 0.000135 | -60.9 | 3.07e-07 | -87.4 |
+| 80 m | 3.5701 | 30 | 39.7 | 4.74e-05 | -59.2 | 3.59e-08 | -90.4 |
+| 80 m | 3.5701 | 60 | 146.5 | 0.000155 | -59.8 | 1.96e-07 | -88.7 |
+| 40 m | 7.0401 | 30 | 44.7 | 1.22e-05 | -65.6 | 5.05e-09 | -99.5 |
+| 40 m | 7.0401 | 60 | 139.8 | 1.83e-05 | -68.8 | 3.04e-08 | -96.6 |
+| 30 m | 10.1402 | 30 | 47.2 | 1.46e-05 | -65.1 | 5.44e-09 | -99.4 |
+| 30 m | 10.1402 | 60 | 121.1 | 6.96e-06 | -72.4 | 2.24e-08 | -97.3 |
+| 20 m | 14.0971 | 30 | 52.1 | 7.62e-06 | -68.3 | 1.61e-08 | -95.1 |
+| 20 m | 14.0971 | 60 | 90.0 | 3.3e-05 | -64.4 | 2.82e-08 | -95.0 |
+| 17 m | 18.1061 | 30 | 44.4 | 0.000673 | -48.2 | 5.48e-08 | -89.1 |
+| 17 m | 18.1061 | 60 | 87.7 | 0.000221 | -56.0 | 1.69e-07 | -87.1 |
+| 15 m | 21.0961 | 30 | 41.6 | 3.79e-06 | -70.4 | 5.59e-09 | -98.7 |
+| 15 m | 21.0961 | 60 | 61.6 | 2.47e-05 | -64.0 | 1.87e-08 | -95.2 |
+| 12 m | 24.9261 | 30 | 37.3 | 4.49e-06 | -69.2 | 5.52e-09 | -98.3 |
+| 12 m | 24.9261 | 60 | 51.7 | 3.2e-05 | -62.1 | 2.33e-08 | -93.5 |
+| 10 m | 28.1261 | 30 | 26.7 | 3.75e-07 | -78.5 | 6.27e-10 | -106.3 |
+| 10 m | 28.1261 | 60 | 37.4 | 2.16e-06 | -72.4 | 2.64e-09 | -101.5 |
 
 ## Bias adjustment range
 
-Each pair gives the percentage of RV11 electrical travel from its grounded end for **30 mA / 60 mA**. The low-supply runs use 4.75 V on the amplifier and bias rails and 18 kΩ end-to-end on RV11. The +1% R11 case models 11.615 kΩ. Full trim characterizes the end of the adjustment range in simulation. Set the hardware by the voltage across R15. [Bias sweep data](bias-sweep.csv)
+Each setting shows RV11 travel from its grounded end, with carrier power delivered to 50 Ω at J13 in parentheses. Nominal conditions are 5.00 V, 20 kΩ RV11, and 11.5 kΩ R11. The low-supply cases use a 4.75 V rail and 18 kΩ RV11. R11 at +1% is 11.615 kΩ. The last column gives the simulated maximum current and corresponding RF power for that band under the +1% condition. Set the operating current using the voltage across R15. [Bias sweep data](bias-sweep.csv)
 
-| Band | Nominal supply and parts | Low supply and RV11 | Low supply and RV11, R11 +1% | Full-trim mA at R11 +1%, low supply and RV11 |
-| --- | ---: | ---: | ---: | ---: |
-| 160 m | 41.84% / 67.52% | 45.90% / 79.59% | 46.08% / 79.91% | 66.91 |
-| 80 m | 44.40% / 63.62% | 48.82% / 71.30% | 49.00% / 71.58% | 80.11 |
-| 40 m | 51.94% / 75.65% | 57.40% / 84.91% | 57.63% / 85.24% | 74.64 |
-| 30 m | 59.94% / 82.26% | 66.28% / 91.21% | 66.54% / 91.57% | 72.60 |
-| 20 m | 70.60% / 88.69% | 77.82% / 97.67% | 78.12% / 98.05% | 64.09 |
-| 17 m | 70.72% / 87.75% | 77.98% / 96.39% | 78.29% / 96.77% | 67.58 |
-| 15 m | 75.42% / 89.64% | 82.93% / 98.31% | 83.26% / 98.69% | 63.43 |
-| 12 m | 76.93% / 90.15% | 84.53% / 98.84% | 84.86% / 99.23% | 62.08 |
-| 10 m | 77.38% / 90.23% | 84.98% / 98.92% | 85.31% / 99.31% | 61.89 |
+| Band | Drain mA | Nominal | Low supply and RV11 | Low supply and RV11, R11 +1% | Full trim, low supply and RV11, R11 +1% |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 160 m | 30 | 41.84% (47.3 mW) | 45.90% (47.3 mW) | 46.08% (47.3 mW) | — |
+| 160 m | 60 | 67.52% (167.8 mW) | 79.59% (162.7 mW) | 79.91% (162.7 mW) | 66.91 mA (185.2 mW) |
+| 80 m | 30 | 44.40% (39.7 mW) | 48.82% (39.7 mW) | 49.00% (39.7 mW) | — |
+| 80 m | 60 | 63.62% (146.5 mW) | 71.30% (144.0 mW) | 71.58% (143.9 mW) | 80.11 mA (205.5 mW) |
+| 40 m | 30 | 51.94% (44.7 mW) | 57.40% (44.5 mW) | 57.63% (44.5 mW) | — |
+| 40 m | 60 | 75.65% (139.8 mW) | 84.91% (134.0 mW) | 85.24% (134.0 mW) | 74.64 mA (159.6 mW) |
+| 30 m | 30 | 59.94% (47.2 mW) | 66.28% (46.5 mW) | 66.54% (46.5 mW) | — |
+| 30 m | 60 | 82.26% (121.1 mW) | 91.21% (115.0 mW) | 91.57% (115.0 mW) | 72.60 mA (129.9 mW) |
+| 20 m | 30 | 70.60% (52.1 mW) | 77.82% (50.3 mW) | 78.12% (50.3 mW) | — |
+| 20 m | 60 | 88.69% (90.0 mW) | 97.67% (83.8 mW) | 98.05% (83.8 mW) | 64.09 mA (85.5 mW) |
+| 17 m | 30 | 70.72% (44.4 mW) | 77.98% (43.0 mW) | 78.29% (43.0 mW) | — |
+| 17 m | 60 | 87.75% (87.7 mW) | 96.39% (83.0 mW) | 96.77% (83.0 mW) | 67.58 mA (88.2 mW) |
+| 15 m | 30 | 75.42% (41.6 mW) | 82.93% (39.5 mW) | 83.26% (39.5 mW) | — |
+| 15 m | 60 | 89.64% (61.6 mW) | 98.31% (57.4 mW) | 98.69% (57.4 mW) | 63.43 mA (58.1 mW) |
+| 12 m | 30 | 76.93% (37.3 mW) | 84.53% (35.2 mW) | 84.86% (35.2 mW) | — |
+| 12 m | 60 | 90.15% (51.7 mW) | 98.84% (47.8 mW) | 99.23% (47.8 mW) | 62.08 mA (48.0 mW) |
+| 10 m | 30 | 77.38% (26.7 mW) | 84.98% (25.2 mW) | 85.31% (25.2 mW) | — |
+| 10 m | 60 | 90.23% (37.4 mW) | 98.92% (34.5 mW) | 99.31% (34.5 mW) | 61.89 mA (34.7 mW) |
 
 All nine bands reach 60 mA in all three modeled conditions. At low supply, low RV11, and R11 +1%, 10 m has the least headroom, reaching 61.89 mA at full trim. Check the actual adjustment range with each host and the fitted MMBF170LT1G.
 
