@@ -17,7 +17,7 @@ Pin numbers refer to physical connector pins. The host firmware must select the 
 | Function | Pi Zero J11 | Pico 2 W J12 | Circuit |
 | --- | --- | --- | --- |
 | RF drive | 38, BCM20 | 29, GP22 | AC-coupled input to the MMBF170LT1G amplifier |
-| TX indicator | 36, BCM16 | 22, GP17 | Active-high LED with 270 Ω resistor |
+| TX indicator | 40, BCM21 | 22, GP17 | Active-high LED with 270 Ω resistor |
 | Runtime button | 35, BCM19 | 24, GP18 | Switch to ground, enable the host input pull-up |
 | Amplifier supply | 2 and 4, 5 V | 40, VBUS | Pico assembly takes power from Pico USB |
 | Return | 6, 9, 14, 20, 25, 30, 34, 39 | 3, 8, 13, 18, 23, 28, 38 | Common ground |
@@ -58,7 +58,7 @@ Factory-fit Q11 on the Pico face using the onsemi MMBF170LT1G (SOT-23, LCSC C288
 
 ## Validation
 
-KiCad 10.0.6 reported zero [ERC errors or warnings](validation/erc.txt) and zero [DRC violations, unconnected pads or schematic parity findings](validation/drc.txt). The [copper plots](copper.png) and board-face views show the SOT-23 layout. The [fabrication ZIP](fabrication/dual-host-v1.0.0-gerbers.zip) contains the Gerbers and separate plated and non-plated drill files. The alternate production placement export applies a 180° offset to C12 relative to the factory placement file. Use the factory placement file with the factory BOM for the 19 top-side placements. The exported BOM excludes the eight band-selected parts and the four bare test pads.
+KiCad 10.0.6 reported zero [ERC errors or warnings](validation/erc.txt) and zero [DRC violations, unconnected pads or schematic parity findings](validation/drc.txt). The [copper plots](copper.png) and board-face views show the SOT-23 layout. The [fabrication ZIP](fabrication/dual-host-v1.0.0-gerbers.zip) contains the Gerbers and separate plated and non-plated drill files. Both placement files specify 180° for C12. In the top-side assembly preview, its positive stripe should face R15. Use the factory placement file with the factory BOM for the 19 top-side placements. The exported BOM excludes the eight band-selected parts and the four bare test pads.
 
 Physical fit, trimmer and probe access with each host installed, RF output into 50 Ω, harmonics, filter loss and detector response remain unverified.
 
