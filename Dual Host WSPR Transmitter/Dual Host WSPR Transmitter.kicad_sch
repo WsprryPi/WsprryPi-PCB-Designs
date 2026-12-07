@@ -5014,6 +5014,12 @@
 		(uuid "0c99d104-41ce-4c80-bab8-c6564c3e4599")
 	)
 	(junction
+		(at 140.97 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12937980-da0f-444d-8741-a62158ac8b27")
+	)
+	(junction
 		(at 87.63 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5511,6 +5517,26 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 63.5) (xy 142.24 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44dc69f5-84ca-4932-bba8-c99bde70fdf2")
+	)
+	(wire
+		(pts
+			(xy 140.97 78.74) (xy 140.97 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b8e7349-51a9-4d45-a828-9708ed19e983")
+	)
+	(wire
+		(pts
 			(xy 97.79 52.07) (xy 97.79 53.34)
 		)
 		(stroke
@@ -5711,6 +5737,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 63.5) (xy 152.4 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b9f278a-1c82-4459-8b5c-07af20c50417")
+	)
+	(wire
+		(pts
 			(xy 170.18 58.42) (xy 168.91 58.42)
 		)
 		(stroke
@@ -5888,6 +5924,16 @@
 			(type default)
 		)
 		(uuid "a482aa83-9748-40ad-a8cd-f03f85599a6f")
+	)
+	(wire
+		(pts
+			(xy 149.86 63.5) (xy 152.4 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5276e41-581d-46ba-b296-45c6d6dbebcb")
 	)
 	(wire
 		(pts
@@ -6740,6 +6786,83 @@
 			(project "Dual Host WSPR Transmitter"
 				(path "/3ec4bc26-bb05-4b64-b50d-83d4971ce359"
 					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "dual-host:GND")
+		(at 152.4 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17f41aa4-5751-40fa-9189-466a6e07cf45")
+		(property "Reference" "#PWR026"
+			(at 152.4 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e17fe754-c7c4-4c93-b5ab-df361626c37e")
+		)
+		(instances
+			(project "Dual Host WSPR Transmitter"
+				(path "/3ec4bc26-bb05-4b64-b50d-83d4971ce359"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -10339,6 +10462,105 @@
 			(project "Dual Host WSPR Transmitter"
 				(path "/3ec4bc26-bb05-4b64-b50d-83d4971ce359"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "dual-host:R_US")
+		(at 146.05 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e33673e4-78ef-4e08-8b4f-09a72e5d46fd")
+		(property "Reference" "R18"
+			(at 146.05 59.214 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "Value" "2.2 MΩ"
+			(at 146.05 61.214 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "Footprint" "dual-host:R_0805_2012Metric"
+			(at 146.05 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "LCSC Part #" "C26113"
+			(at 146.05 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "MPN" "0805W8F2204T5E"
+			(at 146.05 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d43c34d-5d78-46ea-9018-676ad9f19449")
+		)
+		(pin "2"
+			(uuid "6836ff3d-7d53-452c-bb81-1753179d1178")
+		)
+		(instances
+			(project "Dual Host WSPR Transmitter"
+				(path "/3ec4bc26-bb05-4b64-b50d-83d4971ce359"
+					(reference "R18")
 					(unit 1)
 				)
 			)
