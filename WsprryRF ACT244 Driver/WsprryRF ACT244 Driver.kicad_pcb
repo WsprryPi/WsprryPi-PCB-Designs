@@ -1204,6 +1204,18 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6df64aca-5dfd-4364-a6a2-ca4a952ba67e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB Class" "Extended"
 			(at 0 0 90)
 			(layer "F.Fab")
