@@ -1,8 +1,17 @@
-Designator,MPN,Qty per board,Supplier,Distributor part,Reported available,Source
-"C1,C4",CL10A105KB8NNNC,2,JLCPCB public stock,C15849,14183882,https://jlcpcb.com/partdetail/C15849
-C3,CC0603KRX7R9BB104,1,JLCPCB public stock,C14663,33674984,https://jlcpcb.com/partdetail/C14663
-"C7,C8",GJM1555C1H9R0WB01D,2,JLCPCB public stock,C3011675,142,https://jlcpcb.com/partdetail/C3011675
-R1,0603WAF1002T5E,1,JLCPCB public stock,C25804,49921358,https://jlcpcb.com/partdetail/C25804
-R8,0603WAF0000T5E,1,JLCPCB public stock,C21189,13003268,https://jlcpcb.com/partdetail/C21189
-"R31,R32,R33,R34,R35,R36,R37,R38",RC-02K34R8FT,8,JLCPCB public stock,C453655,7139,https://jlcpcb.com/partdetail/C453655
-U1,SN74ACT244PWR,1,JLCPCB public stock,C6930,116637,https://jlcpcb.com/partdetail/C6930
+Designator,MPN,Qty per board,Supplier,Distributor part,Reported available,Checked,Source
+"C41,C51",CL10A105KB8NNNC,2,JLCPCB public stock,C15849,13847332,2026-12-07,https://jlcpcb.com/partdetail/C15849
+C42,CC0603KRX7R9BB104,1,JLCPCB public stock,C14663,33706923,2026-12-07,https://jlcpcb.com/partdetail/C14663
+"C52,C53",GJM1555C1H9R0WB01D,2,JLCPCB public stock,C3011675,142,2026-12-07,https://jlcpcb.com/partdetail/C3011675
+"C61,C62",CL05B104KO5NNNC,2,JLCPCB public stock,C1525,42149648,2026-12-07,https://jlcpcb.com/partdetail/C1525
+D61,CDSZC01100-HF,1,JLCPCB public stock,C5252377,3959,2026-12-07,https://jlcpcb.com/partdetail/C5252377
+D62,XL-1606SURC,1,JLCPCB public stock,C965860,172585,2026-12-07,https://jlcpcb.com/partdetail/C965860
+D63,XL-1606UGC,1,JLCPCB public stock,C965863,170504,2026-12-07,https://jlcpcb.com/partdetail/C965863
+Q61,MMBT3904(RANGE:100-300),1,JLCPCB public stock,C20526,3661059,2026-12-07,https://jlcpcb.com/partdetail/C20526
+R41,0603WAF1002T5E,1,JLCPCB public stock,C25804,48513183,2026-12-07,https://jlcpcb.com/partdetail/C25804
+R42,0603WAF0000T5E,1,JLCPCB public stock,C21189,15173746,2026-12-07,https://jlcpcb.com/partdetail/C21189
+"R43,R44,R45,R46,R47,R48,R49,R50",RC-02K34R8FT,8,JLCPCB public stock,C453655,7039,2026-12-07,https://jlcpcb.com/partdetail/C453655
+R61,0402WGF1000TCE,1,JLCPCB public stock,C25076,7957747,2026-12-07,https://jlcpcb.com/partdetail/C25076
+R62,0402WGF1003TCE,1,JLCPCB public stock,C25741,12457847,2026-12-07,https://jlcpcb.com/partdetail/C25741
+"R63,R64",0402WGF1002TCE,2,JLCPCB public stock,C25744,25387269,2026-12-07,https://jlcpcb.com/partdetail/C25744
+R65,0402WGF4302TCE,1,JLCPCB public stock,C8329,711415,2026-12-07,https://jlcpcb.com/partdetail/C8329
+U41,SN74ACT244PWR,1,JLCPCB public stock,C6930,116441,2026-12-07,https://jlcpcb.com/partdetail/C6930
