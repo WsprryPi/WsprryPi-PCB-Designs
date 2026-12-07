@@ -26,11 +26,11 @@ The firmware uses BCM or GP numbers for pin settings. S11 pulls the button input
 
 ## Factory assembly
 
-For SMT assembly, use the [factory BOM](factory-bom.csv) with the [factory placement file](factory-positions.csv). Both cover the same 18 components, all on the Pico face (top). C11, C13, C14, and C15 each use the 100 nF ceramic C49678. C14 bypasses the supply end of L4 to ground.
+For SMT assembly, use the [factory BOM](factory-bom.csv) with the [factory placement file](factory-positions.csv). Both cover the same 19 components, all on the Pico face (top). C11, C13, C14, and C15 each use the 100 nF ceramic C49678. C14 bypasses the supply end of L4 to ground. R18 is the 2.2 MΩ wiper pull-down (0805, C26113).
 
 The [common-parts BOM](BOM.csv) also includes the hand-fit hardware. Install the 2×20 Pi socket J11 on the underside and the two 1×20 Pico sockets represented by J12 on top. The eight band-selected parts are hand-fit separately. TP11–TP14 are bare plated holes.
 
-The schematic and board exclude all hand-fit parts and bare test points from position files. The normal KiCad position export therefore contains only factory placements. The JLCPCB placement file gives designator, X and Y in millimetres, counterclockwise rotation in degrees, and layer. The CPL and Gerbers use the same absolute origin. In the assembler preview, check diode and LED polarity and the orientation of Q11, S11, and RV11 against the board.
+The schematic and board exclude all hand-fit parts and bare test points from position files. The normal KiCad position export therefore contains only factory placements. The JLCPCB placement file gives designator, X and Y in millimetres, counterclockwise rotation in degrees, and layer. The CPL and Gerbers use the same absolute origin. In the assembler preview, check C12, diode, and LED polarity and the orientation of Q11, S11, and RV11 against the board.
 
 ## Band-specific hand assembly
 
@@ -58,7 +58,7 @@ Factory-fit Q11 on the Pico face using the onsemi MMBF170LT1G (SOT-23, LCSC C288
 
 ## Validation
 
-KiCad 10.0.6 reported zero [ERC errors or warnings](validation/erc.txt) and zero [DRC violations, unconnected pads or schematic parity findings](validation/drc.txt). The [copper plots](copper.png) and board-face views show the SOT-23 layout. The traveling archive includes Gerber and Excellon drill files under `fabrication/` and assembly exports under `production/`. Use the factory placement file with the factory BOM for the 18 top-side placements. The exported BOM excludes the eight band-selected parts and the four bare test pads.
+KiCad 10.0.6 reported zero [ERC errors or warnings](validation/erc.txt) and zero [DRC violations, unconnected pads or schematic parity findings](validation/drc.txt). The [copper plots](copper.png) and board-face views show the SOT-23 layout. The [fabrication ZIP](fabrication/dual-host-v1.0.0-gerbers.zip) contains the Gerbers and separate plated and non-plated drill files. The alternate production placement export applies a 180° offset to C12 relative to the factory placement file. Use the factory placement file with the factory BOM for the 19 top-side placements. The exported BOM excludes the eight band-selected parts and the four bare test pads.
 
 Physical fit, trimmer and probe access with each host installed, RF output into 50 Ω, harmonics, filter loss and detector response remain unverified.
 
