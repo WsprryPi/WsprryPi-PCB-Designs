@@ -130,6 +130,8 @@ def main():
             "Minimum 3f attenuation across mode windows with exact components (dB)",
             "Suggested core", "Core inductance factor (nH/turn²)", "Starting turns for L1 and L5 (each)",
             "Starting turns for L3", "Magnet wire gauge (AWG)",
+            "E24 minus tuned loss at fundamental (dB)", "E24 minus tuned attenuation at 2f (dB)",
+            "E24 minus tuned attenuation at 3f (dB)",
         ])
         for r in rows:
             v = r["minimum_design_SI"]
@@ -158,7 +160,8 @@ def main():
                    format(end_L * 1e6, "g"),
                    format(middle_L * 1e6, "g"), *(round(loss, 6) for loss in standard_losses),
                    *(format(value, ".5f") for value in response_metrics),
-                   core, al, end_turns, middle_turns, wire_awg]
+                   core, al, end_turns, middle_turns, wire_awg,
+                   *(f"{standard - tuned:.5f}" for standard, tuned in zip(standard_losses, tuned_losses[:3]))]
             # Expand Python's round-trip decimal representation without rounding small values to zero.
             writer.writerow(format(Decimal(str(value)), "f") if isinstance(value, float) else value
                             for value in row)
