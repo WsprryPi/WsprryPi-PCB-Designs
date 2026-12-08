@@ -1,0 +1,27 @@
+ERC report (2026-12-07T16:33:15, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[pin_not_connected]: Pin not connected
+    ; error
+    @(87.63 mm, 104.14 mm): Symbol D61 Pin 1 [K, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(95.25 mm, 104.14 mm): Symbol D61 Pin 2 [A, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(102.87 mm, 105.41 mm): Symbol D62 Pin 1 [K, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(110.49 mm, 105.41 mm): Symbol D62 Pin 2 [A, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(119.38 mm, 109.22 mm): Symbol S11 Pin 1 [1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(129.54 mm, 109.22 mm): Symbol S11 Pin 2 [2, Passive, Line]
+
+ ** ERC messages: 6  Errors 6  Warnings 0
+
+ ** Ignored checks:
+    - None

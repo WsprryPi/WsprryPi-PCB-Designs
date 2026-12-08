@@ -1,0 +1,26 @@
+** Drc report for WsprryRF ACT244 Driver Dual Host.kicad_pcb **
+** Created on 2026-12-07T16:33:14 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 4 Footprint errors **
+[net_conflict]: Pad net (/VCC_U1) doesn't match net given by schematic (Net-(U41-VCC))
+    Local override; warning
+    @(115.5500 mm, 88.3641 mm): Pad 1 [/VCC_U1] of C41 on F.Cu
+[net_conflict]: Pad net (/VCC_U1) doesn't match net given by schematic (Net-(U41-VCC))
+    Local override; warning
+    @(115.5500 mm, 91.9091 mm): Pad 1 [/VCC_U1] of C42 on F.Cu
+[net_conflict]: Pad net (/VCC_U1) doesn't match net given by schematic (Net-(U41-VCC))
+    Local override; warning
+    @(117.0350 mm, 86.4700 mm): Pad 2 [/VCC_U1] of R42 on F.Cu
+[net_conflict]: Pad net (/VCC_U1) doesn't match net given by schematic (Net-(U41-VCC))
+    Local override; warning
+    @(114.1350 mm, 91.9091 mm): Pad 20 [/VCC_U1] of U41 on F.Cu
+
+** Ignored checks **
+    - None
+
+** End of Report **

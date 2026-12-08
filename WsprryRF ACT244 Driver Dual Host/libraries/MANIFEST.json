@@ -1,0 +1,303 @@
+{
+  "assets": [
+    {
+      "kind": "model",
+      "source": "KiCad/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+    },
+    {
+      "kind": "footprint",
+      "source": "Capacitor_SMD:C_0603_1608Metric",
+      "source_sha256": "fe0dbfefbb181a0466f93a8de52d84ba7b00fcd9acdbb69575f4128a0af4e405",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/C_0603_1608Metric.kicad_mod",
+      "sha256": "ac0447e57c9b5c367de32819f17fa17561055dc3e468fda33a2aad2e9109b060",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/C_0603_1608Metric.step"
+    },
+    {
+      "kind": "model",
+      "source": "KiCad/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+    },
+    {
+      "kind": "footprint",
+      "source": "Resistor_SMD:R_0603_1608Metric",
+      "source_sha256": "7190ac4a00125b807e54129ef0d87d87f2a658eeb74d025a7028203419b09f23",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/R_0603_1608Metric.kicad_mod",
+      "sha256": "4f29884c3d4e77e57adb208e8e642b2bbece3819e6a0b2a63d66bc7d0e998640",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0603_1608Metric.step"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Device",
+      "source_symbol": "C",
+      "source_file_sha256": "f65c9dd13ef986c482165e5c8237ccf4f691bc7321868cf05e01dafbc1326b24"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Device",
+      "source_symbol": "R_US",
+      "source_file_sha256": "f65c9dd13ef986c482165e5c8237ccf4f691bc7321868cf05e01dafbc1326b24"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Connector",
+      "source_symbol": "Conn_Coaxial",
+      "source_file_sha256": "50b42bf755009d3d459c310182dca1c37e1ff1a01fa6ae23846b416fafffc914",
+      "local_adaptation": "Default footprint, datasheet, and filter target the local Adafruit 1865 edge-launch connector."
+    },
+    {
+      "kind": "symbol",
+      "source_library": "power",
+      "source_symbol": "GND",
+      "source_file_sha256": "8113f8fe90853413603d619987cc744e33dc47ff27faac19a58d7caf8c334fd0"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "power",
+      "source_symbol": "PWR_FLAG",
+      "source_file_sha256": "8113f8fe90853413603d619987cc744e33dc47ff27faac19a58d7caf8c334fd0"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Device",
+      "source_symbol": "C_Small",
+      "source_file_sha256": "f65c9dd13ef986c482165e5c8237ccf4f691bc7321868cf05e01dafbc1326b24"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Transistor_BJT",
+      "source_symbol": "MMBT3904",
+      "source_file_sha256": "e88f0c9bd2bb124915b54783b25792db26896f913a1f5b3e7201c996bedf4390"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Device",
+      "source_symbol": "LED",
+      "source_file_sha256": "f65c9dd13ef986c482165e5c8237ccf4f691bc7321868cf05e01dafbc1326b24",
+      "local_symbol": "LED_KT0603R",
+      "modification": "KENTO terminal numbering: 1=A, 2=K; graphical positions preserved"
+    },
+    {
+      "kind": "model",
+      "source": "KiCad/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/SOT-23.step",
+      "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0"
+    },
+    {
+      "kind": "footprint",
+      "source": "Package_TO_SOT_SMD:SOT-23",
+      "source_sha256": "0d88c86c1b6d8c1aae4aa8c09386264c089d4451a128b6ccd63ed253f4300b15",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/SOT-23.kicad_mod",
+      "sha256": "dcc5f0d4372384b4219f3d4e6e2b59c430b06fb823dfcb17067b2d37f4a9a4e7",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/SOT-23.step"
+    },
+    {
+      "kind": "model",
+      "source": "KiCad/LED_SMD.3dshapes/LED_0603_1608Metric.step",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/LED_0603_1608Metric.step",
+      "sha256": "98343205ec260ec165026ba2d44329a23096779ac36c553ea84aa7b370242e6d"
+    },
+    {
+      "kind": "footprint",
+      "source": "LED_SMD:LED_0603_1608Metric",
+      "source_sha256": "7931ed1efba34cb13c8d74a60eb1dca4b0be57d950c38e08c3e7f007db500a1c",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/LED_KT0603R.kicad_mod",
+      "sha256": "764dd4a143055f77b6b9ae7296b4555d48d549470ba6056cdec0c6b7cf74e008",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/LED_0603_1608Metric.step",
+      "modification": "KENTO terminal numbering: pad 1 anode, pad 2 cathode; copper and 3D model geometry preserved"
+    },
+    {
+      "kind": "footprint",
+      "source": "Adafruit Eagle Library SMA_EDGELAUNCH package",
+      "source_url": "https://github.com/adafruit/Adafruit-Eagle-Library",
+      "source_sha256": "3d2af8aa33f0629a2b5c75b7fac3f5a1775724983b71f44c05028fa264d0e99e",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/SMA_Adafruit_1865_EdgeLaunch.kicad_mod",
+      "sha256": "a9215bf3b656a138dc66835ecb5bc036c1f03f4c17380fb2d143213fc29547ef",
+      "license": "Public Domain (Adafruit library); retain Adafruit attribution",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/SMA_Adafruit_1865_EdgeLaunch.step",
+      "conversion": "Eagle X/Y pads mapped to KiCad X/-Y; pad P=1, all GND pads=2; no paste apertures; edge origin; added courtyards and local model."
+    },
+    {
+      "kind": "model",
+      "source": "Original project simplified envelope based on Adafruit C2387-001 drawing",
+      "source_url": "https://cdn-shop.adafruit.com/product-files/1865/C2387-001_datasheet.pdf",
+      "source_sha256": "1bdebaaa5a424340d7d08b4511af09b9f43dee1d238ce706adcf5ba3e93bc3f2",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/SMA_Adafruit_1865_EdgeLaunch.step",
+      "sha256": "80502a14418efd66d6dbe0854aa37bb7d8de5b6d62c69e1de4572c76ca004bea",
+      "license": "MIT (original project geometry)",
+      "geometry_scope": "Simplified 13.4 mm axial envelope with nominal 6.5 mm body, ground forks and signal contact; nominal 1.57 mm board slot; no thread/internal RF detail; not manufacturer geometry or fit proof."
+    },
+    {
+      "kind": "footprint",
+      "source": "footprints/Package_SO.pretty/Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm.kicad_mod",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm.kicad_mod",
+      "source_sha256": "73dee364d87283d361758b0997250aea3133a9e220091e8713434ef4f8598105",
+      "sha256": "40396c7b94aae1deadaa8142a288d52c7a74fc2388097e8939344c62e714375b"
+    },
+    {
+      "kind": "model",
+      "source": "3dmodels/Package_SO.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step",
+      "source_sha256": "97339947f3a7196470ec2f1d9f9b92bb2fc2ab66ad53be0cf105192585ef3c9a",
+      "sha256": "97339947f3a7196470ec2f1d9f9b92bb2fc2ab66ad53be0cf105192585ef3c9a"
+    },
+    {
+      "kind": "footprint",
+      "source": "footprints/Diode_SMD.pretty/D_SOD-123.kicad_mod",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/D_SOD-123.kicad_mod",
+      "source_sha256": "fd16785935b01254e1076f490e12f0f096da73cf087adefce51225585c62557a",
+      "sha256": "d72088561ce3b5872055c27d16dfc9e31e2934d50817d852a9e3814203f24618"
+    },
+    {
+      "kind": "model",
+      "source": "3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/D_SOD-123.step",
+      "source_sha256": "b3dc4065573abc72e3d5b4cca0e908f72a24205a41b6284b1f75ccacbe99adf8",
+      "sha256": "b3dc4065573abc72e3d5b4cca0e908f72a24205a41b6284b1f75ccacbe99adf8"
+    },
+    {
+      "kind": "footprint",
+      "source": "footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "source_sha256": "5301303268f72ba9cc94b7fdbac355951933e6854272ce8d300b679b86b5d45d",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "sha256": "b102551ea5b258f5f96d5be7283ba88a177619293ca89fb6bb3926757dec0d00"
+    },
+    {
+      "kind": "model",
+      "source": "3dmodels/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+      "source_sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+      "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41"
+    },
+    {
+      "kind": "model",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/C_0402_1005Metric.step",
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2"
+    },
+    {
+      "kind": "model",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/R_Array_Convex_4x0402.step",
+      "sha256": "36ded1f7b7c9e9dcddde3eb3200acdf1c0e0b60046893660e6f043afc2ec7fad"
+    },
+    {
+      "kind": "model",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/Transformer_BN43-1502_Flat_4Lead.wrl",
+      "sha256": "aa72e4562b937d361ea46d364ebcbd1a0142074d1fd52c3fbd71563cd73e955a"
+    },
+    {
+      "kind": "footprint",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/BN43_1502_4Lead.kicad_mod",
+      "sha256": "28035a0b98c6851179922d8727fc264648cfe60c9ef996c7245f368561a2332c"
+    },
+    {
+      "kind": "footprint",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/C_0402_1005Metric.kicad_mod",
+      "sha256": "9811f7dc7455318229316c2f0c08818c3a763eb66d353d1553673f119d6d2950"
+    },
+    {
+      "kind": "footprint",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/YC124.kicad_mod",
+      "sha256": "4dbfd2ddebb657fa94e37e3962289a66e77ef8a374297e32279d3932f3dc7c3c"
+    },
+    {
+      "kind": "footprint",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/LED_XL1606_SideView.kicad_mod",
+      "sha256": "4a202e0a5a202797d6a639cc7329e994a2d276a6546010edc074b57d10ea1271",
+      "source": "XINGLIGHT XL-1606SURC and XL-1606UGC mechanical drawing, page 7"
+    },
+    {
+      "kind": "model",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/LED_XL1606_SideView.wrl",
+      "sha256": "01ec178f1be8c4711064f8f12ef0447cdc14db3c078f93c87de2ad91b6112ed4",
+      "source": "XINGLIGHT XL-1606SURC and XL-1606UGC mechanical drawing, page 7"
+    },
+    {
+      "kind": "model",
+      "source": "3dmodels/Diode_SMD.3dshapes/D_SOD-323.step",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/D_SOD-323.step",
+      "source_sha256": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d",
+      "sha256": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d"
+    },
+    {
+      "kind": "footprint",
+      "source": "footprints/Diode_SMD.pretty/D_SOD-323.kicad_mod",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/D_SOD-323.kicad_mod",
+      "source_sha256": "03669ee95335b8ad49c3458e5262e7c2fd7ace6fe481bfd00f46b6f2f32abc8a",
+      "sha256": "1507a6c78b46efe7785166e16aaba6a7134260dce11992d51c3ebc7310d8716c"
+    },
+    {
+      "kind": "model",
+      "source": "3dmodels/Diode_SMD.3dshapes/D_SOD-923.step",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/D_SOD-923.step",
+      "source_sha256": "2ab2eb57942276dc90db0148894bc98e40b6ed97c8a35c3c24e1f40fc146235f",
+      "sha256": "2ab2eb57942276dc90db0148894bc98e40b6ed97c8a35c3c24e1f40fc146235f"
+    },
+    {
+      "kind": "footprint",
+      "source": "footprints/Diode_SMD.pretty/D_SOD-923.kicad_mod",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/D_SOD-923.kicad_mod",
+      "source_sha256": "bca0d9433311b266af79622f40d076b884fede3fd781aac45a9dea3760c5ecdc",
+      "sha256": "e8bcd47b7e9a1722adf684bbab3edc124e23d4450d2c4ce012bd9fe02ad0cfbf"
+    },
+    {
+      "kind": "footprint",
+      "source": "KiCad Diode_SMD:D_0201_0603Metric with Comchip QW-G0034 Rev A p4 pads; pitch 0.48 mm",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/D_Comchip_DFN0603_0201.kicad_mod",
+      "source_sha256": "e648c3b9ea34a79ff5ddc712055764b392f0feac17eb347ceb133761eb4547eb",
+      "sha256": "cab890476f5c2fcbcecf921b4deab4211c6d1b5ce94a329eb5a7f4a75a4009a5"
+    },
+    {
+      "kind": "model",
+      "source": "Project model from Comchip QW-G0034 Rev A pp1,4",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/D_Comchip_DFN0603_0201.wrl",
+      "sha256": "15beddb165a68edca5c77241023718a9a22ff24f05b8f8089e51c8f52be7278b"
+    },
+    {
+      "kind": "footprint",
+      "source": "Dual Host WSPR Transmitter/dual-host.pretty/U.FL_Hirose_U.FL-R-SMT-1_Vertical.kicad_mod",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/U.FL_Hirose_U.FL-R-SMT-1_Vertical.kicad_mod",
+      "source_sha256": "bac0267e41ef557e4ae0ce5ea18747bc79626c2a24b6f91d7f0577deba1f6980",
+      "sha256": "18e19d0f08e853a2c7b8dd36e9f86b0c427b6f9cffa33d9c7b878b503404a9d7",
+      "model_path": "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step"
+    },
+    {
+      "kind": "model",
+      "source": "Dual Host WSPR Transmitter/dual-host.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step",
+      "source_sha256": "bb861ac13b1fa3709690e81d82a64544b02d4420ea410f7334fc7a4b57f8e71a",
+      "sha256": "bb861ac13b1fa3709690e81d82a64544b02d4420ea410f7334fc7a4b57f8e71a"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Dual Host WSPR Transmitter/dual-host.kicad_sym",
+      "source_symbol": "Conn_Coaxial",
+      "symbol": "U.FL-R-SMT-1"
+    },
+    {
+      "kind": "footprint",
+      "source": "Dual Host WSPR Transmitter/controls.pretty/SW_Push_SKRTLBE010.kicad_mod",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/SW_Push_SKRTLBE010.kicad_mod",
+      "source_sha256": "b898190650a5b633a5cd66c9f54717cd210405844b39739cfd2d41fdf69cf419",
+      "sha256": "853923ab8a26da9481cefff356d18d5d3e2c8cc2b3f31aed234572d160562c1e"
+    },
+    {
+      "kind": "model",
+      "source": "Dual Host WSPR Transmitter/controls.3dshapes/SKRTLBE010.wrl",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/SKRTLBE010.wrl",
+      "source_sha256": "1d4ad3adc67b77ba27fb08f3e8dd0acabcf2805ea1043ab73d93a7b4e9465476",
+      "sha256": "1d4ad3adc67b77ba27fb08f3e8dd0acabcf2805ea1043ab73d93a7b4e9465476"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Dual Host WSPR Transmitter/dual-host.kicad_sym",
+      "source_symbol": "SW_Push",
+      "symbol": "SKRTLBE010"
+    }
+  ],
+  "act244_symbol_library": {
+    "file": "libraries/ACT244_RF_Dual_Host.kicad_sym",
+    "sha256": "98d8bedc2f33958b6e390ae66f754604cf3e621d51056d9e046f61252805711d"
+  }
+}
