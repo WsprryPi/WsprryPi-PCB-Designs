@@ -85,10 +85,12 @@ def cutoff(values, first, f):
     return (lo+hi)/2
 
 
+E24 = (10, 11, 12, 13, 15, 16, 18, 20, 22, 24, 27, 30,
+       33, 36, 39, 43, 47, 51, 56, 62, 68, 75, 82, 91)
+
+
 def cap_pair(target):
-    e24 = [10, 11, 12, 13, 15, 16, 18, 20, 22, 24, 27, 30,
-           33, 36, 39, 43, 47, 51, 56, 62, 68, 75, 82, 91]
-    options = [x*10.0**e for e in range(-13, -7) for x in e24]
+    options = [x*10.0**e for e in range(-13, -7) for x in E24]
     pairs = [(x, 0) for x in options] + [
         (x, y) for x in options for y in options if 0 < y <= x <= target*1.1]
     return min(pairs, key=lambda p: (abs(sum(p)-target), bool(p[1])))

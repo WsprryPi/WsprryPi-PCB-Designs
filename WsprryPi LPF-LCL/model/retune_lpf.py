@@ -8,11 +8,18 @@ import hashlib
 import json
 import math
 import re
-from model_lpf import HERE, REFERENCE, Z0, cap_pair, eng, network, prototype, workbook_rows
+from decimal import Decimal
+
+from model_lpf import E24, HERE, REFERENCE, Z0, cap_pair, eng, network, prototype, workbook_rows
 
 TOP_ZERO = math.cos(math.pi/10)
 # Micrometals nominal inductance factors. Datasheets are linked in MINIMUM-LOSS.md.
 CORE_AL_NH = {"T37-2": 4.0, "T37-3": 12.0, "T37-6": 3.0, "T37-17": 1.5, "T25-17": 1.2}
+
+
+def nearest_e24_inductance(target_H):
+    decade = 10 ** (math.floor(math.log10(target_H)) - 1)
+    return min((value * decade for value in (*E24, 100)), key=lambda value: abs(value - target_H))
 
 
 def frequency_window(text):
@@ -109,26 +116,52 @@ def main():
     windings["2200m"] = ("T37-3", 34)
     with (HERE/"minimum-loss-values.csv").open("w", newline="") as out:
         writer = csv.writer(out, lineterminator="\n")
-        writer.writerow(["Band", "Target_minimum_Hz", "WSPR_low_Hz", "WSPR_high_Hz", "QRSS_low_Hz", "QRSS_high_Hz",
-                         "L1_L5_H", "L3_H", "C2_C4_F", "Candidate_cap_pair", "Rounded_target_loss_dB",
-                         "Worst_ideal_mode_loss_dB", "Worst_rounded_mode_loss_dB", "Worst_mode_2f_attenuation_dB",
-                         "Worst_mode_3f_attenuation_dB", "Candidate_core", "AL_nH_per_turn_squared",
-                         "Starting_turns_L1_L5_each", "Starting_turns_L3", "Magnet_wire_AWG"])
+        writer.writerow([
+            "Band", "Minimum-loss target frequency (Hz)", "WSPR lower frequency (Hz)", "WSPR upper frequency (Hz)",
+            "QRSS lower frequency (Hz)", "QRSS upper frequency (Hz)", "Target inductance for L1 and L5 (µH)",
+            "Target inductance for L3 (µH)", "Target capacitance per shunt (pF)", "Capacitor CA (pF)", "Capacitor CB (pF)",
+            "Nearest E24 inductance for L1 and L5 (µH)", "Nearest E24 inductance for L3 (µH)",
+            "E24 inductor loss at fundamental (dB)", "E24 inductor attenuation at 2f (dB)",
+            "E24 inductor attenuation at 3f (dB)", "Tuned inductor loss at fundamental (dB)",
+            "Tuned inductor attenuation at 2f (dB)", "Tuned inductor attenuation at 3f (dB)",
+            "Maximum loss across mode windows with exact components (dB)",
+            "Maximum loss across mode windows with tuned inductors and selected capacitors (dB)",
+            "Minimum 2f attenuation across mode windows with exact components (dB)",
+            "Minimum 3f attenuation across mode windows with exact components (dB)",
+            "Suggested core", "Core inductance factor (nH/turn²)", "Starting turns for L1 and L5 (each)",
+            "Starting turns for L3", "Magnet wire gauge (AWG)",
+        ])
         for r in rows:
             v = r["minimum_design_SI"]
-            pair = " + ".join(eng(p,"C") for p in r["cap_pair_F"] if p)
+            cap_a, cap_b = r["cap_pair_F"]
+            end_L = nearest_e24_inductance(v[0])
+            middle_L = nearest_e24_inductance(v[2])
+            shunt_C = cap_a + cap_b
+            standard_parts = [end_L, shunt_C, middle_L, shunt_C, end_L]
+            standard_losses = [network(standard_parts, "L", n * r["target_minimum_Hz"])[0] for n in (1, 2, 3)]
             core, wire_awg = windings[r["band"].replace(" ", "")]
             al = CORE_AL_NH[core]
             end_turns = round(math.sqrt(v[0] * 1e9 / al))
             middle_turns = round(math.sqrt(v[2] * 1e9 / al))
-            writer.writerow([r["band"],r["target_minimum_Hz"], *r["mode_windows_Hz"]["WSPR"],
-                             *r["mode_windows_Hz"].get("QRSS", ("", "")), v[0],v[2],v[1],pair,
-                             r["rounded_attenuation_dB_f0_2f0_3f0_4f0_5f0"][0],
-                             max(x["fundamental"]["maximum_dB"] for x in r["exact_modes"].values()),
-                             max(x["maximum_dB"] for x in r["rounded_modes"].values()),
-                             min(x["second_harmonic"]["minimum_dB"] for x in r["exact_modes"].values()),
-                             min(x["third_harmonic"]["minimum_dB"] for x in r["exact_modes"].values()),
-                             core, al, end_turns, middle_turns, wire_awg])
+            tuned_losses = r["rounded_attenuation_dB_f0_2f0_3f0_4f0_5f0"]
+            response_metrics = (
+                *tuned_losses[:3],
+                max(x["fundamental"]["maximum_dB"] for x in r["exact_modes"].values()),
+                max(x["maximum_dB"] for x in r["rounded_modes"].values()),
+                min(x["second_harmonic"]["minimum_dB"] for x in r["exact_modes"].values()),
+                min(x["third_harmonic"]["minimum_dB"] for x in r["exact_modes"].values()),
+            )
+            row = [r["band"],r["target_minimum_Hz"], *r["mode_windows_Hz"]["WSPR"],
+                   *r["mode_windows_Hz"].get("QRSS", ("", "")),
+                   format(v[0] * 1e6, ".4g"), format(v[2] * 1e6, ".4g"), round(v[1] * 1e12),
+                   f"{cap_a * 1e12:.1f}".removesuffix(".0"), f"{cap_b * 1e12:.1f}".removesuffix(".0") if cap_b else "",
+                   format(end_L * 1e6, "g"),
+                   format(middle_L * 1e6, "g"), *(round(loss, 6) for loss in standard_losses),
+                   *(format(value, ".5f") for value in response_metrics),
+                   core, al, end_turns, middle_turns, wire_awg]
+            # Expand Python's round-trip decimal representation without rounding small values to zero.
+            writer.writerow(format(Decimal(str(value)), "f") if isinstance(value, float) else value
+                            for value in row)
     print(json.dumps(data["checks"], indent=2))
     for r in rows:
         v = r["minimum_design_SI"]

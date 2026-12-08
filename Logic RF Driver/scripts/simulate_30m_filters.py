@@ -4,7 +4,7 @@ Requires the external research helper/model dependencies used by run_board_simul
 Raw decks and vendor models remain in ignored generated storage. No CAD edits.
 """
 from pathlib import Path
-import argparse,sys,json,re,csv,hashlib,shutil
+import argparse,sys,json,re,hashlib,shutil
 ap=argparse.ArgumentParser()
 ap.add_argument('--research',type=Path,required=True)
 ap.add_argument('--output',type=Path,required=True)
@@ -19,9 +19,9 @@ s.ROOT=out;sp=s.Spice();f=10.1401e6;T=1/f
 src=p/'generated/board-rerun/runs/f1e+07_det1_skew0_step1400.cir'
 fit=p/'generated/board-rerun/f1e+07_det1_skew0_step1400_c4.mod'
 base=src.read_text().splitlines();fittext=fit.read_text()
-values=p.parent/'WsprryPi LPF-LCL/model/minimum-loss-values.csv'
-r=next(r for r in csv.DictReader(values.open()) if r['Band']=='30 & 40m')
-L=[float(r['L1_L5_H']),float(r['C2_C4_F']),float(r['L3_H']),float(r['C2_C4_F']),float(r['L1_L5_H'])]
+values=p.parent/'WsprryPi LPF-LCL/model/minimum-loss-results.json'
+end, shunt, middle, _, _ = next(r['minimum_design_SI'] for r in json.loads(values.read_text())['bands'] if r['band']=='30 & 40m')
+L = [end, shunt, middle, shunt, end]
 oldvalues=p.parent/'WsprryPi LPF-LCL/model/results.json'
 C=next(r['C_first_SI'] for r in json.loads(oldvalues.read_text())['bands'] if r['band']=='30 & 40m')
 assert len(C)==7 and len(L)==5
