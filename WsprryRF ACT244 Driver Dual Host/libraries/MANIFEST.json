@@ -294,10 +294,30 @@
       "source_library": "Dual Host WSPR Transmitter/dual-host.kicad_sym",
       "source_symbol": "SW_Push",
       "symbol": "SKRTLBE010"
+    },
+    {
+      "kind": "footprint",
+      "source": "Dual Host WSPR Transmitter/dual-host.pretty/R_0805_2012Metric.kicad_mod",
+      "file": "libraries/ACT244_RF_Dual_Host.pretty/R_0805_2012Metric.kicad_mod",
+      "source_sha256": "1e46058a6cd7b8cc38f1bb2ec1a66ba97491247e4b10f98f9fcaaf2e12c9613b",
+      "sha256": "14764d00eeed9958408b6908ff1b99d4d3c2254b6edaee7cc2daba9d53c59c25"
+    },
+    {
+      "kind": "model",
+      "source": "Dual Host WSPR Transmitter/dual-host.3dshapes/R_0805_2012Metric.step",
+      "file": "libraries/ACT244_RF_Dual_Host.3dshapes/R_0805_2012Metric.step",
+      "source_sha256": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2",
+      "sha256": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2"
+    },
+    {
+      "kind": "symbol",
+      "source_library": "Dual Host WSPR Transmitter/dual-host.kicad_sym",
+      "source_symbol": "R_US",
+      "symbol": "0805W8F2700T5E"
     }
   ],
   "act244_symbol_library": {
     "file": "libraries/ACT244_RF_Dual_Host.kicad_sym",
-    "sha256": "98d8bedc2f33958b6e390ae66f754604cf3e621d51056d9e046f61252805711d"
+    "sha256": "a2932e1e6b366721e5b7536c9348a0918d4d739bfde55c12d7bb4db655ebff1a"
   }
 }

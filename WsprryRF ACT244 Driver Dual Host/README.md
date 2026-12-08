@@ -6,4 +6,4 @@ The sweep on the PCB at commit `ca5c04e` used the Pi 5 2 mA drive setting, a 120
 
 The newer carrier wiring connects the host TX LED through R17 and the active-low button through S11. The CLK_IN and RF signal traces match the simulated revision. The full sweep predates the carrier edits.
 
-KiCad 10.0.6 reported zero physical DRC violations, zero unconnected pads, and zero schematic parity issues on the merged board. ERC reports one error and one warning on Pico header U2 pin 33 (AGND), which lacks a ground connection. [DRC and parity](validation/drc.rpt) · [ERC](validation/erc.rpt)
+KiCad 10.0.6 reported zero physical DRC violations, zero unconnected pads, and zero schematic parity issues on the merged board. Pico header U2 pin 33 (AGND) connects to GND. ERC reported zero errors and zero warnings. R17 uses the project-local 270 Ω symbol, 0805 footprint, and STEP model (LCSC C17590). [DRC and parity](validation/drc.rpt) · [ERC](validation/erc.rpt)

@@ -5989,7 +5989,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "dual-host:R_US"
+		(symbol "ACT244_RF_Dual_Host:0805W8F2700T5E"
 			(pin_numbers
 				(hide yes)
 			)
@@ -6011,7 +6011,7 @@
 					)
 				)
 			)
-			(property "Value" "R_US"
+			(property "Value" "270 Ω"
 				(at -2.54 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6021,7 +6021,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "ACT244_RF_Dual_Host:R_0805_2012Metric"
 				(at 1.016 -0.254 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6054,6 +6054,28 @@
 					)
 				)
 			)
+			(property "MPN" "0805W8F2700T5E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part #" "C17590"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "R res resistor"
 				(at 0 0 0)
 				(show_name no)
@@ -6076,7 +6098,7 @@
 					)
 				)
 			)
-			(symbol "R_US_0_1"
+			(symbol "0805W8F2700T5E_0_1"
 				(polyline
 					(pts
 						(xy 0 2.286) (xy 0 2.54)
@@ -6138,7 +6160,7 @@
 					)
 				)
 			)
-			(symbol "R_US_1_1"
+			(symbol "0805W8F2700T5E_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -8102,14 +8124,6 @@
 		(uuid "3208b587-1c90-47a0-8dd1-97040602096d")
 	)
 	(no_connect
-		(at 129.54 46.99)
-		(uuid "347b1974-666a-4008-8467-dbc4d1e60d29")
-	)
-	(no_connect
-		(at 129.54 29.21)
-		(uuid "3b8471ee-522d-40bc-b0bc-3a5dfc9b9892")
-	)
-	(no_connect
 		(at 64.77 71.12)
 		(uuid "3d4cbc58-82d8-4bb3-9da5-829d8268789b")
 	)
@@ -8184,6 +8198,10 @@
 	(no_connect
 		(at 81.28 41.91)
 		(uuid "82a89135-51d4-4dd4-885f-d4f7d3593171")
+	)
+	(no_connect
+		(at 129.54 29.21)
+		(uuid "86ac040f-4e65-4b62-bacb-c04c0163f3ed")
 	)
 	(no_connect
 		(at 81.28 34.29)
@@ -8335,7 +8353,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 44.45) (xy 129.54 44.45)
+			(xy 135.89 46.99) (xy 129.54 46.99)
 		)
 		(stroke
 			(width 0)
@@ -8485,6 +8503,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 31.75) (xy 134.62 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32e265cf-4601-4ea8-ab1c-cbcf7395be75")
+	)
+	(wire
+		(pts
 			(xy 58.42 160.02) (xy 58.42 157.48)
 		)
 		(stroke
@@ -8525,7 +8553,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 31.75) (xy 134.62 31.75)
+			(xy 129.54 44.45) (xy 134.62 44.45)
 		)
 		(stroke
 			(width 0)
@@ -9284,10 +9312,11 @@
 		(uuid "fd27ba00-05a9-44f0-96c9-054881aa0080")
 	)
 	(label "TX_LED"
-		(at 135.89 44.45 180)
+		(at 135.89 46.99 180)
 		(effects
 			(font
-				(size 1.0414 1.0414)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
@@ -9297,7 +9326,8 @@
 		(at 184.15 46.99 0)
 		(effects
 			(font
-				(size 1.0414 1.0414)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -9307,6 +9337,7 @@
 		(at 134.62 26.67 180)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
@@ -9350,6 +9381,7 @@
 		(at 77.47 57.15 0)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
@@ -9360,16 +9392,18 @@
 		(at 16.51 38.1 0)
 		(effects
 			(font
-				(size 1.0414 1.0414)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
 		(uuid "445b8a9b-a467-4b4e-8d19-e24ec7b1aafd")
 	)
 	(label "GND"
-		(at 134.62 31.75 180)
+		(at 134.62 44.45 180)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
@@ -9380,6 +9414,7 @@
 		(at 77.47 69.85 0)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
@@ -9390,7 +9425,8 @@
 		(at 16.51 60.96 0)
 		(effects
 			(font
-				(size 1.0414 1.0414)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -9400,6 +9436,7 @@
 		(at 135.89 69.85 180)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
@@ -9410,16 +9447,29 @@
 		(at 77.47 44.45 0)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
 		(uuid "63c03e49-5547-4c58-8ae1-4d9464024c1d")
 	)
+	(label "GND"
+		(at 134.62 31.75 180)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7781e929-bf5b-450e-8112-8e3286cb86b3")
+	)
 	(label "+5V"
 		(at 35.56 26.67 0)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
@@ -9430,6 +9480,7 @@
 		(at 135.89 57.15 180)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
@@ -9451,7 +9502,8 @@
 		(at 184.15 58.42 0)
 		(effects
 			(font
-				(size 1.0414 1.0414)
+				(face "KiCad Font")
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -9461,6 +9513,7 @@
 		(at 77.47 31.75 0)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
@@ -9493,6 +9546,7 @@
 		(at 44.45 95.25 0)
 		(effects
 			(font
+				(face "KiCad Font")
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
@@ -9518,6 +9572,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9529,6 +9584,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -9541,6 +9597,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9552,6 +9609,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -9563,6 +9621,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10130,6 +10189,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -10141,6 +10201,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -10153,6 +10214,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10164,6 +10226,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10175,6 +10238,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10186,6 +10250,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10197,6 +10262,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10401,6 +10467,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10412,6 +10479,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 				(justify left)
@@ -10424,6 +10492,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10435,6 +10504,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10446,6 +10516,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10935,6 +11006,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10945,6 +11017,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10956,6 +11029,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10967,6 +11041,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -10978,6 +11053,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -11129,7 +11205,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11139,7 +11216,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11150,7 +11228,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11161,7 +11240,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11172,7 +11252,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11361,7 +11442,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11371,7 +11453,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11382,7 +11465,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11392,7 +11476,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11402,7 +11487,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11413,7 +11499,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11424,7 +11511,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11700,7 +11788,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11710,7 +11799,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11721,7 +11811,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11732,7 +11823,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11743,7 +11835,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11860,6 +11953,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -11870,6 +11964,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -11881,6 +11976,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -11892,6 +11988,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -11903,6 +12000,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -12316,6 +12414,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -12326,6 +12425,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -12337,6 +12437,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -12348,6 +12449,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -12359,6 +12461,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -12370,6 +12473,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -12381,6 +12485,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -12392,6 +12497,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -12403,6 +12509,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -12414,6 +12521,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -13211,6 +13319,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -13222,6 +13331,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -13233,6 +13343,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -13244,6 +13355,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -13255,6 +13367,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "KiCad Font")
 					(size 1.27 1.27)
 				)
 			)
@@ -13355,7 +13468,7 @@
 		)
 	)
 	(symbol
-		(lib_id "dual-host:R_US")
+		(lib_id "ACT244_RF_Dual_Host:0805W8F2700T5E")
 		(at 195.58 46.99 90)
 		(unit 1)
 		(body_style 1)
@@ -13371,7 +13484,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -13381,18 +13495,20 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "dual-host:R_0805_2012Metric"
+		(property "Footprint" "ACT244_RF_Dual_Host:R_0805_2012Metric"
 			(at 195.58 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -13402,7 +13518,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -13412,7 +13529,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -13423,7 +13541,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -13434,7 +13553,8 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.0414 1.0414)
+					(face "KiCad Font")
+					(size 1.27 1.27)
 				)
 			)
 		)
