@@ -1,27 +1,15 @@
-ERC report (2026-12-07T16:33:15, Encoding UTF8)
+ERC report (2026-12-07T20:37:38, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
-[pin_not_connected]: Pin not connected
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(87.63 mm, 104.14 mm): Symbol D61 Pin 1 [K, Passive, Line]
-[pin_not_connected]: Pin not connected
-    ; error
-    @(95.25 mm, 104.14 mm): Symbol D61 Pin 2 [A, Passive, Line]
-[pin_not_connected]: Pin not connected
-    ; error
-    @(102.87 mm, 105.41 mm): Symbol D62 Pin 1 [K, Passive, Line]
-[pin_not_connected]: Pin not connected
-    ; error
-    @(110.49 mm, 105.41 mm): Symbol D62 Pin 2 [A, Passive, Line]
-[pin_not_connected]: Pin not connected
-    ; error
-    @(119.38 mm, 109.22 mm): Symbol S11 Pin 1 [1, Passive, Line]
-[pin_not_connected]: Pin not connected
-    ; error
-    @(129.54 mm, 109.22 mm): Symbol S11 Pin 2 [2, Passive, Line]
+    @(129.54 mm, 44.45 mm): Symbol U2 Pin 33 [AGND, Power input, Line]
+[ground_pin_not_ground]: Pin AGND not connected to ground net
+    ; warning
+    @(129.54 mm, 44.45 mm): Symbol U2 Pin 33 [AGND, Power input, Line]
 
- ** ERC messages: 6  Errors 6  Warnings 0
+ ** ERC messages: 2  Errors 1  Warnings 1
 
  ** Ignored checks:
     - None

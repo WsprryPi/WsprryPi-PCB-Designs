@@ -9,4 +9,5 @@
 	)
 	(lib (name "zero-hat-template") (type "KiCad") (uri "${KIPRJMOD}/zero-hat-template.kicad_sym") (options "") (descr "Raspberry Pi Zero HAT interface and purchasing symbols"))
 	(lib (name "pico-wattmeter") (type "KiCad") (uri "${KIPRJMOD}/pico-wattmeter.kicad_sym") (options "") (descr ""))
+	(lib (name "dual-host") (type "KiCad") (uri "${KIPRJMOD}/dual-host.kicad_sym") (options "") (descr "Switch and indicator circuit assets from Dual Host WSPR Transmitter"))
 )

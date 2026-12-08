@@ -2,6 +2,8 @@
 
 This Pi/Pico carrier uses a 5 V ACT244 with 36.5 Ω at each of the eight outputs (R43–R50), 9 pF at C52, and 10 pF at C53.
 
-The Pi 5 simulation used the 2 mA drive setting, a 120 µH, 2:3 transformer model, and a filtered 50 Ω load. All 1,056 cases across 71 frequencies on 14 bands passed. The highest peak pin current was 23.9463 mA on U41 pin 3 at 28.1257 MHz. The lowest fundamental output was 100.6464 mW at 50.2942 MHz. Hardware qualification remains open. [Board checksum](validation/board.sha256) · [Band summary](validation/band-extrema.csv) · [Per-case results](validation/cases.csv)
+The sweep on the PCB at commit `ca5c04e` used the Pi 5 2 mA drive setting, a 120 µH, 2:3 transformer model, and a filtered 50 Ω load. All 1,056 cases across 71 frequencies on 14 bands passed. The highest peak pin current was 23.9463 mA on U41 pin 3 at 28.1257 MHz. The lowest fundamental output was 100.6464 mW at 50.2942 MHz. Hardware qualification remains open. [Simulated board checksum](validation/board.sha256) · [Band summary](validation/band-extrema.csv) · [Per-case results](validation/cases.csv)
 
-KiCad 10.0.6 reported zero physical DRC violations and zero unconnected pads. Four schematic-to-PCB warnings concern the U41 supply net name. ERC reported six unconnected pins across D61, D62, and S11. [DRC and parity](validation/drc.rpt) · [ERC](validation/erc.rpt)
+The newer carrier wiring connects the host TX LED through R17 and the active-low button through S11. The CLK_IN and RF signal traces match the simulated revision. The full sweep predates the carrier edits.
+
+KiCad 10.0.6 reported zero physical DRC violations, zero unconnected pads, and zero schematic parity issues on the merged board. ERC reports one error and one warning on Pico header U2 pin 33 (AGND), which lacks a ground connection. [DRC and parity](validation/drc.rpt) · [ERC](validation/erc.rpt)
