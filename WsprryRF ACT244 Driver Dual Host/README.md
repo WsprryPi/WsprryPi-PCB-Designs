@@ -27,3 +27,7 @@ Solder each lead to its own T31 pad.
 ## RF simulation
 
 The sweep at commit `ca5c04e` used the Pi 5 2 mA drive setting, a 120 µH, 2:3 transformer model, and a filtered 50 Ω load. All 1,056 cases across 71 frequencies on 14 bands passed. The highest peak pin current was 23.9463 mA on driver pin 3 at 28.1257 MHz. The lowest fundamental output was 100.6464 mW at 50.2942 MHz. The sweep predates the host-control wiring changes and reannotation. Hardware qualification remains open. [Test inputs and replay instructions](testing/README.md) · [Simulated board checksum](testing/results/board.sha256) · [Band summary](testing/results/band-extrema.csv) · [Per-case results](testing/results/cases.csv)
+
+### Pi 5 and Pico 2 W drive comparison
+
+On **6 m, 10 m, and 12 m**, the drive comparison used each band’s lowest-power and highest-current cases from the Pi 5 baseline sweep, plus two additional high-current case IDs on 10 m (eight RF case IDs total). Raising host GPIO drive from **2 mA to 12 mA** increased peak ACT244 output-pin current by **0.180%** and decreased minimum filtered output power by **0.013%**, averaging the percentage changes equally across the two hosts and three bands. The closest case was Pico 2 W at 12 mA on 10 m, with **23.990 mA** on pin 3 against the 24 mA model limit. [Case selection, per-host averages, and clock checks](testing/README.md#host-drive-comparison)
