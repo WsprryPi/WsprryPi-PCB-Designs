@@ -1815,6 +1815,217 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ACT244_RF_Dual_Host:0805W8F2700T5E"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "270 Ω"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ACT244_RF_Dual_Host:R_0805_2012Metric"
+				(at 1.016 -0.254 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0805W8F2700T5E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part #" "C17590"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0805W8F2700T5E_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0805W8F2700T5E_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ACT244_RF_Dual_Host:Binocular_2to3"
 			(pin_names
 				(offset 0.635)
@@ -5989,217 +6200,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ACT244_RF_Dual_Host:0805W8F2700T5E"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "270 Ω"
-				(at -2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "ACT244_RF_Dual_Host:R_0805_2012Metric"
-				(at 1.016 -0.254 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor, US symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "0805W8F2700T5E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part #" "C17590"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0805W8F2700T5E_0_1"
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.286) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0805W8F2700T5E_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "pico-wattmeter:Raspberry_Pi_Pico_2W"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -9649,7 +9649,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09fa0e40-7dd3-4685-b026-9235dc3016b0")
-		(property "Reference" "R49"
+		(property "Reference" "R29"
 			(at 86.106 169.164 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9788,7 +9788,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R49")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -9888,7 +9888,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1580dda7-d509-4122-b996-721476af7c5e")
-		(property "Reference" "R42"
+		(property "Reference" "R22"
 			(at 86.868 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10027,7 +10027,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R42")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -10044,7 +10044,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "1ad1298e-9334-42b1-b80a-8425f63ca713")
-		(property "Reference" "T51"
+		(property "Reference" "T31"
 			(at 203.2 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10165,7 +10165,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "T51")
+					(reference "T31")
 					(unit 1)
 				)
 			)
@@ -10183,7 +10183,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c7d545b-c039-4308-a124-217806aa9a9f")
-		(property "Reference" "J61"
+		(property "Reference" "J31"
 			(at 228.6 98.0831 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10276,7 +10276,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "J61")
+					(reference "J31")
 					(unit 1)
 				)
 			)
@@ -10544,7 +10544,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c50f5d0-292d-4eb6-a34d-5541303a696d")
-		(property "Reference" "C42"
+		(property "Reference" "C22"
 			(at 88.9 141.478 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10695,7 +10695,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "C42")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -10712,7 +10712,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d166135-1d8e-47fd-8658-963a7b2296b8")
-		(property "Reference" "R43"
+		(property "Reference" "R23"
 			(at 86.106 153.924 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10851,7 +10851,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R43")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -10868,7 +10868,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44ef00d9-a05e-4ad6-ac7d-2b82ed554264")
-		(property "Reference" "C52"
+		(property "Reference" "C32"
 			(at 177.038 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10983,7 +10983,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "C52")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -11000,7 +11000,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "4956bacf-ccac-441b-a2fa-51ce082195af")
-		(property "Reference" "U1"
+		(property "Reference" "U11"
 			(at 44.45 18.796 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11181,7 +11181,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "U1")
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -11280,7 +11280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "59049b6b-2b14-41db-9773-1b1f10d8551e")
-		(property "Reference" "R47"
+		(property "Reference" "R27"
 			(at 86.106 164.084 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11419,7 +11419,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R47")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -11436,7 +11436,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d87f511-b47f-4014-bbe8-8e016e939c5c")
-		(property "Reference" "S11"
+		(property "Reference" "S41"
 			(at 196.85 51.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11525,7 +11525,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "S11")
+					(reference "S41")
 					(unit 1)
 				)
 			)
@@ -11542,7 +11542,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f6fa7d8-98a8-4a9b-9b5a-1f47a5a70bdc")
-		(property "Reference" "R45"
+		(property "Reference" "R25"
 			(at 86.106 159.004 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11681,7 +11681,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R45")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -11947,7 +11947,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8262c17b-eb22-4a4b-b6a8-278aa392325c")
-		(property "Reference" "U2"
+		(property "Reference" "U12"
 			(at 105.41 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12128,7 +12128,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "U2")
+					(reference "U12")
 					(unit 1)
 				)
 			)
@@ -12145,7 +12145,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82c3f84f-f7ef-4e38-9f4f-ff07077821d6")
-		(property "Reference" "C51"
+		(property "Reference" "C31"
 			(at 168.91 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12308,7 +12308,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "C51")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -12408,7 +12408,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88074266-ff09-4271-8b7e-0b65f2c046ff")
-		(property "Reference" "D61"
+		(property "Reference" "D41"
 			(at 209.8675 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12535,7 +12535,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "D61")
+					(reference "D41")
 					(unit 1)
 				)
 			)
@@ -12552,7 +12552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e0dd656-f31a-404b-81db-8b5e9506b804")
-		(property "Reference" "R46"
+		(property "Reference" "R26"
 			(at 86.106 161.544 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12691,7 +12691,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R46")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -12708,7 +12708,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "954630ce-bb0f-4997-8972-f0da3e1e684a")
-		(property "Reference" "U41"
+		(property "Reference" "U21"
 			(at 71.12 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12889,7 +12889,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "U41")
+					(reference "U21")
 					(unit 1)
 				)
 			)
@@ -13072,7 +13072,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a851c0c9-edf6-459a-8771-4672d90b2d20")
-		(property "Reference" "R50"
+		(property "Reference" "R30"
 			(at 86.106 171.704 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13211,7 +13211,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R50")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -13478,7 +13478,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3036213-bb4d-4f8b-b56b-a49760cc0b13")
-		(property "Reference" "R17"
+		(property "Reference" "R41"
 			(at 195.58 42.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13567,7 +13567,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R17")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -13667,7 +13667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c848eca7-8c1f-437e-88ba-1e443ad0a020")
-		(property "Reference" "C53"
+		(property "Reference" "C33"
 			(at 187.198 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13782,7 +13782,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "C53")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -13799,7 +13799,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d010d802-db91-4c14-af77-359b39d3d7ea")
-		(property "Reference" "R41"
+		(property "Reference" "R21"
 			(at 52.07 159.258 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13938,7 +13938,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R41")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -13955,7 +13955,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7b8e858-6797-4bd4-b123-9ec8a7965dc4")
-		(property "Reference" "C41"
+		(property "Reference" "C21"
 			(at 88.9 131.318 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14106,7 +14106,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "C41")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -14123,7 +14123,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df8b2631-6d3e-4910-a5d3-3b3e51b22956")
-		(property "Reference" "R48"
+		(property "Reference" "R28"
 			(at 86.106 166.624 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14262,7 +14262,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R48")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -14279,7 +14279,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3a36d2b-b865-4843-a4b1-5721159baf90")
-		(property "Reference" "R44"
+		(property "Reference" "R24"
 			(at 86.106 156.464 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14418,7 +14418,7 @@
 		(instances
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "R44")
+					(reference "R24")
 					(unit 1)
 				)
 			)
