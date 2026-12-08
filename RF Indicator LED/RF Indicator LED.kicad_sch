@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "948c5605-f9a7-4f11-86eb-ad324b7a55f8")
-	(paper "A4")
+	(paper "A")
 	(title_block
 		(title "${SCH_TITLE}")
 	)
@@ -1823,6 +1823,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -1939,11 +2078,61 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Paul's Rev 1 - Diode-Clamp RF Indicator"
+		(exclude_from_sim no)
+		(at 33.528 112.014 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "4c334367-445d-41d4-b0c7-83a79b6cf88c")
+	)
+	(text "Comparator-Threshold RF Indicator"
+		(exclude_from_sim no)
+		(at 24.892 23.622 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "9fd8ee4d-94da-4c24-a614-abc9c811339a")
+	)
+	(text "Schottky Voltage-Doubler RF Indicator"
+		(exclude_from_sim no)
+		(at 166.878 119.634 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "dfe7a644-8bca-4850-b44a-3de6cb1e7b94")
+	)
+	(text "Direct Barefoot Diode-Clamp RF Indicator"
+		(exclude_from_sim no)
+		(at 34.798 160.274 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "f785ce84-c394-43d3-9d4e-79b6c917c03f")
+	)
 	(junction
 		(at 97.79 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d81ab56-d3d4-464d-b979-85e09a39d7a0")
+	)
+	(junction
+		(at 62.23 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20b02b20-a0db-4d86-afe4-7b46d71b894c")
 	)
 	(junction
 		(at 77.47 45.72)
@@ -1952,10 +2141,16 @@
 		(uuid "53266c7c-514b-4e42-b103-be195bfadaea")
 	)
 	(junction
-		(at 71.12 134.62)
+		(at 69.85 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "714a2778-0796-47bf-ba95-0448145fa13f")
+		(uuid "54e11267-6d5a-4f6e-a992-d200ef5218b4")
+	)
+	(junction
+		(at 93.98 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "792e4427-f99f-404d-bb0d-954c31bb6d2d")
 	)
 	(junction
 		(at 118.11 34.29)
@@ -1964,22 +2159,22 @@
 		(uuid "8384142b-f01e-49a3-ace6-d126e99ca480")
 	)
 	(junction
-		(at 71.12 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8757b250-a06b-482d-ab06-59c130a6c2d8")
-	)
-	(junction
 		(at 77.47 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "972826b5-161a-44f6-a058-27a919e9387d")
 	)
 	(junction
-		(at 91.44 147.32)
+		(at 209.55 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b581e352-6577-40dd-88bb-902830e5a0c7")
+		(uuid "985638c4-6b74-496f-a949-30bdbe94f75e")
+	)
+	(junction
+		(at 95.25 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b39ca117-56ab-478a-9345-10d04aa1eaa1")
 	)
 	(junction
 		(at 97.79 71.12)
@@ -1994,10 +2189,28 @@
 		(uuid "d191504d-42d1-454c-8beb-f1fdf1e6ae72")
 	)
 	(junction
+		(at 60.96 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d59b5c91-3cec-4b57-90de-205c27a8aa86")
+	)
+	(junction
+		(at 215.9 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d76cdb51-c912-445b-a292-ccf623eb44e4")
+	)
+	(junction
 		(at 57.15 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e8bd1d82-e9d1-4080-8c0c-9683045836c5")
+	)
+	(junction
+		(at 68.58 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb518991-611a-471f-af96-8fe33ec2a347")
 	)
 	(junction
 		(at 77.47 71.12)
@@ -2017,27 +2230,27 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 134.62) (xy 71.12 147.32)
+			(xy 83.82 180.34) (xy 87.63 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0179a3f2-217a-4a18-83f3-f5d8b60a0ddf")
+		(uuid "04decd81-a9d8-42f5-8b30-aaabd6b9a6ae")
 	)
 	(wire
 		(pts
-			(xy 71.12 134.62) (xy 77.47 134.62)
+			(xy 215.9 144.78) (xy 218.44 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "02ac8303-6ade-4217-9e39-da104aa1cf46")
+		(uuid "05d34600-9ecd-41e0-a99f-26f432af111f")
 	)
 	(wire
 		(pts
-			(xy 77.47 121.92) (xy 71.12 121.92)
+			(xy 205.74 144.78) (xy 209.55 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2067,6 +2280,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 184.15) (xy 69.85 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10ddf28d-7dd1-48aa-a9a4-8a55e14f3f16")
+	)
+	(wire
+		(pts
 			(xy 77.47 58.42) (xy 77.47 45.72)
 		)
 		(stroke
@@ -2087,33 +2310,43 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 133.35) (xy 97.79 127)
+			(xy 209.55 144.78) (xy 215.9 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2064301d-a846-482b-8d18-9e608025d4b7")
+		(uuid "1df4455e-253d-489a-8420-ebc2708a1344")
 	)
 	(wire
 		(pts
-			(xy 64.77 121.92) (xy 71.12 121.92)
+			(xy 251.46 138.43) (xy 254 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "20f6b418-9243-4a7b-926b-474a3f3a25d4")
+		(uuid "23359728-5fe4-4339-be6f-8f560c34ce02")
 	)
 	(wire
 		(pts
-			(xy 99.06 116.84) (xy 107.95 116.84)
+			(xy 68.58 135.89) (xy 68.58 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "26afe36c-511b-4c4d-8a08-e92f6a3f211b")
+		(uuid "248f5bce-0b19-491b-9613-7765e7979f7a")
+	)
+	(wire
+		(pts
+			(xy 34.29 132.08) (xy 40.64 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26b7de2f-b184-4afa-a4bb-79b05ad42ffa")
 	)
 	(wire
 		(pts
@@ -2124,6 +2357,16 @@
 			(type default)
 		)
 		(uuid "30478a75-97cd-4ea9-9ac4-8cbd9dd7ac1f")
+	)
+	(wire
+		(pts
+			(xy 95.25 167.64) (xy 95.25 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3138bb22-b2ba-43f2-8e90-94de9a64b144")
 	)
 	(wire
 		(pts
@@ -2147,6 +2390,26 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 119.38) (xy 93.98 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b67cfba-93b4-4889-839b-148bb5193e11")
+	)
+	(wire
+		(pts
+			(xy 60.96 132.08) (xy 68.58 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b99055b-59d2-493e-bac4-41abd629e24b")
+	)
+	(wire
+		(pts
 			(xy 77.47 35.56) (xy 77.47 34.29)
 		)
 		(stroke
@@ -2157,7 +2420,37 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 45.72) (xy 31.75 45.72)
+			(xy 95.25 173.99) (xy 95.25 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "400cc026-360d-4936-95b9-e9182110605f")
+	)
+	(wire
+		(pts
+			(xy 226.06 151.13) (xy 226.06 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40cd65c5-ae2e-422c-b30a-03a475f33d01")
+	)
+	(wire
+		(pts
+			(xy 93.98 125.73) (xy 93.98 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41e8fd26-6685-4702-b197-b5e37de710f3")
+	)
+	(wire
+		(pts
+			(xy 27.94 45.72) (xy 34.29 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2167,23 +2460,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 147.32) (xy 77.47 147.32)
+			(xy 62.23 193.04) (xy 62.23 191.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "47d8bc24-d816-41ff-a451-19615459c902")
-	)
-	(wire
-		(pts
-			(xy 115.57 116.84) (xy 124.46 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47daed5b-5be4-42b4-a734-90a2ae4df8f3")
+		(uuid "439966c4-47a4-451a-bfc4-2a19bc44b9d3")
 	)
 	(wire
 		(pts
@@ -2197,23 +2480,63 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 127) (xy 97.79 127)
+			(xy 60.96 135.89) (xy 60.96 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "51eba409-be9b-47e0-ac38-9416abc98762")
+		(uuid "509b9345-1689-46ab-8f0b-c17203f1ae0f")
 	)
 	(wire
 		(pts
-			(xy 57.15 133.35) (xy 57.15 127)
+			(xy 69.85 193.04) (xy 69.85 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5694d0a6-254d-4e21-ad00-5898e9114fe6")
+	)
+	(wire
+		(pts
+			(xy 58.42 180.34) (xy 62.23 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56be1d90-5909-4ae7-bf58-ca61d28e11b2")
+	)
+	(wire
+		(pts
+			(xy 104.14 167.64) (xy 106.68 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57db57e9-d291-4989-a2d2-a030aa74cfde")
+	)
+	(wire
+		(pts
+			(xy 198.12 156.21) (xy 198.12 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5c005dd1-1dfa-475c-81ad-e35489520655")
+	)
+	(wire
+		(pts
+			(xy 107.95 140.97) (xy 107.95 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c71885b-9ba2-4df6-955f-6a6a72d88a0b")
 	)
 	(wire
 		(pts
@@ -2227,7 +2550,17 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 116.84) (xy 91.44 116.84)
+			(xy 102.87 119.38) (xy 105.41 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6438dfd2-ccdc-4154-bd12-054cced49750")
+	)
+	(wire
+		(pts
+			(xy 226.06 138.43) (xy 232.41 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2257,13 +2590,13 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 147.32) (xy 91.44 147.32)
+			(xy 254 138.43) (xy 254 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "713cfcf8-8259-418d-a382-18811c4d9a96")
+		(uuid "7278eb3f-2083-42e4-a245-d6a3cd99d783")
 	)
 	(wire
 		(pts
@@ -2287,6 +2620,36 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 116.84) (xy 114.3 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7720a96d-c5c0-4690-b4e4-a92cad5546ee")
+	)
+	(wire
+		(pts
+			(xy 113.03 119.38) (xy 114.3 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78c95d10-747b-4416-b563-6403dff22d13")
+	)
+	(wire
+		(pts
+			(xy 209.55 149.86) (xy 209.55 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79255f8f-8b6d-480a-8843-e0baf2c28193")
+	)
+	(wire
+		(pts
 			(xy 97.79 58.42) (xy 97.79 71.12)
 		)
 		(stroke
@@ -2294,6 +2657,16 @@
 			(type default)
 		)
 		(uuid "7becd32d-3de2-4375-8939-e24ec6d38fac")
+	)
+	(wire
+		(pts
+			(xy 95.25 173.99) (xy 109.22 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cbfb1ae-ff67-4a58-af71-f3ea27cf9e22")
 	)
 	(wire
 		(pts
@@ -2327,6 +2700,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 180.34) (xy 69.85 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f225780-9385-494a-8f23-3da70bcca111")
+	)
+	(wire
+		(pts
 			(xy 118.11 27.94) (xy 118.11 34.29)
 		)
 		(stroke
@@ -2334,16 +2717,6 @@
 			(type default)
 		)
 		(uuid "9000f90b-fc20-4e5c-9b27-9eb87f1b56e0")
-	)
-	(wire
-		(pts
-			(xy 82.55 134.62) (xy 91.44 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93921236-a39c-4d7c-94cd-1efb9766c8ea")
 	)
 	(wire
 		(pts
@@ -2367,6 +2740,26 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 132.08) (xy 86.36 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e0b4a71-ab05-4bf6-892d-48b71739307f")
+	)
+	(wire
+		(pts
+			(xy 114.3 167.64) (xy 115.57 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a534adff-3214-41b5-9ba8-213025cb249b")
+	)
+	(wire
+		(pts
 			(xy 88.9 71.12) (xy 97.79 71.12)
 		)
 		(stroke
@@ -2387,6 +2780,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 125.73) (xy 107.95 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ace72c1f-54fb-49d9-9cfb-7cd82b0d57ee")
+	)
+	(wire
+		(pts
 			(xy 97.79 83.82) (xy 91.44 83.82)
 		)
 		(stroke
@@ -2394,6 +2797,36 @@
 			(type default)
 		)
 		(uuid "b011c08a-bc7d-4289-8521-87b971eb89c4")
+	)
+	(wire
+		(pts
+			(xy 53.34 180.34) (xy 49.53 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b13332c8-4f5e-4efa-a27f-017dae33efdb")
+	)
+	(wire
+		(pts
+			(xy 52.07 132.08) (xy 48.26 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6437154-1bb7-4c2b-82a5-c49afa5db7ba")
+	)
+	(wire
+		(pts
+			(xy 240.03 138.43) (xy 243.84 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6a15798-b13b-4937-b1da-297a331934cd")
 	)
 	(wire
 		(pts
@@ -2407,6 +2840,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 139.7) (xy 226.06 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbac38c8-7eb3-4715-80e3-18a77682de4c")
+	)
+	(wire
+		(pts
 			(xy 91.44 34.29) (xy 97.79 34.29)
 		)
 		(stroke
@@ -2417,13 +2860,23 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 153.67) (xy 91.44 147.32)
+			(xy 62.23 180.34) (xy 69.85 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "be65f505-cde2-460a-86c7-c24e1ab4cb6f")
+		(uuid "bdbce7bc-db4b-4355-9dfe-7c9bfaa48815")
+	)
+	(wire
+		(pts
+			(xy 107.95 125.73) (xy 107.95 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bea52097-4690-4deb-a600-5c2105f3c818")
 	)
 	(wire
 		(pts
@@ -2437,7 +2890,17 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 133.35) (xy 31.75 133.35)
+			(xy 109.22 189.23) (xy 109.22 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c92adfe6-f39c-4a93-adcd-15e05a530bd6")
+	)
+	(wire
+		(pts
+			(xy 166.37 156.21) (xy 172.72 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2447,7 +2910,17 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 121.92) (xy 49.53 121.92)
+			(xy 68.58 144.78) (xy 68.58 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d507eb6e-7328-4618-a05d-46bce51b93d3")
+	)
+	(wire
+		(pts
+			(xy 184.15 144.78) (xy 190.5 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2457,17 +2930,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 134.62) (xy 91.44 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d630fba3-925f-454f-9842-0e9bcb2b01c4")
-	)
-	(wire
-		(pts
-			(xy 57.15 133.35) (xy 50.8 133.35)
+			(xy 198.12 156.21) (xy 191.77 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2477,13 +2940,53 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 124.46) (xy 43.18 121.92)
+			(xy 96.52 167.64) (xy 95.25 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8f23ec2-fcaa-4f7b-829b-db0c33e54040")
+	)
+	(wire
+		(pts
+			(xy 93.98 119.38) (xy 93.98 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8f8a354-59c5-4958-acb6-9fb8af95e0a6")
+	)
+	(wire
+		(pts
+			(xy 184.15 147.32) (xy 184.15 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d9304269-7252-4294-a1ec-c4e1b886df76")
+	)
+	(wire
+		(pts
+			(xy 57.15 132.08) (xy 60.96 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da7bb7e0-dfaa-4e5c-84e6-3e6a71f00826")
+	)
+	(wire
+		(pts
+			(xy 95.25 185.42) (xy 95.25 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db4991e0-46c2-46e2-8a05-f1525d0be6dc")
 	)
 	(wire
 		(pts
@@ -2497,13 +3000,23 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 133.35) (xy 45.72 133.35)
+			(xy 180.34 156.21) (xy 186.69 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "dce5011a-529f-4e6c-af1a-e203e487848d")
+	)
+	(wire
+		(pts
+			(xy 74.93 132.08) (xy 68.58 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd4cb1b0-8d75-4997-a6e5-c5363a4e495d")
 	)
 	(wire
 		(pts
@@ -2527,13 +3040,63 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 121.92) (xy 71.12 134.62)
+			(xy 115.57 165.1) (xy 115.57 167.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eab2bfcf-a172-4748-97cb-facef7d7a3cf")
+		(uuid "e51c6758-7498-45f1-ac26-e47b5ca8ea2e")
+	)
+	(wire
+		(pts
+			(xy 43.18 45.72) (xy 39.37 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6e19976-4fe5-42c0-a4e5-f0ca36b9fa31")
+	)
+	(wire
+		(pts
+			(xy 62.23 184.15) (xy 62.23 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7811e13-1282-49d9-b8e5-36fd95e0222c")
+	)
+	(wire
+		(pts
+			(xy 93.98 137.16) (xy 93.98 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8569393-323a-421c-a16c-68258fef418b")
+	)
+	(wire
+		(pts
+			(xy 109.22 173.99) (xy 109.22 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f07ec02c-2bde-46fc-8e92-c124a12977f4")
+	)
+	(wire
+		(pts
+			(xy 35.56 180.34) (xy 41.91 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0b12551-cbda-449c-8606-b8812e95df32")
 	)
 	(wire
 		(pts
@@ -2544,16 +3107,6 @@
 			(type default)
 		)
 		(uuid "f0bdce51-4bfe-4ff1-836d-9369a8b6fc14")
-	)
-	(wire
-		(pts
-			(xy 124.46 104.14) (xy 124.46 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f37e0b32-a26e-42c2-b784-321ec61e0cc7")
 	)
 	(wire
 		(pts
@@ -2577,13 +3130,23 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 45.72) (xy 43.18 45.72)
+			(xy 215.9 147.32) (xy 215.9 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fed79094-6a17-4a55-95bf-f1aff3432e27")
+		(uuid "fd13080b-62a3-49e4-a501-c33d036ac539")
+	)
+	(wire
+		(pts
+			(xy 60.96 144.78) (xy 60.96 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff41cfaf-5be1-4cb7-8e19-e9b035919fb6")
 	)
 	(wire
 		(pts
@@ -2594,6 +3157,16 @@
 			(type default)
 		)
 		(uuid "fff73f13-8c0a-411c-be97-2f1dd35637bd")
+	)
+	(label "RF_IN"
+		(at 34.29 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e368fdb-ebd0-4cc2-9fd3-9bf1ff5ae1ef")
 	)
 	(label "REF"
 		(at 106.68 50.8 0)
@@ -2606,7 +3179,7 @@
 		(uuid "38a15648-f300-40fe-a475-1800b4b7bd2e")
 	)
 	(label "RF_IN"
-		(at 25.4 133.35 0)
+		(at 166.37 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2626,7 +3199,17 @@
 		(uuid "6b6acd2d-c7b8-4d7c-93db-13f19a5f5f1a")
 	)
 	(label "RF_IN"
-		(at 25.4 45.72 0)
+		(at 35.56 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9ae5f714-54f2-4959-aaa7-0fe344489f5e")
+	)
+	(label "RF_IN"
+		(at 27.94 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2646,7 +3229,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "054b00c1-a7c7-4673-ad19-99486e1e2923")
-		(property "Reference" "R3"
+		(property "Reference" "R13"
 			(at 46.99 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2708,7 +3291,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "R3")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -2716,7 +3299,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 111.76 116.84 90)
+		(at 247.65 138.43 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2725,8 +3308,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0599bf79-a221-47c1-ac96-a72979910ab8")
-		(property "Reference" "R7"
-			(at 111.76 111.76 90)
+		(property "Reference" "R21"
+			(at 247.65 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2736,7 +3319,7 @@
 			)
 		)
 		(property "Value" "680 Ω"
-			(at 111.76 114.3 90)
+			(at 247.65 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2746,7 +3329,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
-			(at 112.014 115.824 90)
+			(at 247.904 137.414 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2757,7 +3340,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 116.84 0)
+			(at 247.65 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2768,7 +3351,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 111.76 116.84 0)
+			(at 247.65 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2787,7 +3370,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "R7")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -2795,7 +3378,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 81.28 147.32 90)
+		(at 215.9 151.13 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2804,8 +3387,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08eb8bf0-aa8c-4c43-a47b-d9304758a18d")
-		(property "Reference" "R9"
-			(at 81.28 142.24 90)
+		(property "Reference" "R22"
+			(at 218.44 150.368 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2815,7 +3398,7 @@
 			)
 		)
 		(property "Value" "1 MΩ"
-			(at 81.28 144.78 90)
+			(at 219.71 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2825,7 +3408,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
-			(at 81.534 146.304 90)
+			(at 214.884 150.876 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2836,7 +3419,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 147.32 0)
+			(at 215.9 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2847,7 +3430,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 81.28 147.32 0)
+			(at 215.9 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2866,7 +3449,82 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "R9")
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 68.58 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "09294b7a-258c-45c8-8cbf-a1a0029d7eac")
+		(property "Reference" "#PWR013"
+			(at 68.58 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 68.58 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8bb2e1c0-f3f7-41b5-a917-38cfef6b6aa8")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -2951,7 +3609,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 35.56 133.35 90)
+		(at 176.53 156.21 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2960,8 +3618,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "173e6dc7-37ab-4a7a-afed-a81777585f7c")
-		(property "Reference" "R8"
-			(at 35.56 128.27 90)
+		(property "Reference" "R23"
+			(at 176.53 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2970,8 +3628,8 @@
 				)
 			)
 		)
-		(property "Value" "100 Ω"
-			(at 35.56 130.81 90)
+		(property "Value" "220 Ω"
+			(at 176.53 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2981,7 +3639,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
-			(at 35.814 132.334 90)
+			(at 176.784 155.194 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2992,7 +3650,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 133.35 0)
+			(at 176.53 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3003,7 +3661,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 35.56 133.35 0)
+			(at 176.53 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3022,15 +3680,15 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "R8")
+					(reference "R23")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 43.18 124.46 0)
+		(lib_id "Device:LED")
+		(at 110.49 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3038,10 +3696,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1ce9871e-1c55-4bce-81f1-98e395606c1d")
-		(property "Reference" "#PWR09"
-			(at 43.18 130.81 0)
-			(hide yes)
+		(uuid "1ce8fe0a-be89-4cca-82ae-95f106ea9853")
+		(property "Reference" "D41"
+			(at 108.966 162.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3050,8 +3707,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 43.18 128.27 0)
+		(property "Value" "LED"
+			(at 108.966 164.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3060,8 +3717,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 43.18 124.46 0)
+		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+			(at 110.49 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3072,7 +3729,98 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 124.46 0)
+			(at 110.49 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 110.49 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 110.49 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71509bd7-6266-412b-a15d-5a41302d7672")
+		)
+		(pin "2"
+			(uuid "a138a83f-db35-4359-952a-cd2175ca89c4")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "D41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 184.15 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ce9871e-1c55-4bce-81f1-98e395606c1d")
+		(property "Reference" "#PWR09"
+			(at 184.15 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3083,7 +3831,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 43.18 124.46 0)
+			(at 184.15 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3106,19 +3854,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 124.46 104.14 0)
+		(lib_id "Device:C_Small")
+		(at 109.22 185.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "264a0fde-8adc-4c0a-946f-7ec97cd3930b")
-		(property "Reference" "#PWR08"
-			(at 124.46 107.95 0)
-			(hide yes)
+		(uuid "237fa875-8dfd-490f-b900-c14bf889e27f")
+		(property "Reference" "C42"
+			(at 115.57 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3127,8 +3874,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 124.46 100.33 0)
+		(property "Value" "100 nF"
+			(at 115.57 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3138,7 +3885,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 104.14 0)
+			(at 109.22 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3149,7 +3896,162 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 104.14 0)
+			(at 109.22 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dbff772d-5715-42b9-9b38-e1db04a86742")
+		)
+		(pin "1"
+			(uuid "11ade443-775c-4da0-99be-0a74dfc9558c")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.9 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24997880-2eda-4549-a496-7d2aadb66a95")
+		(property "Reference" "#PWR017"
+			(at 215.9 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 215.9 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb5639d0-a850-4601-8a1a-5f6887fb1e84")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 254 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "264a0fde-8adc-4c0a-946f-7ec97cd3930b")
+		(property "Reference" "#PWR08"
+			(at 254 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 254 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3160,7 +4062,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 124.46 104.14 0)
+			(at 254 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3261,7 +4163,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 97.79 133.35 0)
+		(at 226.06 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3271,7 +4173,7 @@
 		(dnp no)
 		(uuid "29e6f8e5-0dfc-4d2c-b2b9-dcf02c076202")
 		(property "Reference" "#PWR010"
-			(at 97.79 139.7 0)
+			(at 226.06 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3282,7 +4184,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 97.79 137.16 0)
+			(at 226.06 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3292,7 +4194,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 133.35 0)
+			(at 226.06 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3303,7 +4205,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 133.35 0)
+			(at 226.06 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3314,7 +4216,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 97.79 133.35 0)
+			(at 226.06 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3337,6 +4239,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_BJT:MMBT3904")
+		(at 91.44 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2b8987e5-0351-4594-88bf-b1c4a3e100b7")
+		(property "Reference" "Q31"
+			(at 97.028 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MMBT3904"
+			(at 100.838 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 91.44 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2dd88f2-d817-44f2-b688-4ee1c5635d80")
+		)
+		(pin "2"
+			(uuid "e141d21d-68e2-4fbb-a93d-1c175407d750")
+		)
+		(pin "3"
+			(uuid "49c5a65e-a2b2-427a-a9df-a88558428f3c")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "Q31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 138.43 48.26 90)
 		(unit 1)
@@ -3347,7 +4329,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c016e90-fbac-49d2-b5fe-5d80268384f8")
-		(property "Reference" "R4"
+		(property "Reference" "R14"
 			(at 138.43 43.434 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3409,7 +4391,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "R4")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -3417,7 +4399,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 48.26 133.35 90)
+		(at 189.23 156.21 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3426,8 +4408,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d0f1c17-4a4b-4b00-85be-21c7d159c7d8")
-		(property "Reference" "C4"
-			(at 48.26 128.016 90)
+		(property "Reference" "C22"
+			(at 189.23 150.876 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3437,7 +4419,7 @@
 			)
 		)
 		(property "Value" "10 nF"
-			(at 48.26 130.556 90)
+			(at 189.23 153.416 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3447,7 +4429,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 133.35 0)
+			(at 189.23 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3458,7 +4440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 133.35 0)
+			(at 189.23 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3469,7 +4451,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 58.42 133.35 0)
+			(at 199.39 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3488,7 +4470,710 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "C4")
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 95.25 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "319b7f1a-943c-4a1b-b88c-48d95ecb3d67")
+		(property "Reference" "#PWR020"
+			(at 95.25 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 95.25 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c304ff6-c98e-46c3-a984-932a6bd6ed77")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 93.98 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "35037e08-23b5-4601-936f-b3051b671baf")
+		(property "Reference" "#PWR014"
+			(at 93.98 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 93.98 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 93.98 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b419384-31bc-430c-8857-96bbf8044554")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 100.33 167.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "35e4a342-5c66-4ad7-9d0f-9bf300e8c4e1")
+		(property "Reference" "R41"
+			(at 100.33 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1 kΩ"
+			(at 100.33 165.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 100.33 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "18d10168-e89d-4cae-b688-2dc7762815ce")
+		)
+		(pin "1"
+			(uuid "9a36f617-ef1f-4f7d-86ea-5d505ab64f0e")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60.96 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "37dea6b2-8f0f-4395-ad79-e0a47a5d5ca0")
+		(property "Reference" "#PWR012"
+			(at 60.96 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 60.96 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51939c18-1ada-4c12-a68c-d1fdf6b7173a")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 45.72 180.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3ad1a5a8-9ab1-417c-a155-bcef9e19ae9c")
+		(property "Reference" "R42"
+			(at 45.72 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22 Ω"
+			(at 45.72 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 180.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c187536-05df-4a8e-9ac6-56376400b8cf")
+		)
+		(pin "2"
+			(uuid "9dc5842b-856e-40dd-82b3-589fabfd8c8b")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 109.22 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3cbcff44-d628-4bc0-a95e-2db7394bd5e5")
+		(property "Reference" "D31"
+			(at 107.696 114.046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 107.696 116.586 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+			(at 109.22 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 109.22 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 109.22 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2687492c-4977-4f81-a61c-b78720d9247b")
+		)
+		(pin "2"
+			(uuid "408cdf8c-a28b-4d3d-a326-34b1ee86d7e8")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "D31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 55.88 180.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "4130b7ea-fd5f-41d0-a44e-165cdbb84b78")
+		(property "Reference" "C41"
+			(at 55.88 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100 nF"
+			(at 55.88 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 180.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "04eb0bb6-d45b-4a92-8d5f-8fdd66942b64")
+		)
+		(pin "1"
+			(uuid "2a693009-24a6-4501-a943-7822e998cba4")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "C41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 60.96 139.7 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "46d0a22d-d54f-47d6-ae0a-219316b0cec6")
+		(property "Reference" "D32"
+			(at 57.404 138.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 54.356 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8eaa4b2-ccd2-4ba9-be7b-8617fe5e65a4")
+		)
+		(pin "2"
+			(uuid "1fcb7c9a-994b-4d8c-a4c9-0539fb2d615f")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "D32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:MMBT3904")
+		(at 92.71 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "47633f3d-2894-447e-881d-80fc4715a512")
+		(property "Reference" "Q41"
+			(at 98.298 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MMBT3904"
+			(at 102.108 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 92.71 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 92.71 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4cbaf22a-0b9c-402d-8020-15ac60732a7a")
+		)
+		(pin "2"
+			(uuid "9143c460-39d1-4d67-9e5e-281736a724d9")
+		)
+		(pin "3"
+			(uuid "90204a47-2e60-44ae-a43b-d6bfe45a503d")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "Q41")
 					(unit 1)
 				)
 			)
@@ -3505,7 +5190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b1f3d06-c8a5-4e01-8f3f-90b38dd7c8de")
-		(property "Reference" "R6"
+		(property "Reference" "R16"
 			(at 87.63 53.086 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3567,84 +5252,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 91.44 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4d3afa6c-0031-4aad-a6c7-d96a6a1992e4")
-		(property "Reference" "#PWR011"
-			(at 91.44 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 91.44 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c45c5db-b80e-44b6-8abf-57d79e3de87b")
-		)
-		(instances
-			(project "RF Indicator LED"
-				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "#PWR011")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -3652,7 +5260,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 34.29 45.72 90)
+		(at 36.83 45.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3661,8 +5269,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6814bd27-2630-4d8c-bbfa-323753c2c18f")
-		(property "Reference" "C2"
-			(at 34.29 40.386 90)
+		(property "Reference" "C12"
+			(at 36.83 40.386 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3672,7 +5280,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 34.29 42.926 90)
+			(at 36.83 42.926 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3682,7 +5290,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 34.29 45.72 0)
+			(at 36.83 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3693,7 +5301,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 45.72 0)
+			(at 36.83 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3704,7 +5312,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 44.45 45.72 0)
+			(at 46.99 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3723,7 +5331,84 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "C2")
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 80.01 180.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "6f2768be-e7bd-416b-b0c9-6372c9941b21")
+		(property "Reference" "R43"
+			(at 80.01 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7 kΩ"
+			(at 80.01 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 180.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 80.01 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "302c8595-96d4-4a1c-b8bc-d1d24fb8153e")
+		)
+		(pin "2"
+			(uuid "fcd35fa8-45c9-4e39-a0d5-2ce96de46b02")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -3740,7 +5425,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f7201e2-c64e-4924-a357-37bf31373da0")
-		(property "Reference" "D1"
+		(property "Reference" "D11"
 			(at 67.564 40.386 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3802,7 +5487,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "D1")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -3818,7 +5503,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7740e09a-2fc6-471b-b5c7-15f69dee41e9")
 		(property "Reference" "#PWR07"
 			(at 97.79 96.52 0)
@@ -3832,7 +5516,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 97.79 95.25 0)
+			(at 97.79 94.488 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3888,7 +5572,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3904")
-		(at 82.55 121.92 0)
+		(at 223.52 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3897,8 +5581,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7914579d-11ad-4e04-be78-189705281f78")
-		(property "Reference" "Q1"
-			(at 86.868 120.65 0)
+		(property "Reference" "Q21"
+			(at 227.838 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3909,7 +5593,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 86.868 123.19 0)
+			(at 227.838 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3920,7 +5604,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 87.63 123.825 0)
+			(at 228.6 146.685 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3933,7 +5617,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
-			(at 82.55 121.92 0)
+			(at 223.52 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3945,7 +5629,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
-			(at 82.55 121.92 0)
+			(at 223.52 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3956,7 +5640,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 82.55 121.92 0)
+			(at 223.52 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3967,7 +5651,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 82.55 121.92 0)
+			(at 223.52 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3989,7 +5673,84 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "Q1")
+					(reference "Q21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 62.23 187.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "7cab13b3-29ba-481e-94c3-3726444ae8a4")
+		(property "Reference" "D42"
+			(at 58.674 186.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 55.626 189.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e24d175c-d085-4d47-99c0-65f0d93061cb")
+		)
+		(pin "2"
+			(uuid "ca88cca7-3a61-4f41-bd01-d5bc73288c37")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "D42")
 					(unit 1)
 				)
 			)
@@ -4006,7 +5767,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83778b40-6b36-420b-9ee7-b37feb6684ed")
-		(property "Reference" "U1"
+		(property "Reference" "U11"
 			(at 126.492 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4078,7 +5839,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "U1")
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -4095,7 +5856,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "875cecfd-e9e2-4fad-a29b-a9cdd8c4ddcc")
-		(property "Reference" "C1"
+		(property "Reference" "C11"
 			(at 127 28.956 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4157,7 +5918,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "C1")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -4174,7 +5935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "889ccb07-0df3-4970-a4f6-98760d272f84")
-		(property "Reference" "D3"
+		(property "Reference" "D13"
 			(at 87.63 78.486 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4258,7 +6019,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "D3")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -4344,7 +6105,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 80.01 134.62 90)
+		(at 209.55 152.4 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4353,8 +6114,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8cf1019f-ac63-44a3-9429-afbc15cffac1")
-		(property "Reference" "C5"
-			(at 80.01 129.286 90)
+		(property "Reference" "C21"
+			(at 205.994 151.384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4364,7 +6125,7 @@
 			)
 		)
 		(property "Value" "10 nF"
-			(at 80.01 131.826 90)
+			(at 204.47 153.924 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4374,7 +6135,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 80.01 134.62 0)
+			(at 209.55 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4385,7 +6146,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 134.62 0)
+			(at 209.55 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4396,7 +6157,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 90.17 134.62 0)
+			(at 209.55 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4415,7 +6176,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "C5")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -4432,7 +6193,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90341f4b-cb5b-4d88-b734-23eabbf6834d")
-		(property "Reference" "C3"
+		(property "Reference" "C13"
 			(at 86.36 65.786 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4494,25 +6255,25 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "C3")
+					(reference "C13")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 95.25 116.84 0)
+		(lib_id "Device:C_Small")
+		(at 107.95 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "b1a2150a-0b80-4079-856a-b0ed0b1cc880")
-		(property "Reference" "D4"
-			(at 93.726 111.506 0)
+		(uuid "93fe79b4-faf3-443f-82b9-7efc4813a43c")
+		(property "Reference" "C32"
+			(at 114.3 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4521,8 +6282,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 93.726 114.046 0)
+		(property "Value" "100 nF"
+			(at 114.3 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4531,8 +6292,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
-			(at 95.25 116.84 0)
+		(property "Footprint" ""
+			(at 107.95 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4543,7 +6304,388 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 116.84 0)
+			(at 107.95 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 107.95 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a98b696e-4f39-48cc-9e6e-3e56a8519618")
+		)
+		(pin "1"
+			(uuid "dfbdaaa4-8c4c-4f20-9ec7-7b9e75cd8cf5")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 115.57 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "941d9b88-452a-41e7-9309-1af706d03e82")
+		(property "Reference" "#PWR022"
+			(at 115.57 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 115.57 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 115.57 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5cf5f1c-cf01-4c4a-a7a7-9e207d098c83")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 78.74 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "944f2114-fb86-4837-8195-f79d81938f3f")
+		(property "Reference" "R33"
+			(at 78.74 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 78.74 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 78.74 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30228dc5-523e-4b9d-992d-e0433a5891de")
+		)
+		(pin "2"
+			(uuid "e048364c-4e7e-4cce-af22-55eaf311b7bb")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 69.85 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "9806144b-1a37-4d77-8271-d19dfcb0d2e1")
+		(property "Reference" "#PWR019"
+			(at 69.85 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2570e65-1c1a-4713-8385-6fd07f26e51b")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "9853ea9f-6dbe-4250-8f38-cf3f0b16463b")
+		(property "Reference" "#PWR021"
+			(at 109.22 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d38668e-faa9-4b91-a430-abc240ed891a")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 236.22 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1a2150a-0b80-4079-856a-b0ed0b1cc880")
+		(property "Reference" "D21"
+			(at 234.696 131.826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 234.696 134.366 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+			(at 236.22 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4554,7 +6696,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 95.25 116.84 0)
+			(at 236.22 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4565,7 +6707,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 95.25 116.84 0)
+			(at 236.22 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4584,7 +6726,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "D4")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -4601,7 +6743,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2a94b8d-8007-4933-905c-93a67ce4b53f")
-		(property "Reference" "D2"
+		(property "Reference" "D12"
 			(at 152.4 42.926 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +6816,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "D2")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -4691,7 +6833,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b569d4b3-0293-45f6-a79f-bdc53dfbabd9")
-		(property "Reference" "R5"
+		(property "Reference" "R15"
 			(at 58.42 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4755,7 +6897,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "R5")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -4772,7 +6914,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5ee3221-697d-4be7-8dcc-07548c081aea")
-		(property "Reference" "R1"
+		(property "Reference" "R11"
 			(at 87.63 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4834,7 +6976,159 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "R1")
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 99.06 119.38 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b823f3df-72f3-49a1-b487-b6772a090b80")
+		(property "Reference" "R31"
+			(at 99.06 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10 kΩ"
+			(at 99.06 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 119.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dbd85fe5-f5e4-44e4-9331-47e6ec923f26")
+		)
+		(pin "1"
+			(uuid "b690ca7f-3cb6-4647-9e44-2ab8cf384244")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 107.95 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ba76460f-db43-4b3e-b28a-6e4e52e6784e")
+		(property "Reference" "#PWR015"
+			(at 107.95 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 107.95 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 107.95 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6258b2e6-3e54-425d-8c23-1cd7b6019a2a")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -4995,6 +7289,158 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 62.23 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "d1c7741a-9729-4505-ac45-b7c9fbc30e95")
+		(property "Reference" "#PWR018"
+			(at 62.23 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 62.23 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83547747-22dd-4599-88b2-d6ab0fb8098a")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 209.55 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2206b85-507c-4d13-bf1b-bf12c43df1b7")
+		(property "Reference" "#PWR011"
+			(at 209.55 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 209.55 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 209.55 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d47185d-90d1-432d-8691-2846da1d22a4")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 107.95 34.29 90)
 		(unit 1)
@@ -5005,7 +7451,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6a8ae5f-63b8-46ac-b416-3a81c99f635a")
-		(property "Reference" "R2"
+		(property "Reference" "R12"
 			(at 107.95 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5067,7 +7513,7 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "R2")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -5075,7 +7521,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54S")
-		(at 57.15 121.92 0)
+		(at 198.12 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5084,8 +7530,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0433082-084b-407e-a168-2d7ed1464f90")
-		(property "Reference" "D5"
-			(at 57.15 116.84 0)
+		(property "Reference" "D22"
+			(at 198.12 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5095,7 +7541,7 @@
 			)
 		)
 		(property "Value" "BAT54S"
-			(at 57.15 119.38 0)
+			(at 198.12 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5105,7 +7551,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 59.055 118.745 0)
+			(at 200.025 141.605 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5117,7 +7563,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
-			(at 54.102 121.92 0)
+			(at 195.072 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5128,7 +7574,7 @@
 			)
 		)
 		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
-			(at 57.15 121.92 0)
+			(at 198.12 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5150,7 +7596,84 @@
 		(instances
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
-					(reference "D5")
+					(reference "D22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 44.45 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e7b629c5-30e1-4726-9c55-4ccb7edccac2")
+		(property "Reference" "R32"
+			(at 44.45 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100 Ω"
+			(at 44.45 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54670298-4ca6-40cc-b457-7774316e9237")
+		)
+		(pin "2"
+			(uuid "468e2aac-5c6d-4170-bfd7-53883ace616b")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -5228,6 +7751,315 @@
 			(project "RF Indicator LED"
 				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 69.85 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f2d703a1-c919-4f9b-916f-fd0be89c1490")
+		(property "Reference" "R44"
+			(at 73.406 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2 MΩ"
+			(at 75.184 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63ea03de-c30d-460b-9048-a45df7d51f7b")
+		)
+		(pin "2"
+			(uuid "316f5c9d-28fa-43ca-a559-00a665d195ab")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 114.3 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f41f57e4-bf69-4624-a4e7-e7b0179dfb34")
+		(property "Reference" "#PWR016"
+			(at 114.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 114.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 114.3 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18b7025c-3cb1-4990-8669-96bdb7f06d2a")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 68.58 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f5bcda3f-22d3-4a51-9333-9cdd5fb67779")
+		(property "Reference" "R34"
+			(at 72.136 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100 kΩ"
+			(at 73.914 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e786d2c8-b515-43d0-a0c3-593fd7d344b9")
+		)
+		(pin "2"
+			(uuid "6eeeb278-365a-4ff8-a001-f7ecbb408b70")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 54.61 132.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f67bb719-e829-4edf-8ad0-6a22ad188854")
+		(property "Reference" "C31"
+			(at 54.61 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100 nF"
+			(at 54.61 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 54.61 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "588a281d-27b7-45e0-bf9c-fd908f767398")
+		)
+		(pin "1"
+			(uuid "59c06e52-1060-4559-b6cd-470a515bd66e")
+		)
+		(instances
+			(project "RF Indicator LED"
+				(path "/948c5605-f9a7-4f11-86eb-ad324b7a55f8"
+					(reference "C31")
 					(unit 1)
 				)
 			)

@@ -22,7 +22,7 @@ Connect one clock source at a time, with a common ground for the source, supplie
 
 A1 and A2 share the clock input. B1 and B2 connect directly together, with no output resistors. DIR is tied to +3.3 V for A-to-B translation. R1 pulls the input low when it is undriven. C1 bypasses the 3.3 V supply, C2/C3 bypass the 5 V supply, and C4 blocks DC at the output.
 
-The indicator samples `RF_RAW` on the U1 side of C4, through R2 (220 ohms) and C5 (10 nF). D1 is a BAT54S detector, Q1 is an MMBT3904, and D2 is the LED fed from +3.3 V through R4 (680 ohms). R3 is 1 Mohm, and C6 is 10 nF. C6 sits beside D1, with a 1.46 mm cathode connection and a nearby ground via. It stores rectified charge for Q1, while R3 provides a discharge path. The passive and LED footprints are 0603; D1 and Q1 use SOT-23. The detector loads U1's output stage. See the [input-loading study](INPUT-LOADING.md) for the R2 trade-off; its effect on RF output and total supply current is unmeasured and not included in the comparison model.
+The indicator samples `RF_RAW` on the U1 side of C4, through R2 (220 ohms) and C5 (10 nF). D1 is a BAT54S detector, Q1 is an MMBT3904, and D2 is the LED fed from +3.3 V through R4 (680 ohms). R3 is 1 Mohm, and C6 is 10 nF. C6 sits beside D1, with a 1.46 mm cathode connection and a nearby ground via. It stores rectified charge for Q1, while R3 provides a discharge path. The passive an. d LED footprints are 0603; D1 and Q1 use SOT-23. The detector loads U1's output stage. See the [input-loading study](INPUT-LOADING.md) for the R2 trade-off; its effect on RF output and total supply current is unmeasured and not included in the comparison model.
 
 [TI's datasheet](https://www.ti.com/lit/ds/symlink/sn74lvc2t45.pdf) allows tying two outputs together for stronger drive. The device's electrical and thermal limits apply. Output current sharing and RF power across the target range are unmeasured on this board.
 
@@ -67,6 +67,8 @@ Edit the project file externally with the KiCad editors and the project closed. 
 ## Research and limitations
 
 The [30 m transmitter/filter study](30M-TRANSMITTER.md) connects the board’s behavioral circuit model directly to the five-element L-first filter and the original seven-element C-first filter at 10.1401 MHz. The nominal L-first case predicts 65.5 mW into 50 ohms and a third harmonic near −76 dBc. Coil Q and line-length sensitivities and finer-timestep checks are included. The C-first comparison demands substantially higher modeled output current. Neither case establishes physical performance, safe current, or emissions compliance.
+
+The [fixed 5 V ACT244 carrier study](ACT244-CARRIER-STUDY.md) models one octal buffer, individual output resistors, and a fixed carrier transformer driving the existing L-first mezzanines. The nominal HF cases deliver about 105–107 mW. Supply, filter loss, output skew, open-load current, and VHF switching dissipation limit the claim.
 
 The [single-chip THS3491 amplifier study](THS3491-STUDY.md) evaluates a separate gain-of-five PA driven by this board, with input and output low-pass filters, supply current, and thermal estimates. Its nominal half-voltage divider predicts about 231–247 mW at the filtered load; the higher-drive divider predicts about 331–356 mW. It does not establish 500 mW across the full range. The PA is absent from the schematic, PCB, and BOM.
 

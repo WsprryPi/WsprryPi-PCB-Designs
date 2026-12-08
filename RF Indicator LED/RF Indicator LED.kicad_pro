@@ -300,7 +300,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 0,
+    "annotate_start_num": 40,
     "annotation": {
       "method": 0,
       "sort_order": 1
@@ -429,7 +429,7 @@
         "uuid": "948c5605-f9a7-4f11-86eb-ad324b7a55f8"
       }
     ],
-    "used_designators": "U1,Q1,#PWR1-12,D1-7,C1-5,R1-9",
+    "used_designators": "U1,U11,Q1,Q21,Q31-32,Q41,#PWR1-12,#PWR16-22,D1-7,D11-13,D21-22,D31-34,D41-42,C1-5,C11-13,C21-22,C31-34,C41-42,R1-9,R11-16,R21-23,R31-38,R41-44",
     "variants": []
   },
   "sheets": [
