@@ -1,6 +1,0 @@
-#VRML V2.0 utf8
-# Project package approximation from Comchip QW-G0034, cathode stripe at -X.
-Transform { translation 0.000000 0 0.064961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.14 0.14 0.14 } } geometry Box { size 0.244094 0.125984 0.110236 } } ] }
-Transform { translation -0.078740 0 0.007874 children [ Shape { appearance Appearance { material Material { diffuseColor 0.8 0.65 0.28 } } geometry Box { size 0.055118 0.094488 0.015748 } } ] }
-Transform { translation 0.078740 0 0.007874 children [ Shape { appearance Appearance { material Material { diffuseColor 0.8 0.65 0.28 } } geometry Box { size 0.055118 0.094488 0.015748 } } ] }
-Transform { translation -0.082677 0 0.120472 children [ Shape { appearance Appearance { material Material { diffuseColor 0.8 0.8 0.8 } } geometry Box { size 0.021654 0.122047 0.001181 } } ] }

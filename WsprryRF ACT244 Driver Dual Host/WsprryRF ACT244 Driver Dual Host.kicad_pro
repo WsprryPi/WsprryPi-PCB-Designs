@@ -498,10 +498,10 @@
   },
   "libraries": {
     "pinned_footprint_libs": [
-      "ACT244_RF_Dual_Host"
+      "WsprryRF_ACT244_Driver_Dual_Host"
     ],
     "pinned_symbol_libs": [
-      "ACT244_RF_Dual_Host"
+      "WsprryRF_ACT244_Driver_Dual_Host"
     ]
   },
   "meta": {
@@ -554,7 +554,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "BOM.csv",
+    "bom_export_filename": "production/BOM.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",

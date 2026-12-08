@@ -130,7 +130,7 @@
 			(mirror no)
 			(drillshape 1)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "production/")
 		)
 	)
 	(property "PROJECT_COMPANY" "Lee Bussy [AA0NT]")
@@ -138,7 +138,7 @@
 	(property "PROJECT_REVISION" "0.0.1")
 	(property "PROJECT_STATUS" "2200 m through 6 m | 100 mW nominal design target")
 	(property "PROJECT_TITLE" "WsprryRF ACT244 Driver Dual Host")
-	(footprint "ACT244_RF_Dual_Host:Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm"
 		(layer "F.Cu")
 		(uuid "0d4378d1-0001-495c-ab9d-151255515dde")
 		(at 111.21 89.009061 -90)
@@ -859,7 +859,7 @@
 			(uuid "2ab82f8c-7d1b-4a3a-b93e-3669e7398235")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -871,7 +871,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0402_1005Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4e8aeb51-61c0-4fb3-b596-aac29a88268c")
 		(at 111.535 94.069061 -90)
@@ -1079,7 +1079,7 @@
 			(uuid "0d8ce944-e9a9-478a-a86c-82f088a4c78b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1091,7 +1091,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:LED_XL1606_SideView"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:LED_XL1606_SideView"
 		(layer "F.Cu")
 		(uuid "50f01ec0-c772-46af-8cd2-b64454f1a814")
 		(at 107.78 70.9775)
@@ -1304,7 +1304,7 @@
 			(uuid "b0101bef-bcc9-400b-8fdc-6620912e1fdc")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/LED_XL1606_SideView.wrl"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/LED_XL1606_SideView.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1316,7 +1316,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:BN43_1502_4Lead"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:BN43_1502_4Lead"
 		(layer "F.Cu")
 		(uuid "51d300f4-750b-4a60-8672-e92aff7851a3")
 		(at 131.9 88.249061 90)
@@ -1571,7 +1571,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/Transformer_BN43-1502_Flat_4Lead.wrl"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/Transformer_BN43-1502_Flat_4Lead.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1583,7 +1583,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:C_0402_1005Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "5c9a87c9-5a9d-48b7-affa-fe2eec50f665")
 		(at 120.49 89.639061 180)
@@ -1789,7 +1789,7 @@
 			(uuid "00678edb-6fc0-4bbd-b449-81f967348d6d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1801,7 +1801,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0402_1005Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7a388a3c-d9ff-4470-946e-371641576966")
 		(at 111.535 83.949061 90)
@@ -2009,7 +2009,7 @@
 			(uuid "d8653a59-f89c-4623-bf2d-31a7551ca3f1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2021,7 +2021,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0603_1608Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "7bd0421f-e731-4968-a395-9dd039b6d545")
 		(at 106.982064 89.834061 -90)
@@ -2251,7 +2251,7 @@
 			(uuid "93d79d13-eb64-468f-bc60-7642b18d26d5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2263,7 +2263,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0805_2012Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "8296c044-de9a-4571-be30-36e2582bc5f0")
 		(at 110.91 71.205 180)
@@ -2447,7 +2447,7 @@
 			(uuid "2b32c3ee-d26e-4206-a157-c63ced4bc510")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2459,7 +2459,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0402_1005Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8c0964e4-7f26-4c70-87c1-0aa1b3114211")
 		(at 108.935 94.069061 -90)
@@ -2667,7 +2667,7 @@
 			(uuid "a2b61f0c-5e7f-4b68-a0a3-c9a5cc6f4370")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2679,7 +2679,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0603_1608Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "99fc7f68-c08c-4fbb-a522-5a0293c135cf")
 		(at 117.86 86.47 180)
@@ -2887,7 +2887,7 @@
 			(uuid "9d79857e-9787-4ec1-a898-b7fccadfffeb")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2899,7 +2899,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0402_1005Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9a3b7897-539b-4b5d-a531-b29b0f0def4d")
 		(at 110.235 83.949061 90)
@@ -3107,7 +3107,7 @@
 			(uuid "cb8e689b-5a73-406e-8c1b-e884219e3315")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3119,7 +3119,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0402_1005Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9da0cfdb-c134-4e31-aa4f-34fe327905f7")
 		(at 112.835 94.069061 -90)
@@ -3327,7 +3327,7 @@
 			(uuid "eec794b1-5027-4cd8-88bc-0bcc2fc81228")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3339,7 +3339,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:C_0603_1608Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "aad673aa-4ecd-463b-ad95-977faabbd3ab")
 		(at 115.55 87.589061 90)
@@ -3581,7 +3581,7 @@
 			(uuid "2ba75e8b-e58c-4513-bac9-bcfa7ec94dc0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3593,7 +3593,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:C_0402_1005Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "aecb512b-f1aa-4aac-8d6c-5d9790960c0f")
 		(at 120.49 90.559061 180)
@@ -3799,7 +3799,7 @@
 			(uuid "19c01ab2-3ef6-4ddb-9651-ec00d5e35443")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/C_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3811,7 +3811,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:C_0603_1608Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b24386ab-2744-4f11-9a45-1b8e27b2b293")
 		(at 119.88 88.449061)
@@ -4065,7 +4065,7 @@
 			(uuid "1faa85fe-cf9c-4536-a54e-8b76b64873c1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4077,7 +4077,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:C_0603_1608Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b5f77331-35e7-42ce-bff2-99a77bedbca0")
 		(at 115.55 91.134061 90)
@@ -4319,7 +4319,7 @@
 			(uuid "76005e29-74b7-47c5-abfb-87f6b7bc66fe")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/C_0603_1608Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4331,7 +4331,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:SW_Push_SKRTLBE010"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:SW_Push_SKRTLBE010"
 		(layer "F.Cu")
 		(uuid "b8a99ee8-985e-43df-b2d5-845ce007d358")
 		(at 162.985 78.85 90)
@@ -4731,7 +4731,7 @@
 			(uuid "3d92043d-c7e9-4f31-bdf9-f58a64325581")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/SKRTLBE010.wrl"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/SKRTLBE010.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4743,7 +4743,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0402_1005Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b8b39e42-04a7-4d56-a4bd-edf779050877")
 		(at 110.235 94.069061 -90)
@@ -4951,7 +4951,7 @@
 			(uuid "e03073e1-cd52-460a-a5b2-ae4a26dd4e58")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4963,7 +4963,7 @@
 			)
 		)
 	)
-	(footprint "pico-wattmeter:Raspberry_Pi_Pico_2W_Header"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:Raspberry_Pi_Pico_2W_Header"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "ccc2f825-4778-4a64-9d53-4aa18040cdbc")
@@ -5719,7 +5719,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/pico-shield.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
 			(offset
 				(xyz -9.78 24.14 0)
 			)
@@ -5730,7 +5730,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/pico-shield.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
 			(offset
 				(xyz 8 -24.12 0)
 			)
@@ -5742,7 +5742,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 		(layer "F.Cu")
 		(uuid "d4b76590-6f7f-4992-babb-488c3f809909")
 		(at 144.953611 88.52 90)
@@ -6166,7 +6166,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6178,7 +6178,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0402_1005Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "eb6835e3-c9ef-44f6-bab9-9178dd1c5582")
 		(at 112.835 83.949061 90)
@@ -6386,7 +6386,7 @@
 			(uuid "8395c000-88fb-4ffd-9576-ff7da16a5335")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6398,7 +6398,7 @@
 			)
 		)
 	)
-	(footprint "ACT244_RF_Dual_Host:R_0402_1005Metric"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f5c0270b-a8c7-4f69-9cd5-3328e6900d84")
 		(at 108.935 83.949061 90)
@@ -6606,7 +6606,7 @@
 			(uuid "629abdd4-d43e-4a22-af5f-14fe4f748be8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/ACT244_RF_Dual_Host.3dshapes/R_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6618,7 +6618,7 @@
 			)
 		)
 	)
-	(footprint "zero-hat-template:Raspberry_Pi_Zero_HAT_Interface"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:Raspberry_Pi_Zero_HAT_Interface"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "fee22fe9-065f-4dae-90f5-398417a3d92f")
@@ -7384,7 +7384,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "zero-hat-template:Raspberry_Pi_HAT_2x20_Socket_3D"
+	(footprint "WsprryRF_ACT244_Driver_Dual_Host:Raspberry_Pi_HAT_2x20_Socket_3D"
 		(layer "B.Cu")
 		(uuid "a7c4d8e2-65a1-4f90-8b31-020000000001")
 		(at 156.63 74.77 90)
@@ -7445,7 +7445,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/zero-hat-template.3dshapes/PinSocket_2x20_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/libraries/WsprryRF_ACT244_Driver_Dual_Host.3dshapes/PinSocket_2x20_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
