@@ -1,6 +1,6 @@
 (version 1)
 
-(rule "Transformer primary and RF output traces to front ground pour"
+(rule "ACT244 output manifold traces to front ground pour"
     (layer "F.Cu")
-    (condition "A.Type == 'Zone' && A.NetName == 'GND' && (B.Type == 'Track' || B.Type == 'Arc') && (B.NetName == 'Net-(T31-PRI•)' || B.NetName == '/RF_OUT')")
+    (condition "A.Type == 'Zone' && A.NetName == 'GND' && (B.Type == 'Track' || B.Type == 'Arc') && (B.NetName == '/RF_RAW' || B.NetName == 'Net-(U21-1Y1)' || B.NetName == 'Net-(U21-1Y2)' || B.NetName == 'Net-(U21-1Y3)' || B.NetName == 'Net-(U21-1Y4)' || B.NetName == 'Net-(U21-2Y1)' || B.NetName == 'Net-(U21-2Y2)' || B.NetName == 'Net-(U21-2Y3)' || B.NetName == 'Net-(U21-2Y4)')")
     (constraint clearance (min 1.35mm)))
