@@ -26,8 +26,15 @@ Solder each lead to its own T31 pad.
 
 ## RF simulation
 
-The sweep at commit `ca5c04e` used the Pi 5 2 mA drive setting, a 120 µH, 2:3 transformer model, and a filtered 50 Ω load. All 1,056 cases across 71 frequencies on 14 bands passed. The highest peak pin current was 23.9463 mA on driver pin 3 at 28.1257 MHz. The lowest fundamental output was 100.6464 mW at 50.2942 MHz. The archived sweep used 36.5 Ω outputs, the switchback, and both shunt capacitors. The 33 Ω short-route variant was simulated separately for the 2200 m and 630 m highest-current cases and the 6 m lowest-power case. All three cleared 100 mW and stayed below 24 mA per pin. Hardware qualification remains open. [Test inputs and replay instructions](testing/README.md) · [Simulated board checksum](testing/results/board.sha256) · [Band summary](testing/results/band-extrema.csv) · [Per-case results](testing/results/cases.csv)
+The 33 Ω board at commit `a0d5520` passed all 1,056 simulated cases across 71 frequencies on 14 bands. The sweep used Pi 5 GPIO drive at 2 mA, a 120 µH, 2:3 transformer model, and a filtered 50 Ω load. Hardware qualification remains open. [Full sweep results, including all eight pin currents](testing/results/full-sweep-a0d5520.csv)
+
+| Worst case | Band and frequency | Simulated result | Margin |
+| --- | --- | ---: | ---: |
+| Lowest filtered fundamental power | 6 m, 50.2943 MHz | 105.890 mW | 5.890 mW above 100 mW |
+| Highest peak ACT244 pin current | 2200 m, 137.5 kHz, pin 18 | 23.657 mA | 0.343 mA below 24 mA |
+
+The archived sweep at `ca5c04e` used 36.5 Ω outputs, the switchback, and both shunt capacitors. [Archived sweep and replay instructions](testing/README.md#archived-sweep)
 
 ### Pi 5 and Pico 2 W drive comparison
 
-On **6 m, 10 m, and 12 m**, the drive comparison used each band’s lowest-power and highest-current cases from the Pi 5 baseline sweep, plus two additional high-current case IDs on 10 m (eight RF case IDs total). Raising host GPIO drive from **2 mA to 12 mA** increased peak ACT244 output-pin current by **0.180%** and decreased minimum filtered output power by **0.013%**, averaging the percentage changes equally across the two hosts and three bands. The closest case was Pico 2 W at 12 mA on 10 m, with **23.990 mA** on pin 3 against the 24 mA model limit. [Case selection, per-host averages, and clock checks](testing/README.md#host-drive-comparison)
+On **6 m, 10 m, and 12 m**, the drive comparison used each band’s lowest-power and highest-current cases from the archived Pi 5 baseline sweep, plus two additional high-current case IDs on 10 m (eight RF case IDs total). Raising host GPIO drive from **2 mA to 12 mA** increased peak ACT244 output-pin current by **0.180%** and decreased minimum filtered output power by **0.013%**, averaging the percentage changes equally across the two hosts and three bands. The closest case was Pico 2 W at 12 mA on 10 m, with **23.990 mA** on pin 3 against the 24 mA model limit. [Case selection, per-host averages, and clock checks](testing/README.md#host-drive-comparison)

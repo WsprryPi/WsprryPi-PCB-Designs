@@ -1,6 +1,16 @@
 # Dual Host testing
 
-`results/erc.rpt` and `results/drc.rpt` record the KiCad checks on the consolidated project. The RF results, simulated-board checksum, and 1,056 archived ngspice decks describe the earlier board at commit `ca5c04e`. The case identifier in each results row names its archived deck. Two cases used smaller transient timesteps, recorded in `timestep-factors.json`.
+`results/erc.rpt` and `results/drc.rpt` record the KiCad checks on the consolidated project.
+
+## Full sweep at `a0d5520`
+
+The [full sweep CSV](results/full-sweep-a0d5520.csv) records filtered fundamental power into 50 Ω and peak absolute current for each of the eight ACT244 output pins. All 1,056 Pi 5 2 mA cases passed. Minimum power was 105.890 mW at 50.2943 MHz on 6 m. Maximum pin current was 23.657 mA on pin 18 at 137.5 kHz on 2200 m.
+
+The case IDs match the archived sweep for comparison. This run used the copper geometry at `a0d5520`, 33 Ω outputs, and C32 and C33 removed. The simulated PCB SHA-256 was `21ddb64d89053f55ac6769347b305c7301749c40a6c598467b18ca60b4db707f`.
+
+## Archived sweep
+
+The [original RF results](results/cases.csv), [board checksum](results/board.sha256), and 1,056 archived ngspice decks describe the earlier board at commit `ca5c04e`. The case identifier in each results row names its archived deck. Two cases used smaller transient timesteps, recorded in `timestep-factors.json`.
 
 To replay a case, use Python 3, NumPy 2 or newer, and a shared ngspice library. The script can use KiCad’s bundled library on macOS. Set `NGSPICE_LIBRARY` to select another installation. From the project directory, run the following command with the desired case ID. It prints simulated and recorded filtered power and all eight peak output currents.
 
