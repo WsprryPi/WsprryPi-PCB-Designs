@@ -1,6 +1,6 @@
 # WsprryRF ACT244 Driver Dual Host
 
-This Pi/Pico carrier uses a 5 V ACT244 driver (U21), 36.5 Ω at each of its eight outputs (R23–R30), 9 pF at C32, and 10 pF at C33. The host TX LED D41 connects through R41 (270 Ω, LCSC C17590), and S41 is the active-low button. Pico header U12 pin 33 (AGND) connects to GND.
+This Pi/Pico carrier uses a 5 V ACT244 driver (U21), 33 Ω at each of its eight outputs (R23–R30), and a 4.435 mm long, 0.65 mm wide front-copper trace from C31 pad 2 to T31 pad 2. The host TX LED D41 connects through R41 (270 Ω, LCSC C17590), and S41 is the active-low button. Pico header U12 pin 33 (AGND) connects to GND.
 
 The [project-local KiCad library](libraries/README.md) contains the symbols, footprints, and models for this board. Manufacturing drawings, plots, and KiCad BOM exports belong in `production/`. Run `python3 production/export_jlcpcb_cpl.py` to write the current top-side placement file to `jlcpcb/production_files/CPL.csv`.
 
@@ -26,7 +26,7 @@ Solder each lead to its own T31 pad.
 
 ## RF simulation
 
-The sweep at commit `ca5c04e` used the Pi 5 2 mA drive setting, a 120 µH, 2:3 transformer model, and a filtered 50 Ω load. All 1,056 cases across 71 frequencies on 14 bands passed. The highest peak pin current was 23.9463 mA on driver pin 3 at 28.1257 MHz. The lowest fundamental output was 100.6464 mW at 50.2942 MHz. The sweep predates the host-control wiring changes and reannotation. Hardware qualification remains open. [Test inputs and replay instructions](testing/README.md) · [Simulated board checksum](testing/results/board.sha256) · [Band summary](testing/results/band-extrema.csv) · [Per-case results](testing/results/cases.csv)
+The sweep at commit `ca5c04e` used the Pi 5 2 mA drive setting, a 120 µH, 2:3 transformer model, and a filtered 50 Ω load. All 1,056 cases across 71 frequencies on 14 bands passed. The highest peak pin current was 23.9463 mA on driver pin 3 at 28.1257 MHz. The lowest fundamental output was 100.6464 mW at 50.2942 MHz. The archived sweep used 36.5 Ω outputs, the switchback, and both shunt capacitors. The 33 Ω short-route variant was simulated separately for the 2200 m and 630 m highest-current cases and the 6 m lowest-power case. All three cleared 100 mW and stayed below 24 mA per pin. Hardware qualification remains open. [Test inputs and replay instructions](testing/README.md) · [Simulated board checksum](testing/results/board.sha256) · [Band summary](testing/results/band-extrema.csv) · [Per-case results](testing/results/cases.csv)
 
 ### Pi 5 and Pico 2 W drive comparison
 

@@ -2286,7 +2286,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0736R5L"
+		(symbol "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0733RL"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2308,7 +2308,7 @@
 					)
 				)
 			)
-			(property "Value" "36.5 Ω"
+			(property "Value" "33 Ω"
 				(at -2.54 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2329,7 +2329,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0736R5L/C477716"
+			(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0733RL/C138002"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2340,7 +2340,7 @@
 					)
 				)
 			)
-			(property "Description" "36.5 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+			(property "Description" "33 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2362,7 +2362,7 @@
 					)
 				)
 			)
-			(property "LCSC Part #" "C477716"
+			(property "LCSC Part #" "C138002"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2373,7 +2373,7 @@
 					)
 				)
 			)
-			(property "MPN" "RC0402FR-0736R5L"
+			(property "MPN" "RC0402FR-0733RL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2417,7 +2417,7 @@
 					)
 				)
 			)
-			(symbol "RC0402FR-0736R5L_0_1"
+			(symbol "RC0402FR-0733RL_0_1"
 				(polyline
 					(pts
 						(xy 0 2.286) (xy 0 2.54)
@@ -2479,7 +2479,7 @@
 					)
 				)
 			)
-			(symbol "RC0402FR-0736R5L_1_1"
+			(symbol "RC0402FR-0733RL_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -5309,12 +5309,6 @@
 		(uuid "22a34152-e039-4578-a26e-fa37b54bc2ee")
 	)
 	(junction
-		(at 184.15 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "28b1936f-dcdb-4490-ae48-2715b5cddb9c")
-	)
-	(junction
 		(at 58.42 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5337,12 +5331,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f291a22-1c82-4c61-af44-1302abb05e39")
-	)
-	(junction
-		(at 173.99 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7c60ec54-b78e-4dda-bf50-daa0c278c2dd")
 	)
 	(junction
 		(at 101.6 172.72)
@@ -5780,16 +5768,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 106.68) (xy 184.15 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2498621e-1ddd-42c0-bd6b-a2f40d739612")
-	)
-	(wire
-		(pts
 			(xy 101.6 170.18) (xy 101.6 172.72)
 		)
 		(stroke
@@ -5990,16 +5968,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 99.06) (xy 173.99 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f134352-d07a-4445-9883-15ec71aba3ca")
-	)
-	(wire
-		(pts
 			(xy 193.04 106.68) (xy 191.77 106.68)
 		)
 		(stroke
@@ -6017,16 +5985,6 @@
 			(type default)
 		)
 		(uuid "7176ee1c-6a66-49f0-a9f3-c4fcf8bf5dcf")
-	)
-	(wire
-		(pts
-			(xy 173.99 106.68) (xy 173.99 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "718ecf37-2f8f-470b-926a-01a8cb05dbce")
 	)
 	(wire
 		(pts
@@ -6100,7 +6058,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 99.06) (xy 184.15 99.06)
+			(xy 193.04 99.06) (xy 172.72 99.06)
 		)
 		(stroke
 			(width 0)
@@ -6220,16 +6178,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 99.06) (xy 173.99 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dac34ae-54ea-4b8c-a9db-fba937952e97")
-	)
-	(wire
-		(pts
 			(xy 101.6 170.18) (xy 93.98 170.18)
 		)
 		(stroke
@@ -6267,16 +6215,6 @@
 			(type default)
 		)
 		(uuid "917e7e27-dc83-4c54-973b-eb4799940d05")
-	)
-	(wire
-		(pts
-			(xy 184.15 99.06) (xy 173.99 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92da536c-f360-44a7-8148-c8cdd00e88f6")
 	)
 	(wire
 		(pts
@@ -6577,16 +6515,6 @@
 			(type default)
 		)
 		(uuid "ef720213-14a7-40f6-aa28-a68f34aa429b")
-	)
-	(wire
-		(pts
-			(xy 184.15 100.33) (xy 184.15 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f10f5496-9f00-4363-8e67-28fe311ab999")
 	)
 	(wire
 		(pts
@@ -6976,7 +6904,7 @@
 		)
 	)
 	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0736R5L")
+		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0733RL")
 		(at 90.17 170.18 90)
 		(unit 1)
 		(body_style 1)
@@ -6997,7 +6925,7 @@
 				)
 			)
 		)
-		(property "Value" "36.5 Ω"
+		(property "Value" "33 Ω"
 			(at 96.012 169.164 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7020,7 +6948,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0736R5L/C477716"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0733RL/C138002"
 			(at 90.17 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -7032,7 +6960,7 @@
 				)
 			)
 		)
-		(property "Description" "36.5 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+		(property "Description" "33 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
 			(at 90.17 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -7092,7 +7020,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0736R5L"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 90.17 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -7104,7 +7032,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C477716"
+		(property "LCSC Part #" "C138002"
 			(at 90.17 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -7620,172 +7548,6 @@
 		)
 	)
 	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:GND")
-		(at 184.15 106.68 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "20e65a94-187f-479e-b959-a2e894629af6")
-		(property "Reference" "#PWR012"
-			(at 184.15 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 184.15 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9a45a18-e017-487a-84f2-9e7347329a66")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver Dual Host"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:GND")
-		(at 173.99 106.68 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2e8b5fb0-5a0c-4b95-b5f7-1ab1ed8d7f2f")
-		(property "Reference" "#PWR06"
-			(at 173.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 173.99 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 173.99 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 173.99 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ba0b1cad-30b2-4fdc-81aa-c719efed2919")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver Dual Host"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:PWR_FLAG")
 		(at 83.82 120.65 90)
 		(unit 1)
@@ -8039,7 +7801,7 @@
 		)
 	)
 	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0736R5L")
+		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0733RL")
 		(at 90.17 154.94 90)
 		(unit 1)
 		(body_style 1)
@@ -8060,7 +7822,7 @@
 				)
 			)
 		)
-		(property "Value" "36.5 Ω"
+		(property "Value" "33 Ω"
 			(at 96.012 153.924 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8083,7 +7845,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0736R5L/C477716"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0733RL/C138002"
 			(at 90.17 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -8095,7 +7857,7 @@
 				)
 			)
 		)
-		(property "Description" "36.5 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+		(property "Description" "33 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
 			(at 90.17 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -8155,7 +7917,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0736R5L"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 90.17 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -8167,7 +7929,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C477716"
+		(property "LCSC Part #" "C138002"
 			(at 90.17 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -8189,138 +7951,6 @@
 			(project "WsprryRF ACT244 Driver Dual Host"
 				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
 					(reference "R23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:GJM1555C1H9R0WB01D")
-		(at 173.99 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "44ef00d9-a05e-4ad6-ac7d-2b82ed554264")
-		(property "Reference" "C32"
-			(at 177.038 102.108 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "9 pF"
-			(at 177.99 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "WsprryRF_ACT244_Driver_Dual_Host:C_0402_1005Metric"
-			(at 173.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/murata-electronics/GJM1555C1H9R0WB01D/2593199"
-			(at 173.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "9 pF ±0.05 pF, 50 V, C0G, high-Q"
-			(at 173.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Extended"
-			(at 173.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C3011675"
-			(at 173.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GJM1555C1H9R0WB01D"
-			(at 173.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 173.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "15cc43c1-cbb4-4cee-bd5a-929acc2de05a")
-		)
-		(pin "1"
-			(uuid "8406ab81-5ee3-48f5-8222-6b7424252293")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver Dual Host"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -8607,7 +8237,7 @@
 		)
 	)
 	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0736R5L")
+		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0733RL")
 		(at 90.17 165.1 90)
 		(unit 1)
 		(body_style 1)
@@ -8628,7 +8258,7 @@
 				)
 			)
 		)
-		(property "Value" "36.5 Ω"
+		(property "Value" "33 Ω"
 			(at 96.012 164.084 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8651,7 +8281,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0736R5L/C477716"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0733RL/C138002"
 			(at 90.17 165.1 90)
 			(hide yes)
 			(show_name no)
@@ -8663,7 +8293,7 @@
 				)
 			)
 		)
-		(property "Description" "36.5 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+		(property "Description" "33 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
 			(at 90.17 165.1 90)
 			(hide yes)
 			(show_name no)
@@ -8723,7 +8353,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0736R5L"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 90.17 165.1 90)
 			(hide yes)
 			(show_name no)
@@ -8735,7 +8365,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C477716"
+		(property "LCSC Part #" "C138002"
 			(at 90.17 165.1 90)
 			(hide yes)
 			(show_name no)
@@ -8869,7 +8499,7 @@
 		)
 	)
 	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0736R5L")
+		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0733RL")
 		(at 90.17 160.02 90)
 		(unit 1)
 		(body_style 1)
@@ -8890,7 +8520,7 @@
 				)
 			)
 		)
-		(property "Value" "36.5 Ω"
+		(property "Value" "33 Ω"
 			(at 96.012 159.004 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8913,7 +8543,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0736R5L/C477716"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0733RL/C138002"
 			(at 90.17 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -8925,7 +8555,7 @@
 				)
 			)
 		)
-		(property "Description" "36.5 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+		(property "Description" "33 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
 			(at 90.17 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -8985,7 +8615,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0736R5L"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 90.17 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -8997,7 +8627,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C477716"
+		(property "LCSC Part #" "C138002"
 			(at 90.17 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -9879,7 +9509,7 @@
 		)
 	)
 	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0736R5L")
+		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0733RL")
 		(at 90.17 162.56 90)
 		(unit 1)
 		(body_style 1)
@@ -9900,7 +9530,7 @@
 				)
 			)
 		)
-		(property "Value" "36.5 Ω"
+		(property "Value" "33 Ω"
 			(at 96.012 161.544 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9923,7 +9553,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0736R5L/C477716"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0733RL/C138002"
 			(at 90.17 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -9935,7 +9565,7 @@
 				)
 			)
 		)
-		(property "Description" "36.5 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+		(property "Description" "33 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
 			(at 90.17 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -9995,7 +9625,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0736R5L"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 90.17 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -10007,7 +9637,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C477716"
+		(property "LCSC Part #" "C138002"
 			(at 90.17 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -10399,7 +10029,7 @@
 		)
 	)
 	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0736R5L")
+		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0733RL")
 		(at 90.17 172.72 90)
 		(unit 1)
 		(body_style 1)
@@ -10420,7 +10050,7 @@
 				)
 			)
 		)
-		(property "Value" "36.5 Ω"
+		(property "Value" "33 Ω"
 			(at 96.012 171.704 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10443,7 +10073,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0736R5L/C477716"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0733RL/C138002"
 			(at 90.17 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -10455,7 +10085,7 @@
 				)
 			)
 		)
-		(property "Description" "36.5 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+		(property "Description" "33 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
 			(at 90.17 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -10515,7 +10145,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0736R5L"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 90.17 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -10527,7 +10157,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C477716"
+		(property "LCSC Part #" "C138002"
 			(at 90.17 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -10994,138 +10624,6 @@
 		)
 	)
 	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:GJM1555C1H100FB01D")
-		(at 184.15 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c848eca7-8c1f-437e-88ba-1e443ad0a020")
-		(property "Reference" "C33"
-			(at 187.198 102.108 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10 pF"
-			(at 188.214 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "WsprryRF_ACT244_Driver_Dual_Host:C_0402_1005Metric"
-			(at 184.15 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/murata-electronics/GJM1555C1H100FB01D/2592845"
-			(at 184.15 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 pF ±1%, 50 V, C0G, high-Q"
-			(at 184.15 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Extended"
-			(at 184.15 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C782046"
-			(at 184.15 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GJM1555C1H100FB01D"
-			(at 184.15 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 184.15 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "KiCad Font")
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0e5a64a3-08b2-4d23-afde-303e8a732bc2")
-		)
-		(pin "1"
-			(uuid "257340c2-c032-4a4b-822b-591677045286")
-		)
-		(instances
-			(project "WsprryRF ACT244 Driver Dual Host"
-				(path "/352defa3-d745-4ba9-87b4-4917a4a2b4c3"
-					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:0603WAF1002T5E")
 		(at 54.61 160.02 0)
 		(unit 1)
@@ -11450,7 +10948,7 @@
 		)
 	)
 	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0736R5L")
+		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0733RL")
 		(at 90.17 167.64 90)
 		(unit 1)
 		(body_style 1)
@@ -11471,7 +10969,7 @@
 				)
 			)
 		)
-		(property "Value" "36.5 Ω"
+		(property "Value" "33 Ω"
 			(at 96.012 166.624 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11494,7 +10992,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0736R5L/C477716"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0733RL/C138002"
 			(at 90.17 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -11506,7 +11004,7 @@
 				)
 			)
 		)
-		(property "Description" "36.5 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+		(property "Description" "33 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
 			(at 90.17 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -11566,7 +11064,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0736R5L"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 90.17 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -11578,7 +11076,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C477716"
+		(property "LCSC Part #" "C138002"
 			(at 90.17 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -11606,7 +11104,7 @@
 		)
 	)
 	(symbol
-		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0736R5L")
+		(lib_id "WsprryRF_ACT244_Driver_Dual_Host:RC0402FR-0733RL")
 		(at 90.17 157.48 90)
 		(unit 1)
 		(body_style 1)
@@ -11627,7 +11125,7 @@
 				)
 			)
 		)
-		(property "Value" "36.5 Ω"
+		(property "Value" "33 Ω"
 			(at 96.012 156.464 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11650,7 +11148,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0736R5L/C477716"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/YAGEO-RC0402FR0733RL/C138002"
 			(at 90.17 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -11662,7 +11160,7 @@
 				)
 			)
 		)
-		(property "Description" "36.5 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
+		(property "Description" "33 Ω ±1%, 62.5 mW, 0402 thick-film resistor"
 			(at 90.17 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -11722,7 +11220,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0736R5L"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 90.17 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -11734,7 +11232,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C477716"
+		(property "LCSC Part #" "C138002"
 			(at 90.17 157.48 90)
 			(hide yes)
 			(show_name no)

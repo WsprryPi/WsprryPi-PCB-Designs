@@ -1,6 +1,6 @@
 # WsprryRF_ACT244_Driver_Dual_Host
 
-The project symbol and footprint tables register this library through `${KIPRJMOD}`. It contains the 18 symbols, 13 footprints, and 12 distinct 3D models used by the saved design. The manifest identifies the source paths used before consolidation at commit `aeaf9e8`. H1 is a board-only underside socket model. The Pico footprint places two instances of its 1×20 socket model. [Asset manifest](MANIFEST.json) · [KiCad library license](KICAD-LIBRARY-LICENSE.md)
+The project symbol and footprint tables register this library through `${KIPRJMOD}`. It contains the original 18 symbols, 13 footprints, and 12 distinct 3D models, plus the 33 Ω resistor symbol used for R23–R30. The manifest identifies the source paths used before consolidation at commit `aeaf9e8`. H1 is a board-only underside socket model. The Pico footprint places two instances of its 1×20 socket model. [Asset manifest](MANIFEST.json) · [KiCad library license](KICAD-LIBRARY-LICENSE.md)
 
 U21 uses the Texas PW0020A TSSOP-20 land pattern and a 4.4 × 6.5 mm, 0.65 mm pitch model. D41 uses the XINGLIGHT side-view LED footprint with pad 1 cathode and pad 2 anode. T31 uses the project’s four-lead BN43-1502 footprint and binocular transformer model.
 
