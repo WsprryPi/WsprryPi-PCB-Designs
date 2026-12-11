@@ -6576,6 +6576,19 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f429123f-87e4-4d01-94b0-62be0dca9f38")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/badc9384-21d6-48ab-976c-b1ae37b80050")
 		(sheetname "/")
@@ -6825,7 +6838,33 @@
 				)
 			)
 		)
-		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
+		(property "FT Rotation Offset" "90"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ff44a25-049c-40d3-ac36-b4f2ce59efbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Position Offset" "0.75,0"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86785602-455c-4bec-9365-9acd5e10e285")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "U.FL_Hirose_U.FL-R-SMT-1_Vertical")
 		(path "/f13fdbc2-15e4-419c-ba0a-2b59cbe9009e")
 		(sheetname "/")
 		(sheetfile "Dual Host WSPR Transmitter.kicad_sch")

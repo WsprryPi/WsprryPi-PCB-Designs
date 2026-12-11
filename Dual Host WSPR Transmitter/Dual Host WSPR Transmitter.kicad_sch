@@ -2695,7 +2695,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "dual-host:Conn_Coaxial"
+		(symbol "dual-host:U.FL-R-SMT-1"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -2715,7 +2715,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_Coaxial"
+			(property "Value" "U.FL-R-SMT-1"
 				(at 2.921 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2725,7 +2725,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "dual-host:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2747,7 +2747,51 @@
 					)
 				)
 			)
-			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(property "Description" "Hirose U.FL vertical SMT coaxial receptacle"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "U.FL-R-SMT-1(80)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part #" "C88374"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "FT Rotation Offset" "90"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "FT Position Offset" "0.75,0"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2769,7 +2813,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
+			(property "ki_fp_filters" "U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2780,7 +2824,7 @@
 					)
 				)
 			)
-			(symbol "Conn_Coaxial_0_1"
+			(symbol "U.FL-R-SMT-1_0_1"
 				(polyline
 					(pts
 						(xy -2.54 0) (xy -0.508 0)
@@ -2841,7 +2885,7 @@
 					)
 				)
 			)
-			(symbol "Conn_Coaxial_1_1"
+			(symbol "U.FL-R-SMT-1_1_1"
 				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -4361,6 +4405,17 @@
 				)
 			)
 			(property "MPN" "TAJB476K010RNJ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "FT Rotation Offset" "180"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9493,6 +9548,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 173.99 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e0d950c3-0ffd-479b-8aa4-9498b43f9682")
 		)
@@ -10722,7 +10788,7 @@
 		)
 	)
 	(symbol
-		(lib_id "dual-host:Conn_Coaxial")
+		(lib_id "dual-host:U.FL-R-SMT-1")
 		(at 166.37 137.16 0)
 		(unit 1)
 		(body_style 1)
@@ -10795,6 +10861,28 @@
 			)
 		)
 		(property "MPN" "U.FL-R-SMT-1(80)"
+			(at 166.37 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
+			(at 166.37 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414)
+				)
+			)
+		)
+		(property "FT Position Offset" "0.75,0"
 			(at 166.37 137.16 0)
 			(hide yes)
 			(show_name no)

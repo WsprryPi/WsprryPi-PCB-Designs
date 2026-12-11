@@ -5363,6 +5363,30 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0b6a255-3a1c-4a55-aa5b-8a399c1e7f51")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Position Offset" "0.75,0"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b732c969-4b9b-4949-ab63-81c9260356a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "U.FL-R-SMT-1(80)"
 			(at 0 0 90)
 			(unlocked yes)

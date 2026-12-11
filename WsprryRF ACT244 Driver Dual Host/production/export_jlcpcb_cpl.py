@@ -1,6 +1,7 @@
 """Generate the ACT244 top-side JLCPCB placement file from the saved KiCad project."""
 import csv
 import io
+import math
 from pathlib import Path
 import shutil
 import subprocess
@@ -27,8 +28,24 @@ with tempfile.TemporaryDirectory() as temp:
     with positions.open(newline="") as source:
         for row in csv.DictReader(source):
             ref = row["Ref"]
-            offset = parts[ref].findtext("fields/field[@name='FT Rotation Offset']", "0")
-            angle = (float(row["Rot"]) + float(offset)) % 360
-            writer.writerow([ref, row["PosX"], row["PosY"], angle, "Top"])
+            part = parts[ref]
+            rotation = float(row["Rot"])
+            rotation_offset = part.findtext("fields/field[@name='FT Rotation Offset']", "0")
+            angle = (rotation + float(rotation_offset)) % 360
+            x, y = row["PosX"], row["PosY"]
+            position_offset = part.findtext("fields/field[@name='FT Position Offset']", "").strip()
+            if position_offset:
+                try:
+                    dx, dy = map(float, position_offset.split(","))
+                    if not (math.isfinite(dx) and math.isfinite(dy)):
+                        raise ValueError
+                except ValueError as exc:
+                    raise ValueError(f"{ref}: invalid FT Position Offset {position_offset!r}") from exc
+                # The displacement follows the footprint's native orientation.
+                radians = math.radians(rotation)
+                cosine, sine = math.cos(radians), math.sin(radians)
+                x = f"{float(x) + dx * cosine - dy * sine:.6f}"
+                y = f"{float(y) + dx * sine + dy * cosine:.6f}"
+            writer.writerow([ref, x, y, angle, "Top"])
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_bytes(result.getvalue().encode())
