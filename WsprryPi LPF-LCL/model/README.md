@@ -8,6 +8,14 @@ The follow-up [WSPR/QRSS minimum-loss study](MINIMUM-LOSS.md) moves the five-ele
 
 ![Proposed five-element circuit and ideal response comparison](five-element-comparison.png)
 
+## Toroid and axial output into 50 Ω
+
+The [side-by-side comparison](shopping-list-toroid-vs-axial.csv) gives fundamental power and insertion loss at each of 14 operating frequencies for the nine [shopping-list populations](../SHOPPING-LIST.md). It compares toroids wound to the listed starting turns, using nominal core inductance factors, with the nearest E24 axial inductances. Both use the listed capacitor sums. Coil Q values of 50 and 100 are sensitivity assumptions. Axial part numbers and measured coil Q are unspecified.
+
+Output power assumes 500 mW available at the buffer SMA, equivalent to 100 mA RMS of fundamental RF into a matched 50 Ω load. Loss includes the six-inch 50 Ω jumper and filter. The cable model uses nominal Belden 83284 RG-316 attenuation, with log-log interpolation between published frequencies and the 1 MHz value held constant below 1 MHz. The calculation uses ideal capacitors and omits connector loss, coil self-resonance, coupling, and PCB parasitics. [Belden cable data](https://catalog.belden.com/index.cfm?event=pd&p=PF_83284)
+
+The [full transfer results](shopping-list-filter-transfer.csv) also cover toroids trimmed to target inductance, ideal coil Q, and attenuation at the second and third harmonics. Multiply available carrier power by the fundamental power ratio to scale the result to another drive level.
+
 ## Sources and assumptions
 
 - The original C-first topology is recorded by the [source manifest](reference/source-manifest.json). Its installed band values come from the independent [workbook snapshot](reference/LPF-Values.xlsx), `LPF Design!A1:Q16`. The workbook is read directly as OOXML and is not modified or recalculated.
