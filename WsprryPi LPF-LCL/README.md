@@ -6,6 +6,8 @@ An independent, hand-assembled **five-element L–C–L–C–L low-pass filter*
 
 Open [WsprryPi LPF-LCL.kicad_pro](WsprryPi%20LPF-LCL.kicad_pro). All six symbol definitions, four footprint types, and three STEP models and one illustrative SMA VRML model are in independent [project-local libraries](libraries/README.md), using `${KIPRJMOD}` paths. No sibling project is required to open this design or reproduce its numerical models.
 
+See the [shopping list for nine hand-wound filters](SHOPPING-LIST.md) for order quantities, capacitor substitutions, and per-board winding counts.
+
 ## Circuit and band population
 
 ```text
