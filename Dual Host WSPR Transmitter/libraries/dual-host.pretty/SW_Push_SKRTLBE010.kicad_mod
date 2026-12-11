@@ -342,7 +342,7 @@
 		(uuid "aba40f9e-7c5e-40b0-bcda-4c918d55bdbb")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/controls.3dshapes/SKRTLBE010.wrl"
+	(model "${KIPRJMOD}/libraries/dual-host.3dshapes/SKRTLBE010.wrl"
         (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))
     )
 )

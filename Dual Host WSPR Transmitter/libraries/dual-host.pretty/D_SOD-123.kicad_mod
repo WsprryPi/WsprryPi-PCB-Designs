@@ -261,7 +261,7 @@
 		(uuid "6df6f7bc-2215-4f91-8920-244285a2df55")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/dual-host.3dshapes/D_SOD-123.step"
+	(model "${KIPRJMOD}/libraries/dual-host.3dshapes/D_SOD-123.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -501,7 +501,7 @@
 			(uuid "71242792-5367-492b-b6a4-b5158f7d9506")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -695,7 +695,7 @@
 			(uuid "44791750-71bb-45a5-890c-41a31cf13e68")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -869,7 +869,7 @@
 			(uuid "6f85bc5b-c6c9-4e67-a4fc-50559f11fbce")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1063,7 +1063,7 @@
 			(uuid "a3283a71-bcee-453e-b4d6-0a6df0c1cbc8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1247,7 +1247,7 @@
 			(uuid "fc09bb26-84e6-4d24-b8fa-a34284efc3ba")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1259,7 +1259,7 @@
 			)
 		)
 	)
-	(footprint "controls:SW_Push_SKRTLBE010"
+	(footprint "dual-host:SW_Push_SKRTLBE010"
 		(layer "F.Cu")
 		(uuid "1d6f46c2-fcb7-415b-9df1-7ec0b841311d")
 		(at 162.99 78.88 90)
@@ -1670,7 +1670,7 @@
 			(uuid "f11e09a2-b3f9-4d31-82e3-f96b994416d1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/controls.3dshapes/SKRTLBE010.wrl"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/SKRTLBE010.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1999,7 +1999,7 @@
 			(uuid "8e6c91a1-0224-41e7-a852-8816943f3edd")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/D_SOD-123.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/D_SOD-123.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2011,7 +2011,7 @@
 			)
 		)
 	)
-	(footprint "pico-wattmeter:Raspberry_Pi_Pico_2W_Header"
+	(footprint "dual-host:Raspberry_Pi_Pico_2W_Header"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "33f21e0b-b07f-4cf4-84f1-c9e5e42f8e29")
@@ -2785,7 +2785,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/pico-shield.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
 			(offset
 				(xyz -9.78 24.14 0)
 			)
@@ -2796,7 +2796,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/pico-shield.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
 			(offset
 				(xyz 8 -24.12 0)
 			)
@@ -3083,7 +3083,7 @@
 			(uuid "d0cd93e6-cc83-436a-ae6f-2413f1a3933c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3256,7 +3256,7 @@
 			(uuid "915acaf8-2938-4a15-9304-9f799692c696")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3450,7 +3450,7 @@
 			(uuid "f0ecb539-ccfb-49fd-87e3-2679749e3a57")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3646,7 +3646,7 @@
 			(uuid "cd5a68c6-2b12-42b5-8a40-aee6237fd460")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3840,7 +3840,7 @@
 			(uuid "33300dbd-b760-44c2-8644-57708f73935e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4010,7 +4010,7 @@
 			(uuid "314782ca-f658-4c09-8f94-d4d91c123597")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4181,7 +4181,7 @@
 			(uuid "c09357e2-c790-4dec-bea3-84b658209d3f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4456,7 +4456,7 @@
 			(uuid "60671d09-9a20-45d9-aae4-9c7c4bf0fa33")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/LED_Kingbright_APA1606_1.6x0.6mm_Horizontal.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/LED_Kingbright_APA1606_1.6x0.6mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4650,7 +4650,7 @@
 			(uuid "1849906d-7052-4c2e-bd87-6de2e902eee8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4844,7 +4844,7 @@
 			(uuid "961e5e80-b435-453e-b268-f89c668c1189")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5154,7 +5154,7 @@
 			(uuid "1234d810-c519-4084-b116-e45089f65cb7")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5348,7 +5348,7 @@
 			(uuid "c4b5886d-fa9f-4d5a-b958-ed7173ef3fba")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/R_0603_1608Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5542,7 +5542,7 @@
 			(uuid "e67ba504-3fbc-470f-90cc-67e93cf154f2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5853,7 +5853,7 @@
 			(uuid "dbb9e16d-6fcf-47de-98dd-2a31d9eb6a1f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5865,7 +5865,7 @@
 			)
 		)
 	)
-	(footprint "controls:Potentiometer_Bourns_3224J_Horizontal"
+	(footprint "dual-host:Potentiometer_Bourns_3224J_Horizontal"
 		(layer "F.Cu")
 		(uuid "d8378588-f77a-480b-a89a-60057ee8eb1c")
 		(at 144.66 89.26 180)
@@ -6122,7 +6122,7 @@
 			(uuid "4135d178-bc4d-4c79-b044-c8e9e54618f9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/controls.3dshapes/Bourns_3224J.wrl"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/Bourns_3224J.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6316,7 +6316,7 @@
 			(uuid "d5e14f3c-7b82-422f-97b2-121f4e51205a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6486,7 +6486,7 @@
 			(uuid "8ce9d553-5988-44e6-b74b-a78d4a103cac")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6744,7 +6744,7 @@
 			(uuid "62d43b81-c65f-46c9-aaa1-d03936168c3d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/CP_EIA-3528-21_AVX-B.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/CP_EIA-3528-21_AVX-B.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7217,7 +7217,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7387,7 +7387,7 @@
 			(uuid "488bec18-33d7-4cc3-8b8a-5e5149d16368")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/dual-host.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7513,7 +7513,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "zero-hat-template:Raspberry_Pi_Zero_HAT_Interface"
+	(footprint "dual-host:Raspberry_Pi_Zero_HAT_Interface"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "fee22fe9-065f-4dae-90f5-398417a3d92f")
@@ -8292,7 +8292,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "zero-hat-template:Raspberry_Pi_HAT_2x20_Socket_3D"
+	(footprint "dual-host:Raspberry_Pi_HAT_2x20_Socket_3D"
 		(layer "B.Cu")
 		(uuid "a7c4d8e2-65a1-4f90-8b31-020000000001")
 		(at 156.63 74.77 90)
@@ -8353,7 +8353,7 @@
 		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
 		(duplicate_pad_numbers_are_jumpers no)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/zero-hat-template.3dshapes/PinSocket_2x20_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/libraries/dual-host.3dshapes/PinSocket_2x20_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)

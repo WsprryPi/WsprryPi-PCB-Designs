@@ -506,10 +506,10 @@
   },
   "libraries": {
     "pinned_footprint_libs": [
-      "zero-hat-template"
+      "dual-host"
     ],
     "pinned_symbol_libs": [
-      "zero-hat-template"
+      "dual-host"
     ]
   },
   "meta": {

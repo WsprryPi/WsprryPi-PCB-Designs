@@ -195,7 +195,7 @@
 		(uuid "58a02559-fefd-4819-914f-420454f3bf9f")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/dual-host.3dshapes/TO-92_Inline.step"
+	(model "${KIPRJMOD}/libraries/dual-host.3dshapes/TO-92_Inline.step"
 		(offset
 			(xyz 0 0 0)
 		)

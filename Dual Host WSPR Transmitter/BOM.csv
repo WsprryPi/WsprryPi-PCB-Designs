@@ -5,8 +5,8 @@ C13,100 nF,dual-host:C_0805_2012Metric,1,,C49678,CC0805KRX7R9BB104,Basic,1747437
 C14,100 nF,dual-host:C_0805_2012Metric,1,,C49678,CC0805KRX7R9BB104,Basic,17474374
 C15,100 nF,dual-host:C_0805_2012Metric,1,,C49678,CC0805KRX7R9BB104,Basic,17474374
 D11,1N4148W,dual-host:D_SOD-123,1,,C81598,1N4148W,Basic,3676741
-J11,Pi Zero host,zero-hat-template:Raspberry_Pi_Zero_HAT_Interface,1,,C2977589,2.54-2*20,Extended,34975
-J12,Pico 2 W interface,pico-wattmeter:Raspberry_Pi_Pico_2W_Header,2,,C5224030,PM2.54-1*20,Extended,1841
+J11,Pi Zero host,dual-host:Raspberry_Pi_Zero_HAT_Interface,1,,C2977589,2.54-2*20,Extended,34975
+J12,Pico 2 W interface,dual-host:Raspberry_Pi_Pico_2W_Header,2,,C5224030,PM2.54-1*20,Extended,1841
 J13,RF OUT,dual-host:U.FL_Hirose_U.FL-R-SMT-1_Vertical,1,,C88374,U.FL-R-SMT-1(80),Extended,408142
 LED11,APA1606SURCK,dual-host:LED_Kingbright_APA1606_1.6x0.6mm_Horizontal,1,,C3034753,APA1606SURCK,Extended,3452
 Q11,MMBF170LT1G,dual-host:SOT-23,1,,C28871,MMBF170LT1G,,
@@ -18,5 +18,5 @@ R15,1 Ω,dual-host:R_0805_2012Metric,1,,C25271,0805W8F100KT5E,Basic,283202
 R16,2 kΩ,dual-host:R_0805_2012Metric,1,,C17604,0805W8F2001T5E,Basic,3047838
 R17,270 Ω,dual-host:R_0805_2012Metric,1,,C17590,0805W8F2700T5E,Extended,238463
 R18,2.2 MΩ,dual-host:R_0805_2012Metric,1,,C26113,0805W8F2204T5E,,
-RV11,20 kΩ,controls:Potentiometer_Bourns_3224J_Horizontal,1,,C719181,3224J-1-203E,Extended,1389
-S11,SKRTLBE010,controls:SW_Push_SKRTLBE010,1,,C127481,SKRTLBE010,Extended,309
+RV11,20 kΩ,dual-host:Potentiometer_Bourns_3224J_Horizontal,1,,C719181,3224J-1-203E,Extended,1389
+S11,SKRTLBE010,dual-host:SW_Push_SKRTLBE010,1,,C127481,SKRTLBE010,Extended,309

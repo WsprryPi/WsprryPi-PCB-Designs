@@ -142,7 +142,7 @@
 		(roundrect_rratio 0.186567)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/dual-host.3dshapes/CP_EIA-3528-21_AVX-B.step"
+	(model "${KIPRJMOD}/libraries/dual-host.3dshapes/CP_EIA-3528-21_AVX-B.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -8,7 +8,7 @@ A two-layer transmitter with a 65 × 30 mm carrier body and an 8 mm coax tie-dow
 
 Open the `.kicad_pro` file so KiCad loads the project library tables. To move the design to another computer, copy the entire project directory. All symbol definitions, footprint masters, and referenced STEP and VRML models resolve inside this directory through the [symbol table](sym-lib-table), [footprint table](fp-lib-table), and `${KIPRJMOD}` model paths.
 
-The [dual-host symbol library](dual-host.kicad_sym), [footprints](dual-host.pretty), and [STEP models](dual-host.3dshapes) contain the standard KiCad components used here. The host interfaces, controls, and MMBF170LT1G symbol use the existing project libraries. The bare test-point footprints are intentionally model-free. See the [library attribution](KICAD-LIBRARY-LICENSE.md).
+The project uses one local KiCad library nickname, `dual-host`. Its [symbols](libraries/dual-host.kicad_sym), [footprints](libraries/dual-host.pretty), and [3D models](libraries/dual-host.3dshapes) include the Pi and Pico interfaces, controls, and RF components. The bare test points have no 3D model. See the [library attribution](libraries/KICAD-LIBRARY-LICENSE.md).
 
 ## Host connections
 
