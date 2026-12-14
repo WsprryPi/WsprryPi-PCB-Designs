@@ -1168,6 +1168,19 @@
 				)
 			)
 		)
+		(property "FT Position Offset" "0,0.35"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b155f01e-bbb8-484e-a54b-ee3e524fa746")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "XL-1606SURC"
 			(at 0 0 0)
 			(unlocked yes)

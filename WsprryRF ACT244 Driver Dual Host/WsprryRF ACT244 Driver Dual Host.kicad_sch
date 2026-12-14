@@ -5137,6 +5137,17 @@
 					)
 				)
 			)
+			(property "FT Position Offset" "0,0.35"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "MPN" "XL-1606SURC"
 				(at 0 0 0)
 				(show_name no)
@@ -9492,6 +9503,18 @@
 			)
 		)
 		(property "LCSC Part #" "C965860"
+			(at 208.28 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "KiCad Font")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" "0,0.35"
 			(at 208.28 46.99 0)
 			(hide yes)
 			(show_name no)
